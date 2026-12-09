@@ -4999,3 +4999,457 @@
 58144,2023-11-19,CUST_0139,South,Electronics,Laptop Air,1,1000,1000,285.0,15,8.0,3,Facebook Ads,Supplier_A,Completed,0,4.0,
 61485,2022-05-12,CUST_0354,South,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,6,Direct,Supplier_D,Completed,0,,Exceeded expectations.
 57854,2022-12-30,CUST_1296,East,Accessories,Fast Charger,1,30,30,18.0,2,5.2,2,Email,Supplier_D,Completed,0,4.0,Good value for money.
+66001,2024-07-01,CUST_1028 ,North,Audio,Wireless Headphones,1,200,200,60.0,20,6.0,2,Google Ads,Supplier_X,completed,0,,"Great product, fast shipping!"
+66002,01/07/2024,CUST_0307,East,Electronics,4K Monitor,1,400,400,150.0,0,15.0,1,Unknown,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66003,2024-07-01,CUST_2434,West,Electronics,4K Monitor,1,400,400,148.0,2,15.0,2,Email,Supplier_A,Completed,0,4.0,Good value for money.
+66004,01/07/2024,CUST_1724,South,Audio,Wireless Headphones,1,200,200,60.0,20,6.0,4,Google Ads,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66005,2024-07-01,CUST_1162,East,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,2,Organic,Supplier_D,Completed,0,5.0,Good value for money.
+66006,2024-07-01,CUST_0103,South,Accessories,Mechanical Keyboard,1,120,120,48.0,2,7.0,2,Email,Supplier_D,Completed,0,5.0,"Love it, works perfectly."
+66007,01/07/2024,CUST_2070,North,Wearables,SmartWatch V2,1,300,300,100.0,20,5.2,4,Google Ads,Supplier_B,Completed,0,3.0,
+66008,2024-07-02,CUST_0389,West,Electronics,Smartphone Z,1,900,900,300.0,0,5.6,1,Direct,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66009,02/07/2024,CUST_0087,North,Electronics,Laptop Pro X,1,1500,1500,490.0,10,10.0,4,Referral,Supplier_D,Completed,0,4.0,Exceeded expectations.
+66010,02/07/2024,CUST_0642,North,Electronics,Laptop Pro X,1,1500,1500,490.0,10,10.0,3,Referral,Supplier_C,Completed,0,,"Love it, works perfectly."
+66011,2024-07-02,CUST_1826,South,Accessories,Gaming Mouse,1,50,50,30.0,0,5.4,3,Organic,Supplier_B,Completed,0,5.0,Five stars!
+66012,2024-07-02,CUST_1800,South,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,2,Organic,Supplier_D,Completed,0,,"Love it, works perfectly."
+66013,2024-07-03,CUST_2473,North,Electronics,Laptop Pro X,5,1500,7500,2500.0,0,30.0,5,Direct,Supplier_A,Completed,0,,Five stars!
+66014,2024-07-03,CUST_2310,North,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Direct,Supplier_D,Completed,0,3.0,Five stars!
+66015,03/07/2024,CUST_1025,South,Accessories,Gaming Mouse,1,50,50,28.0,2,5.4,2,Email,Supplier_A,Completed,0,4.0,Good value for money.
+66016,2024-07-03,CUST_1226,South,Accessories,Fast Charger,1,30,30,18.0,2,5.2,4,Email,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66017,2024-07-04,CUST_0168,North,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,3,Referral,Supplier_A,Completed,0,5.0,Five stars!
+66018,2024-07-04,CUST_2364,North,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,5,Direct,Supplier_C,Completed,0,,Exceeded expectations.
+66019,2024-07-04,CUST_0902,North,Electronics,Smartphone Z,1,900,900,280.0,20,5.6,4,Google Ads,Supplier_C,Completed,0,5.0,"Great product, fast shipping!"
+66020,2024-07-04,CUST_0307,East,Electronics,4K Monitor,1,400,400,150.0,0,15.0,1,Unknown,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66021,2024-07-04,CUST_0643,South,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,12,Direct,Supplier_A,Completed,0,2.0,Customer service was rude. Arrived too late.
+66022,2024-07-05,CUST_0282,South,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,4,Referral,Supplier_B,completed,0,5.0,
+66023,2024-07-05,CUST_1122,North,Audio,Bluetooth Speaker,1,80,80,40.0,0,6.6,5,Direct,Supplier_X,Completed,0,5.0,Good value for money.
+66024,05/07/2024,CUST_2228,North,Accessories,Mechanical Keyboard,2,120,240,85.0,15,9.0,3,Facebook Ads,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66025,2024-07-06,CUST_1093,North,Electronics,Smartphone Z,1,900,900,290.0,10,5.6,2,Referral,Supplier_D,Completed,0,,Exceeded expectations.
+66026,2024-07-06,CUST_2107,West,Accessories,Fast Charger,1,30,30,18.0,2,5.2,4,Email,Supplier_B,Completed,0,4.0,Good value for money.
+66027,2024-07-06,CUST_0064,West,Audio,Wireless Headphones,1,200,200,65.0,15,6.0,6,Facebook Ads,Supplier_C,Completed,0,5.0,Good value for money.
+66028,2024-07-06,CUST_0089,West,Electronics,Tablet Pro,1,800,800,230.0,20,6.0,4,Google Ads,Supplier_X,Completed,0,3.0,Good value for money.
+66029,2024-07-06,CUST_1661,North,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,3,Unknown,Supplier_C,Completed,0,4.0,"Love it, works perfectly."
+66030,2024-07-06,CUST_1619,West,Wearables,SmartWatch V2,1,300,300,105.0,15,5.2,3,Facebook Ads,Supplier_X,Completed,0,5.0,"Love it, works perfectly."
+66031,2024-07-06,CUST_1417,West,Electronics,Laptop Pro X,1,1500,1500,490.0,10,10.0,3,Referral,Supplier_B,Completed,0,4.0,"Great product, fast shipping!"
+66032,07/07/2024,CUST_1634,South,Wearables,SmartWatch V2,1,300,300,118.0,2,5.2,2,Email,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66033,2024-07-07,CUST_1230,East,Electronics,Smartphone Z,1,900,900,298.0,2,5.6,4,Email,Supplier_B,Completed,0,5.0,
+66034,2024-07-07,CUST_2108,South,Electronics,Smartphone Alpha,1,700,700,248.0,2,5.6,6,Email,Supplier_D,Completed,0,5.0,Five stars!
+66035,2024-07-07,CUST_1136,North,Electronics,Tablet Pro,1,800,800,248.0,2,6.0,3,Email,Supplier_A,Completed,0,5.0,Good value for money.
+66036,2024-07-08,CUST_1115,West,Electronics,Smartphone Alpha,2,700,1400,490.0,10,6.2,4,Referral,Supplier_D,Completed,0,5.0,Good value for money.
+66037,2024-07-08,CUST_1661,North,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,3,Unknown,Supplier_C,Completed,0,4.0,"Love it, works perfectly."
+66038,2024-07-08,CUST_1317,West,Electronics,Tablet Pro,1,800,800,248.0,2,6.0,3,Email,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66039,2024-07-08,CUST_1208,East,Electronics,Tablet Pro,2,800,"1,600",500.0,0,7.0,2,Organic,Supplier_A,Completed,0,4.0,Good value for money.
+66040,2024-07-09,CUST_1504,East,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,4,Direct,Supplier_C,Completed,0,4.0,"Love it, works perfectly."
+66041,2024-07-09,CUST_0475,West,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,5,Direct,Supplier_X,Completed,0,,Exceeded expectations.
+66042,2024-07-09,CUST_0525,West,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,2,Direct,Supplier_A,Completed,0,5.0,Good value for money.
+66043,2024-07-09,CUST_2005,East,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,4,Organic,Supplier_X,Completed,0,5.0,
+66044,2024-07-09,CUST_0326,East,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,4,Referral,Supplier_C,Completed,0,3.0,Five stars!
+66045,2024-07-09,CUST_0029,South,Electronics,Smartphone Alpha,2,700,1400,480.0,20,6.2,1,Google Ads,Supplier_D,Completed,0,5.0,"Love it, works perfectly."
+66046,2024-07-10,CUST_0050,South,Electronics,4K Monitor,1,400,400,150.0,0,15.0,3,Unknown,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66047,2024-07-10,CUST_2310,North,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Direct,Supplier_D,Completed,0,3.0,Five stars!
+66048,10/07/2024,CUST_0787,East,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,3,Referral,Supplier_B,Completed,0,5.0,Five stars!
+66049,2024-07-10,CUST_0924,West,Electronics,Laptop Air,1,1000,"1,000",300.0,0,8.0,2,Direct,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66050,2024-07-11,CUST_1146,West,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,3,Referral,Supplier_X,Completed,0,5.0,Good value for money.
+66051,11/07/2024,CUST_1378,south,Electronics,Laptop Air,1,1000,0,-710.0,2,8.0,3,Email,Supplier_C,Returned,1,1.0,Just didn't like it.
+66052,2024-07-11,CUST_2043,West,Electronics,Tablet Pro,2,800,1600,480.0,20,7.0,3,Google Ads,Supplier_D,Completed,0,4.0,Exceeded expectations.
+66053,2024-07-11,CUST_1512,East,Electronics,4K Monitor,1,400,400,150.0,0,15.0,3,Organic,Supplier_X,Completed,0,5.0,Five stars!
+66054,2024-07-11,CUST_1008,West,Accessories,Mechanical Keyboard,1,120,120,30.0,20,7.0,4,Google Ads,Supplier_A,Completed,0,,"Great product, fast shipping!"
+66055,2024-07-11,CUST_0359,West,Accessories,Fast Charger,1,30,30,5.0,15,5.2,7,Facebook Ads,Supplier_D,completed,0,4.0,Exceeded expectations.
+66056,2024-07-12,CUST_1631,South,Electronics,Smartphone Alpha,2,$700,1400,500.0,0,6.2,2,Direct,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66057,2024-07-12,CUST_1694,West,Accessories,Fast Charger,1,30,30,20.0,0,5.2,3,Organic,Supplier_B,Completed,0,,"Great product, fast shipping!"
+66058,2024-07-12,CUST_1138,East,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,15,Unknown,Supplier_D,Completed,0,,Waste of money. Arrived too late.
+66059,12/07/2024,CUST_1208,East,Electronics,Tablet Pro,2,800,"1,600",500.0,0,7.0,2,Organic,Supplier_A,Completed,0,4.0,Good value for money.
+66060,2024-07-12,CUST_0630,North,Electronics,Tablet Pro,2,800,"1,600",498.0,2,7.0,1,Email,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66061,13/07/2024,CUST_2305,East ,Electronics,Tablet Pro,1,800,800,235.0,15,6.0,3,Facebook Ads,Supplier_D,Completed,0,3.0,"Love it, works perfectly."
+66062,2024-07-13,CUST_0540,East,Accessories,Fast Charger,1,30,30,20.0,0,5.2,3,Organic,Supplier_D,Completed,0,3.0,Exceeded expectations.
+66063,2024-07-13,CUST_2052,West,Electronics,Smartphone Z,1,900,900,280.0,20,5.6,3,Google Ads,Supplier_A,Completed,0,3.0,Five stars!
+66064,2024-07-13,CUST_1251,West,Electronics,4K Monitor,1,400,400,150.0,0,15.0,5,Organic,Supplier_A,Completed,0,5.0,Five stars!
+66065,2024-07-13,CUST_1112,East,Electronics,4K Monitor,1,400,400,150.0,0,15.0,5,Organic,Supplier_X,Completed,0,4.0,"Great product, fast shipping!"
+66066,2024-07-13,CUST_0459,North,Accessories,Fast Charger,1,$30,30,5.0,15,5.2,4,Facebook Ads,Supplier_B,Completed,0,5.0,Exceeded expectations.
+66067,2024-07-13,CUST_1352,West,Electronics,Smartphone Alpha,1,700,700,250.0,0,5.6,5,Unknown,Supplier_X,Completed,0,,"Great product, fast shipping!"
+66068,2024-07-13,CUST_2306,East,Accessories,Mechanical Keyboard,1,$120,120,40.0,10,7.0,2,Referral,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66069,2024-07-13,CUST_2091,East,Accessories,Fast Charger,1,30,30,18.0,2,5.2,5,Email,Supplier_B,Completed,0,5.0,Five stars!
+66070,14/07/2024,CUST_1792,East,Accessories,Mechanical Keyboard,1,120,120,35.0,15,7.0,2,Facebook Ads,Supplier_B,Completed,0,4.0,Exceeded expectations.
+66071,2024-07-14,CUST_1156,West,Electronics,Laptop Pro X,1,1500,1500,498.0,2,10.0,3,Email,Supplier_D,Completed,0,4.0,
+66072,2024-07-14,CUST_2111,West,Electronics,Laptop Air,5,1000,5000,1490.0,10,20.0,4,Referral,Supplier_B,Completed,0,,"Love it, works perfectly."
+66073,2024-07-15,CUST_0608,West,Audio,Wireless Headphones,1,200,200,80.0,0,6.0,2,Direct,Supplier_C,Completed,0,4.0,
+66074,2024-07-15,CUST_2493,East ,Accessories,Gaming Mouse,1,50,50,30.0,0,5.4,10,Direct,Supplier_X,Completed,0,1.0,Shipping took forever. Arrived too late.
+66075,15/07/2024,CUST_0809,East,Accessories,Mechanical Keyboard,1,120,120,35.0,15,7.0,2,Facebook Ads,Supplier_A,Completed,0,4.0,"Love it, works perfectly."
+66076,2024-07-15,CUST_1432,South,Electronics,4K Monitor,1,400,400,140.0,10,15.0,4,Referral,Supplier_A,Completed,0,,"Love it, works perfectly."
+66077,2024-07-15,CUST_0831,East,Audio,Bluetooth Speaker,1,80,80,25.0,15,6.6,4,Facebook Ads,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66078,2024-07-16,CUST_0917,West,Electronics,Smartphone Z,1,900,900,285.0,15,5.6,4,Facebook Ads,Supplier_C,Completed,0,5.0,Five stars!
+66079,2024-07-16,CUST_0130,south,Electronics,Smartphone Z,1,900,900,298.0,2,5.6,7,Email,Supplier_A,Completed,0,5.0,Good value for money.
+66080,16/07/2024,CUST_1338,North,Accessories,Mechanical Keyboard,1,120,120,30.0,20,7.0,3,Google Ads,Supplier_D,Completed,0,5.0,Good value for money.
+66081,2024-07-16,CUST_1971,North,Accessories,Fast Charger,1,30,30,10.0,10,5.2,2,Referral,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66082,2024-07-17,CUST_0770,West,Accessories,Mechanical Keyboard,1,120,120,30.0,20,7.0,4,Google Ads,Supplier_B,Completed,0,3.0,"Great product, fast shipping!"
+66083,2024-07-17,CUST_0787,East,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,3,Referral,Supplier_B,Completed,0,5.0,Five stars!
+66084,17/07/2024,CUST_1460,North,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,4,Direct,Supplier_X,Completed,0,5.0,Five stars!
+66085,2024-07-17,CUST_2363,West,Electronics,Laptop Pro X,2,1500,3000,990.0,10,15.0,4,Referral,Supplier_X,Completed,0,5.0,"Love it, works perfectly."
+66086,2024-07-17,CUST_2136,East,Accessories,Gaming Mouse,1,50,50,30.0,0,5.4,1,Organic,Supplier_C,Completed,0,5.0,Good value for money.
+66087,17/07/2024,CUST_0358,South,Electronics,4K Monitor,1,400,0,-265.0,0,15.0,3,Direct,Supplier_X,Returned,1,1.0,Defective item. Terrible quality from this supplier!
+66088,2024-07-18,CUST_1749,East,Electronics,Smartphone Z,1,900,900,300.0,0,5.6,1,Organic,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66089,18/07/2024,CUST_1172,East,Electronics,Laptop Air,1,1000,1000,285.0,15,8.0,4,Facebook Ads,Supplier_A,Completed,0,,Exceeded expectations.
+66090,19/07/2024,CUST_1380,North ,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,8,Referral,Supplier_C,Completed,0,2.0,Battery life is terrible. Arrived too late.
+66091,19/07/2024,CUST_0503,North,Electronics,4K Monitor,1,400,400,148.0,2,15.0,1,Email,Supplier_X,Completed,0,5.0,"Love it, works perfectly."
+66092,2024-07-19,CUST_1380,North ,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,8,Referral,Supplier_C,Completed,0,2.0,Battery life is terrible. Arrived too late.
+66093,2024-07-20,CUST_1779,South,Accessories,Mechanical Keyboard,2,120,240,100.0,0,9.0,5,Direct,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66094,2024-07-20,CUST_1121,West,Accessories,Gaming Mouse,1,50,50,20.0,10,5.4,3,Referral,Supplier_B,Completed,0,3.0,Good value for money.
+66095,2024-07-20,CUST_1184,North,Electronics,Smartphone Z,1,900,900,285.0,15,5.6,3,Facebook Ads,Supplier_D,Completed,0,4.0,
+66096,2024-07-20,CUST_2496,South,Electronics,Laptop Pro X,2,1500,3000,1000.0,0,15.0,5,Direct,Supplier_C,Completed,0,4.0,Exceeded expectations.
+66097,2024-07-20,CUST_2135,East,Accessories,Gaming Mouse,1,50,50,30.0,0,5.4,4,Direct,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66098,2024-07-21,CUST_2437,South,Audio,Bluetooth Speaker,2,80,160,80.0,0,8.2,2,Direct,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66099,2024-07-21,CUST_2278,North,Accessories,Mechanical Keyboard,1,120,120,40.0,10,7.0,4,Referral,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66100,2024-07-21,CUST_0541,South,Electronics,Smartphone Z,1,$900,900,280.0,20,5.6,4,Google Ads,Supplier_B,Completed,0,4.0,"Great product, fast shipping!"
+66101,2024-07-21,CUST_2194,West,Electronics,Laptop Pro X,1,1500,1500,485.0,15,10.0,2,Facebook Ads,Supplier_X,Completed,0,4.0,
+66102,2024-07-21,CUST_0650,West,Electronics,4K Monitor,1,400,400,130.0,20,15.0,5,Google Ads,Supplier_X,Completed,0,3.0,"Love it, works perfectly."
+66103,2024-07-22,CUST_2344,West,Accessories,Fast Charger,1,30,30,20.0,0,5.2,3,Direct,Supplier_B,Completed,0,5.0,Good value for money.
+66104,2024-07-22,CUST_2367,West,Electronics,Tablet Pro,1,$800,800,235.0,15,6.0,3,Facebook Ads,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66105,2024-07-23,CUST_1554,South,Electronics,Smartphone Alpha,2,700,1400,498.0,2,6.2,4,Email,Supplier_D,Completed,0,4.0,Good value for money.
+66106,2024-07-23,CUST_1964,North,Electronics,4K Monitor,1,400,400,130.0,20,15.0,14,Google Ads,Supplier_B,Completed,0,2.0,
+66107,2024-07-23,CUST_0371,South,Electronics,4K Monitor,1,400,400,130.0,20,15.0,4,Google Ads,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66108,2024-07-23,CUST_2305,East,Electronics,Smartphone Z,1,900,900,285.0,15,5.6,5,Facebook Ads,Supplier_B,Completed,0,4.0,"Great product, fast shipping!"
+66109,2024-07-24,CUST_0490,North,Electronics,Laptop Air,2,1000,2000,600.0,0,11.0,4,Organic,Supplier_D,Completed,0,5.0,"Love it, works perfectly."
+66110,2024-07-24,CUST_0107,East,Electronics,Laptop Air,1,1000,1000,280.0,20,8.0,1,Unknown,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66111,2024-07-24,CUST_1927,North,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Organic,Supplier_A,Completed,0,4.0,"Love it, works perfectly."
+66112,2024-07-24,CUST_1690,North,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,1,Organic,Supplier_B,Completed,0,5.0,Exceeded expectations.
+66113,2024-07-24,CUST_0570,East ,Wearables,SmartWatch V2,1,300,300,105.0,15,5.2,2,Facebook Ads,Supplier_B,Completed,0,4.0,Five stars!
+66114,2024-07-24,CUST_1475,North,Electronics,Smartphone Alpha,1,700,700,250.0,0,5.6,4,Organic,Supplier_C,Completed,0,5.0,
+66115,2024-07-25,CUST_0603,North,Accessories,Gaming Mouse,1,50,50,28.0,2,5.4,2,Email,Supplier_A,Completed,0,5.0,Good value for money.
+66116,2024-07-25,CUST_0832,West,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,3,Organic,Supplier_X,Completed,0,4.0,"Love it, works perfectly."
+66117,2024-07-26,CUST_1300,South,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,5,Unknown,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66118,2024-07-26,CUST_0664,South,Accessories,Fast Charger,1,30,0,-15.2,0,5.2,3,Organic,Supplier_X,Returned,1,1.0,Defective item. Terrible quality from this supplier!
+66119,2024-07-26,CUST_2299,East ,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,4,Organic,Supplier_A,Completed,0,2.0,
+66120,2024-07-27,CUST_1446,East,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,1,Direct,Supplier_D,Completed,0,5.0,Good value for money.
+66121,2024-07-27,CUST_1477,East,Accessories,Mechanical Keyboard,1,120,120,35.0,15,7.0,4,Facebook Ads,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66122,2024-07-27,CUST_1479,South,Electronics,Smartphone Z,1,900,900,285.0,15,5.6,2,Facebook Ads,Supplier_X,Completed,0,,Five stars!
+66123,2024-07-27,CUST_0085,West,Audio,Bluetooth Speaker,2,80,160,60.0,20,8.2,2,google ads,Supplier_D,Completed,0,4.0,
+66124,2024-07-27,CUST_1297,West,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,4,Email,Supplier_A,Completed,0,5.0,Good value for money.
+66125,2024-07-27,CUST_0971,West,Accessories,Mechanical Keyboard,1,120,120,30.0,20,7.0,4,Google Ads,Supplier_D,Completed,0,5.0,"Love it, works perfectly."
+66126,2024-07-28,CUST_1979,West,Electronics,Smartphone Z,1,900,900,285.0,15,5.6,5,Facebook Ads,Supplier_X,Completed,0,4.0,Good value for money.
+66127,2024-07-28,CUST_0451,East,Electronics,Tablet Pro,1,800,800,230.0,20,6.0,4,Google Ads,Supplier_X,Completed,0,4.0,Good value for money.
+66128,2024-07-29,CUST_0540,East,Accessories,Fast Charger,1,30,30,20.0,0,5.2,3,Organic,Supplier_D,Completed,0,3.0,Exceeded expectations.
+66129,2024-07-29,CUST_0060,South,Accessories,Fast Charger,1,30,30,20.0,0,5.2,3,Organic,Supplier_B,Completed,0,,Exceeded expectations.
+66130,2024-07-29,CUST_2296,East,Electronics,Tablet Pro,2,800,1600,490.0,10,7.0,1,Referral,Supplier_B,Completed,0,4.0,Exceeded expectations.
+66131,2024-07-30,CUST_1258,East,Wearables,SmartWatch V2,2,300,600,240.0,0,5.4,5,Organic,Supplier_B,Completed,0,4.0,Five stars!
+66132,2024-07-30,CUST_2275,East,Accessories,Gaming Mouse,1,50,50,10.0,20,5.4,6,Google Ads,Supplier_X,Completed,0,5.0,Good value for money.
+66133,31/07/2024,CUST_1751,East,Electronics,Laptop Pro X,1,1500,1500,485.0,15,10.0,1,Facebook Ads,Supplier_D,Completed,0,4.0,Five stars!
+66134,2024-07-31,CUST_2381,East,Accessories,Mechanical Keyboard,1,120,120,30.0,20,7.0,1,Google Ads,Supplier_C,Completed,0,4.0,Five stars!
+66135,2024-07-31,CUST_2189,South,Accessories,Mechanical Keyboard,1,$120,120,50.0,0,7.0,4,Organic,Supplier_A,Completed,0,5.0,"Great product, fast shipping!"
+66136,2024-07-31,CUST_0679,North,Audio,Wireless Headphones,5,200,"1,000",385.0,15,10.0,5,Facebook Ads,Supplier_D,Completed,0,3.0,"Great product, fast shipping!"
+66137,31/07/2024,CUST_1464,North,Electronics,Smartphone Z,1,900,900,290.0,10,5.6,2,Referral,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66138,2024-08-01,CUST_0276,West,Electronics,4K Monitor,2,400,800,300.0,0,25.0,6,Direct,Supplier_B,completed,0,5.0,Five stars!
+66139,2024-08-01,CUST_1317,West,Electronics,Tablet Pro,1,800,800,248.0,2,6.0,3,Email,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66140,2024-08-01,CUST_2082,North,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,3,Direct,Supplier_C,Completed,0,5.0,Good value for money.
+66141,2024-08-01,CUST_1989,East,Accessories,Gaming Mouse,1,50,0,-25.4,0,5.4,6,Organic,Supplier_C,Returned,1,,Just didn't like it.
+66142,2024-08-02,CUST_2497,South,Accessories,Fast Charger,1,30,30,20.0,0,5.2,5,Organic,Supplier_B,Completed,0,4.0,"Love it, works perfectly."
+66143,2024-08-02,CUST_1749,East,Electronics,Smartphone Z,1,900,900,300.0,0,5.6,1,Organic,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66144,2024-08-02,CUST_0493,south,Electronics,Smartphone Z,1,900,900,300.0,0,5.6,3,Organic,Supplier_A,completed,0,3.0,
+66145,2024-08-02,CUST_2108,South,Electronics,Smartphone Alpha,1,700,700,248.0,2,5.6,6,Email,Supplier_D,Completed,0,5.0,Five stars!
+66146,2024-08-02,CUST_0639,West,Accessories,Fast Charger,1,30,30,5.0,15,5.2,4,Facebook Ads,Supplier_B,Completed,0,,Five stars!
+66147,2024-08-02,CUST_0177,South,Accessories,Fast Charger,1,30,30,20.0,0,5.2,1,Direct,Supplier_A,Completed,0,3.0,"Great product, fast shipping!"
+66148,2024-08-03,CUST_1259,South,Electronics,4K Monitor,1,400,400,150.0,0,15.0,4,Direct,Supplier_D,Completed,0,,Five stars!
+66149,2024-08-03,CUST_0588,West,Electronics,Smartphone Z,5,900,4500,1500.0,0,8.0,1,Organic,Supplier_D,Completed,0,5.0,Good value for money.
+66150,2024-08-04,CUST_1298,West,Electronics,4K Monitor,1,400,400,148.0,2,15.0,4,Email,Supplier_A,Completed,0,4.0,Five stars!
+66151,2024-08-04,CUST_0491,West,Accessories,Fast Charger,1,30,30,18.0,2,5.2,1,Email,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66152,2024-08-04,CUST_0973,east,Accessories,Mechanical Keyboard,2,120,240,100.0,0,9.0,9,Direct,Supplier_D,Completed,0,2.0,Customer service was rude. Arrived too late.
+66153,04/08/2024,CUST_2289,South,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,3,Email,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66154,2024-08-04,CUST_0577,East,Electronics,4K Monitor,2,400,800,300.0,0,25.0,4,Direct,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66155,2024-08-04,CUST_1251,East,Electronics,Smartphone Alpha,1,700,700,235.0,15,5.6,4,facebook ads,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66156,2024-08-04,CUST_2394,north,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,3,Direct,Supplier_X,Completed,0,5.0,"Love it, works perfectly."
+66157,2024-08-04,CUST_1138,East,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,15,Unknown,Supplier_D,Completed,0,,Waste of money. Arrived too late.
+66158,2024-08-05,CUST_0033,South,Accessories,Mechanical Keyboard,5,120,600,248.0,2,15.0,2,Email,Supplier_C,Completed,0,4.0,Five stars!
+66159,2024-08-05,CUST_0433,South,Accessories,Gaming Mouse,1,50,50,20.0,10,5.4,4,Referral,Supplier_A,Completed,0,,
+66160,2024-08-05,CUST_1764,East,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Unknown,Supplier_C,Completed,0,5.0,"Great product, fast shipping!"
+66161,2024-08-06,CUST_0173,West,Accessories,Gaming Mouse,1,50,50,20.0,10,5.4,4,Referral,Supplier_A,Completed,0,,
+66162,2024-08-06,CUST_0754,West,Electronics,Laptop Air,1,1000,1000,298.0,2,8.0,5,Email,Supplier_B,Completed,0,4.0,Good value for money.
+66163,2024-08-06,CUST_2074,South,Electronics,Laptop Air,2,1000,2000,585.0,15,11.0,2,Facebook Ads,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66164,2024-08-06,CUST_1834,West,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,13,Organic,Supplier_A,Completed,0,2.0,Arrived damaged. Arrived too late.
+66165,06/08/2024,CUST_1439,north,Electronics,4K Monitor,1,400,400,130.0,20,15.0,4,Google Ads,Supplier_D,Completed,0,4.0,"Love it, works perfectly."
+66166,2024-08-06,CUST_1002,North,Audio,Wireless Headphones,1,200,200,65.0,15,6.0,1,facebook ads,Supplier_C,Completed,0,,Five stars!
+66167,2024-08-07,CUST_0824,South,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,3,Organic,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66168,2024-08-07,CUST_0754,West,Audio,Wireless Headphones,2,200,400,158.0,2,7.0,4,Email,Supplier_D,Completed,0,4.0,Five stars!
+66169,2024-08-07,CUST_2393,South,Electronics,Smartphone Z,1,900,900,300.0,0,5.6,4,Direct,Supplier_X,Completed,0,5.0,Five stars!
+66170,2024-08-07,CUST_1550,West,Electronics,4K Monitor,1,400,400,130.0,20,15.0,3,Google Ads,Supplier_C,Completed,0,5.0,
+66171,2024-08-07,CUST_0824,South,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,3,Organic,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66172,2024-08-08,CUST_2398,South,Audio,Bluetooth Speaker,1,80,80,25.0,15,6.6,4,Facebook Ads,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66173,2024-08-08,CUST_0239,North,Accessories,Gaming Mouse,2,50,100,40.0,20,5.8,4,Google Ads,Supplier_C,Completed,0,4.0,"Great product, fast shipping!"
+66174,2024-08-08,CUST_1258,South,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,6,Direct,Supplier_X,Completed,0,4.0,Good value for money.
+66175,2024-08-08,CUST_0416,East,Accessories,Fast Charger,2,30,60,40.0,0,5.4,3,Direct,Supplier_A,completed,0,4.0,
+66176,2024-08-08,CUST_1439,north,Electronics,4K Monitor,1,400,400,130.0,20,15.0,4,Google Ads,Supplier_D,Completed,0,4.0,"Love it, works perfectly."
+66177,2024-08-08,CUST_0059,North,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,4,Direct,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66178,2024-08-09,CUST_2351,South,Electronics,4K Monitor,1,400,400,150.0,0,15.0,1,Direct,Supplier_D,Completed,0,5.0,Exceeded expectations.
+66179,09/08/2024,CUST_2489,East,Electronics,Smartphone Z,1,900,900,298.0,2,5.6,5,Email,Supplier_B,Completed,0,5.0,Five stars!
+66180,2024-08-09,CUST_1789,South,Accessories,Mechanical Keyboard,1,120,120,48.0,2,7.0,3,Email,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66181,2024-08-09,CUST_2491,West,Electronics,Smartphone Alpha,1,700,700,250.0,0,5.6,1,Organic,Supplier_X,Completed,0,3.0,"Love it, works perfectly."
+66182,2024-08-09,CUST_2109,North,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,2,Email,Supplier_D,Completed,0,5.0,Good value for money.
+66183,2024-08-10,CUST_0243,West,Electronics,Tablet Pro,1,800,800,235.0,15,6.0,2,Facebook Ads,Supplier_X,Completed,0,4.0,Exceeded expectations.
+66184,10/08/2024,CUST_1405,North,Electronics,Laptop Pro X,1,"$1,500",1500,480.0,20,10.0,2,Google Ads,Supplier_B,Completed,0,5.0,Five stars!
+66185,2024-08-10,CUST_1927,North ,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,2,Organic,Supplier_C,Completed,0,,Good value for money.
+66186,2024-08-10,CUST_1475,North,Electronics,Smartphone Alpha,1,700,700,250.0,0,5.6,4,Organic,Supplier_C,Completed,0,5.0,
+66187,2024-08-10,CUST_2460,North,Accessories,Gaming Mouse,1,50,50,28.0,2,5.4,4,Email,Supplier_C,Completed,0,4.0,Good value for money.
+66188,2024-08-10,CUST_0527,West,Audio,Bluetooth Speaker,1,80,80,40.0,0,6.6,4,Direct,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66189,2024-08-11,CUST_0126,East,Electronics,Laptop Pro X,2,1500,3000,985.0,15,15.0,5,Facebook Ads,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66190,11/08/2024,CUST_1964,North,Electronics,4K Monitor,1,400,400,130.0,20,15.0,14,Google Ads,Supplier_B,Completed,0,2.0,
+66191,2024-08-11,CUST_1002,North,Electronics,Laptop Pro X,1,1500,1500,485.0,15,10.0,1,Facebook Ads,Supplier_C,Completed,0,5.0,"Love it, works perfectly."
+66192,2024-08-11,CUST_0164,South,Electronics,Smartphone Alpha,1,700,700,230.0,20,5.6,4,Google Ads,Supplier_A,Completed,0,5.0,"Great product, fast shipping!"
+66193,2024-08-11,CUST_0370,North,Electronics,Smartphone Z,1,900,900,300.0,0,5.6,3,Direct,Supplier_A,Completed,0,3.0,Exceeded expectations.
+66194,2024-08-12,CUST_2122,West,Accessories,Gaming Mouse,1,50,50,20.0,10,5.4,5,Referral,Supplier_B,Completed,0,4.0,"Great product, fast shipping!"
+66195,2024-08-12,CUST_1150,West,Electronics,4K Monitor,1,400,0,-275.0,10,15.0,4,Referral,Supplier_A,Returned,1,2.0,Just didn't like it.
+66196,2024-08-12,CUST_1575,North,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,2,Direct,Supplier_X,Completed,0,5.0,"Love it, works perfectly."
+66197,2024-08-12,CUST_0573,East,Accessories,Gaming Mouse,1,50,50,30.0,0,5.4,1,Direct,Supplier_X,Completed,0,5.0,Five stars!
+66198,2024-08-12,CUST_0830,West,Electronics,Smartphone Z,1,900,900,285.0,15,5.6,3,Unknown,Supplier_D,Completed,0,5.0,"Love it, works perfectly."
+66199,2024-08-13,CUST_0140,South,Accessories,Mechanical Keyboard,1,120,120,40.0,10,7.0,4,Referral,Supplier_C,Completed,0,4.0,"Great product, fast shipping!"
+66200,2024-08-13,CUST_0164,South,Electronics,Smartphone Alpha,1,700,700,230.0,20,5.6,4,Google Ads,Supplier_A,Completed,0,5.0,"Great product, fast shipping!"
+66201,13/08/2024,CUST_0540,North,Audio,Wireless Headphones,1,200,200,70.0,10,6.0,4,Referral,Supplier_A,Completed,0,4.0,Good value for money.
+66202,2024-08-13,CUST_1642,North,Electronics,Laptop Pro X,1,1500,1500,480.0,20,10.0,3,Google Ads,Supplier_X,Completed,0,3.0,Exceeded expectations.
+66203,2024-08-13,CUST_1300,South,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,5,Unknown,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66204,2024-08-14,CUST_0948,North,Accessories,Gaming Mouse,1,50,50,30.0,0,5.4,5,Organic,Supplier_D,Completed,0,4.0,Good value for money.
+66205,2024-08-14,CUST_1764,East,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Unknown,Supplier_C,Completed,0,5.0,"Great product, fast shipping!"
+66206,14/08/2024,CUST_2076,South,Electronics,Laptop Pro X,1,1500,1500,498.0,2,10.0,4,Email,Supplier_D,Completed,0,5.0,"Love it, works perfectly."
+66207,2024-08-14,CUST_2308,West,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,3,Organic,Supplier_X,Completed,0,,Good value for money.
+66208,14/08/2024,CUST_0133,South,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,2,Direct,Supplier_C,Completed,0,5.0,Exceeded expectations.
+66209,2024-08-14,CUST_0111,East,Electronics,Smartphone Alpha,1,700,0,-455.6,0,5.6,4,Direct,Supplier_D,Returned,1,2.0,
+66210,2024-08-14,CUST_2441,East,Audio,Bluetooth Speaker,5,$80,400,200.0,0,13.0,5,Organic,Supplier_X,Completed,0,4.0,"Love it, works perfectly."
+66211,2024-08-15,CUST_0809,East,Accessories,Mechanical Keyboard,1,120,120,35.0,15,7.0,2,Facebook Ads,Supplier_A,Completed,0,4.0,"Love it, works perfectly."
+66212,2024-08-15,CUST_0122,East,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,4,Direct,Supplier_A,Completed,0,5.0,
+66213,2024-08-15,CUST_1863,West,Electronics,Smartphone Z,2,900,1800,598.0,2,6.2,2,Email,Supplier_X,Completed,0,4.0,Exceeded expectations.
+66214,2024-08-15,CUST_1314,South,Accessories,Mechanical Keyboard,1,120,0,-79.0,2,7.0,3,Email,Supplier_X,Returned,1,3.0,Just didn't like it.
+66215,2024-08-15,CUST_0300,West,Electronics,4K Monitor,1,400,400,150.0,0,15.0,5,Direct,Supplier_X,Completed,0,4.0,
+66216,15/08/2024,CUST_0801,West,Electronics,Tablet Pro,1,800,800,235.0,15,6.0,3,Facebook Ads,Supplier_D,Completed,0,4.0,"Great product, fast shipping!"
+66217,2024-08-16,CUST_2476,South,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,14,Organic,Supplier_X,Completed,0,1.0,
+66218,2024-08-16,CUST_1840,East,Audio,Wireless Headphones,1,200,200,80.0,0,6.0,4,Organic,Supplier_C,Completed,0,4.0,Exceeded expectations.
+66219,2024-08-16,CUST_1962,West,Electronics,Smartphone Z,2,900,1800,580.0,20,6.2,1,Google Ads,Supplier_X,Completed,0,,Exceeded expectations.
+66220,2024-08-16,CUST_1973,East,Accessories,Gaming Mouse,1,50,50,10.0,20,5.4,3,Google Ads,Supplier_A,Completed,0,,
+66221,2024-08-16,CUST_1227,North,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,1,Referral,Supplier_C,Completed,0,5.0,
+66222,2024-08-16,CUST_1631,South,Electronics,Smartphone Alpha,2,$700,1400,500.0,0,6.2,2,Direct,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66223,2024-08-17,CUST_1477,East,Accessories,Mechanical Keyboard,1,120,120,35.0,15,7.0,4,Facebook Ads,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66224,2024-08-17,CUST_1210,South,Wearables,SmartWatch V2,2,300,600,225.0,15,5.4,4,Facebook Ads,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66225,2024-08-17,CUST_0138,West,Audio,Wireless Headphones,1,$200,200,60.0,20,6.0,3,Unknown,Supplier_C,Completed,0,4.0,Five stars!
+66226,17/08/2024,CUST_0992,West,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,2,Direct,Supplier_D,Completed,0,5.0,Exceeded expectations.
+66227,2024-08-18,CUST_2173,North,Audio,Wireless Headphones,1,200,200,60.0,20,6.0,3,Google Ads,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66228,2024-08-18,CUST_1250,East,Accessories,Gaming Mouse,2,50,100,40.0,20,5.8,2,Google Ads,Supplier_X,Completed,0,5.0,Good value for money.
+66229,2024-08-18,CUST_1654,North,Electronics,Smartphone Z,2,900,1800,580.0,20,6.2,5,Google Ads,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66230,2024-08-18,CUST_0362,East,Electronics,Smartphone Alpha,1,700,700,250.0,0,5.6,4,Organic,Supplier_X,Completed,0,5.0,
+66231,2024-08-18,CUST_0220,East,Electronics,Laptop Air,2,1000,2000,600.0,0,11.0,4,Unknown,Supplier_D,Completed,0,,Good value for money.
+66232,2024-08-18,CUST_1602,West,Electronics,Laptop Air,1,1000,1000,290.0,10,8.0,2,Referral,Supplier_C,completed,0,4.0,Five stars!
+66233,2024-08-18,CUST_1555,North,Accessories,Fast Charger,1,30,30,5.0,15,5.2,3,Facebook Ads,Supplier_B,Completed,0,3.0,"Great product, fast shipping!"
+66234,2024-08-19,CUST_2308,West,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,3,Organic,Supplier_X,Completed,0,,Good value for money.
+66235,2024-08-19,CUST_1408,East,Accessories,Fast Charger,1,30,30,18.0,2,5.2,4,Email,Supplier_C,Completed,0,5.0,Good value for money.
+66236,2024-08-19,CUST_1800,South,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,2,Organic,Supplier_D,Completed,0,,"Love it, works perfectly."
+66237,2024-08-19,CUST_0035,North,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,2,Organic,Supplier_A,Completed,0,4.0,Five stars!
+66238,2024-08-19,CUST_0724,East,Electronics,4K Monitor,1,400,400,130.0,20,15.0,1,Google Ads,Supplier_D,Completed,0,3.0,Five stars!
+66239,2024-08-19,CUST_1668,North,Accessories,Fast Charger,1,$30,30,18.0,2,5.2,4,Email,Supplier_B,Completed,0,3.0,Five stars!
+66240,2024-08-19,CUST_1405,North,Electronics,Laptop Pro X,1,"$1,500",1500,480.0,20,10.0,2,Google Ads,Supplier_B,Completed,0,5.0,Five stars!
+66241,2024-08-20,CUST_0948,North,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,5,Organic,Supplier_D,Completed,0,5.0,Exceeded expectations.
+66242,2024-08-20,CUST_1555,North,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,4,Direct,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66243,2024-08-20,CUST_2491,West,Electronics,Smartphone Alpha,1,700,700,250.0,0,5.6,1,Organic,Supplier_X,Completed,0,3.0,"Love it, works perfectly."
+66244,20/08/2024,CUST_2065,South,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,3,Referral,Supplier_C,Completed,0,5.0,Good value for money.
+66245,2024-08-20,CUST_1258,East,Wearables,SmartWatch V2,2,300,600,240.0,0,5.4,5,Organic,Supplier_B,Completed,0,4.0,Five stars!
+66246,2024-08-20,CUST_1450,West,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,2,Referral,Supplier_C,Completed,0,5.0,"Love it, works perfectly."
+66247,2024-08-20,CUST_0339,East,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,3,Email,Supplier_A,Completed,0,3.0,Good value for money.
+66248,2024-08-21,CUST_0905,East,Electronics,Tablet Pro,1,800,800,235.0,15,6.0,2,Facebook Ads,Supplier_C,Completed,0,4.0,"Great product, fast shipping!"
+66249,21/08/2024,CUST_2293,South,Electronics,Smartphone Z,1,900,900,290.0,10,5.6,4,Referral,Supplier_B,Completed,0,5.0,Five stars!
+66250,2024-08-21,CUST_2071,South,Electronics,Laptop Air,1,1000,1000,285.0,15,8.0,2,Facebook Ads,Supplier_C,Completed,0,3.0,
+66251,2024-08-21,CUST_1971,South,Electronics,Smartphone Alpha,1,$700,0,-455.6,0,5.6,4,Direct,Supplier_X,Returned,1,1.0,Defective item. Terrible quality from this supplier!
+66252,2024-08-21,CUST_2317,North,Electronics,4K Monitor,1,400,400,148.0,2,15.0,3,Email,Supplier_B,Completed,0,4.0,Good value for money.
+66253,2024-08-21,CUST_0810,West,Electronics,4K Monitor,1,400,400,150.0,0,15.0,4,Organic,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66254,2024-08-21,CUST_0371,South,Electronics,Tablet Pro,1,800,800,235.0,15,6.0,2,Facebook Ads,Supplier_A,Completed,0,4.0,"Love it, works perfectly."
+66255,2024-08-22,CUST_1607,East,Electronics,Laptop Air,1,1000,1000,285.0,15,8.0,2,Facebook Ads,Supplier_A,Completed,0,5.0,
+66256,2024-08-22,CUST_1779,South,Accessories,Mechanical Keyboard,2,120,240,100.0,0,9.0,5,Direct,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66257,2024-08-22,CUST_1308,North,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,2,Organic,Supplier_D,Completed,0,5.0,Exceeded expectations.
+66258,2024-08-22,CUST_1308,South,Electronics,Laptop Pro X,1,1500,1500,485.0,15,10.0,4,Unknown,Supplier_X,Completed,0,5.0,Good value for money.
+66259,2024-08-22,CUST_1212,South,Electronics,Laptop Pro X,1,1500,1500,490.0,10,10.0,2,Referral,Supplier_D,Completed,0,4.0,Exceeded expectations.
+66260,2024-08-23,CUST_2263,East,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,4,Organic,Supplier_C,Completed,0,4.0,Good value for money.
+66261,2024-08-23,CUST_0140,South,Accessories,Mechanical Keyboard,1,120,120,40.0,10,7.0,4,Referral,Supplier_C,Completed,0,4.0,"Great product, fast shipping!"
+66262,23/08/2024,CUST_0368,East,Accessories,Gaming Mouse,1,50,50,28.0,2,5.4,4,Email,Supplier_C,Completed,0,5.0,Exceeded expectations.
+66263,2024-08-24,CUST_0546,East,Electronics,Smartphone Alpha,1,700,700,235.0,15,5.6,4,Facebook Ads,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66264,2024-08-24,CUST_0497,North,Electronics,Tablet Pro,1,800,800,248.0,2,6.0,4,Email,Supplier_C,completed,0,5.0,Five stars!
+66265,2024-08-25,CUST_0092,West,Electronics,Laptop Pro X,2,1500,3000,985.0,15,15.0,4,Unknown,Supplier_X,Completed,0,4.0,"Great product, fast shipping!"
+66266,2024-08-25,CUST_2242,North,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,4,Organic,Supplier_D,Completed,0,5.0,Five stars!
+66267,2024-08-25,CUST_0473,East,Accessories,Mechanical Keyboard,1,120,120,30.0,20,7.0,3,Google Ads,Supplier_B,Completed,0,3.0,"Love it, works perfectly."
+66268,25/08/2024,CUST_2109,North,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,2,Email,Supplier_D,Completed,0,5.0,Good value for money.
+66269,2024-08-25,CUST_0830,West,Audio,Wireless Headphones,2,200,400,145.0,15,7.0,2,Facebook Ads,Supplier_A,Completed,0,4.0,"Love it, works perfectly."
+66270,2024-08-26,CUST_2122,West,Accessories,Gaming Mouse,1,50,50,20.0,10,5.4,5,Referral,Supplier_B,Completed,0,4.0,"Great product, fast shipping!"
+66271,2024-08-26,CUST_2318,South,Accessories,Gaming Mouse,1,50,50,28.0,2,5.4,2,Email,Supplier_X,Completed,0,4.0,Five stars!
+66272,2024-08-26,CUST_1809,South,Audio,Bluetooth Speaker,1,80,80,20.0,20,6.6,16,Google Ads,Supplier_X,Completed,0,1.0,Not as described. Arrived too late.
+66273,2024-08-26,CUST_1424,North,Electronics,Laptop Air,1,1000,1000,285.0,15,8.0,3,Facebook Ads,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66274,2024-08-26,CUST_0724,South,Electronics,Laptop Pro X,1,1500,1500,490.0,10,10.0,3,Referral,Supplier_X,Completed,0,5.0,Good value for money.
+66275,2024-08-27,CUST_0502,West,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,2,Referral,Supplier_C,Completed,0,5.0,Five stars!
+66276,2024-08-27,CUST_0543,North,Accessories,Mechanical Keyboard,1,120,120,48.0,2,7.0,1,Email,Supplier_C,Completed,0,5.0,
+66277,2024-08-27,CUST_0563,West,Wearables,SmartWatch V2,5,300,1500,580.0,20,6.0,10,Google Ads,Supplier_B,Completed,0,2.0,Battery life is terrible. Arrived too late.
+66278,2024-08-27,CUST_0588,West,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,4,Organic,Supplier_C,Completed,0,3.0,Exceeded expectations.
+66279,27/08/2024,CUST_1834,West,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,13,Organic,Supplier_A,Completed,0,2.0,Arrived damaged. Arrived too late.
+66280,2024-08-28,CUST_0970,South ,Audio,Wireless Headphones,1,200,200,80.0,0,6.0,3,Direct,Supplier_X,Completed,0,5.0,Good value for money.
+66281,2024-08-28,CUST_0588,West,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,4,Organic,Supplier_C,Completed,0,3.0,Exceeded expectations.
+66282,2024-08-28,CUST_0286,East ,Electronics,Smartphone Z,1,900,900,285.0,15,5.6,4,Facebook Ads,Supplier_A,Completed,0,5.0,
+66283,2024-08-29,CUST_0680,west,Electronics,Smartphone Alpha,1,700,700,248.0,2,5.6,4,Email,Supplier_D,Completed,0,4.0,"Love it, works perfectly."
+66284,29/08/2024,CUST_1516,North,Audio,Wireless Headphones,1,200,200,70.0,10,6.0,6,Referral,Supplier_B,Completed,0,3.0,Exceeded expectations.
+66285,2024-08-29,CUST_2458,West,Electronics,Tablet Pro,5,800,4000,1250.0,0,10.0,2,Direct,Supplier_C,Completed,0,4.0,"Love it, works perfectly."
+66286,29/08/2024,CUST_0536,North,Electronics,4K Monitor,1,400,400,140.0,10,15.0,4,Referral,Supplier_C,Completed,0,5.0,"Love it, works perfectly."
+66287,2024-08-29,CUST_1602,West,Electronics,Laptop Air,1,1000,1000,290.0,10,8.0,2,Referral,Supplier_C,completed,0,4.0,Five stars!
+66288,2024-08-29,CUST_0356,West,Accessories,Gaming Mouse,1,50,50,10.0,20,5.4,2,Unknown,Supplier_B,Completed,0,4.0,Good value for money.
+66289,2024-08-30,CUST_2123,North,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,5,Referral,Supplier_B,Completed,0,3.0,"Great product, fast shipping!"
+66290,2024-08-30,CUST_0130,North,Accessories,Mechanical Keyboard,1,120,120,30.0,20,7.0,1,Google Ads,Supplier_D,Completed,0,5.0,
+66291,2024-08-30,CUST_1993,West,Accessories,Gaming Mouse,1,50,50,20.0,10,5.4,12,Referral,Supplier_D,Completed,0,1.0,Arrived damaged. Arrived too late.
+66292,2024-08-30,CUST_0970,South ,Audio,Wireless Headphones,1,200,200,80.0,0,6.0,3,Direct,Supplier_X,Completed,0,5.0,Good value for money.
+66293,30/08/2024,CUST_1439,north,Electronics,4K Monitor,1,400,400,130.0,20,15.0,4,Google Ads,Supplier_D,Completed,0,4.0,"Love it, works perfectly."
+66294,2024-08-31,CUST_2122,West,Audio,Bluetooth Speaker,1,80,80,30.0,10,6.6,13,Referral,Supplier_D,Completed,0,1.0,Waste of money. Arrived too late.
+66295,31/08/2024,CUST_1607,East,Electronics,Laptop Air,1,1000,1000,285.0,15,8.0,2,Facebook Ads,Supplier_A,Completed,0,5.0,
+66296,2024-08-31,CUST_1927,North,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Organic,Supplier_A,Completed,0,4.0,"Love it, works perfectly."
+66297,31/08/2024,CUST_1132,North,Accessories,Gaming Mouse,1,50,50,15.0,15,5.4,1,Facebook Ads,Supplier_D,Completed,0,5.0,Good value for money.
+66298,2024-08-31,CUST_1979,west,Electronics,Smartphone Alpha,1,$700,700,235.0,15,5.6,5,Facebook Ads,Supplier_B,Completed,0,3.0,"Great product, fast shipping!"
+66299,2024-09-01,CUST_2224,South,Accessories,Mechanical Keyboard,1,120,120,40.0,10,7.0,3,Unknown,Supplier_D,Completed,0,4.0,Good value for money.
+66300,2024-09-01,CUST_2379,East,Accessories,Fast Charger,1,30,30,20.0,0,5.2,5,Organic,Supplier_C,Completed,0,5.0,Exceeded expectations.
+66301,2024-09-01,CUST_1827,East,Electronics,Smartphone Z,2,900,1800,580.0,20,6.2,1,Google Ads,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66302,2024-09-02,CUST_2299,East ,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,4,Organic,Supplier_A,Completed,0,2.0,
+66303,2024-09-02,CUST_1327,South,Electronics,Tablet Pro,1,800,800,230.0,20,6.0,9,Google Ads,Supplier_D,Completed,0,2.0,Arrived damaged. Arrived too late.
+66304,2024-09-02,CUST_0879,North,Wearables,SmartWatch V2,1,300,300,100.0,20,5.2,4,Google Ads,Supplier_D,Completed,0,5.0,Exceeded expectations.
+66305,2024-09-02,CUST_1619,West,Wearables,SmartWatch V2,1,300,300,105.0,15,5.2,3,Facebook Ads,Supplier_X,Completed,0,5.0,"Love it, works perfectly."
+66306,2024-09-02,CUST_2103,South,Electronics,Smartphone Z,2,900,1800,600.0,0,6.2,4,Direct,Supplier_C,Completed,0,4.0,Exceeded expectations.
+66307,03/09/2024,CUST_1001,South,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,2,Email,Supplier_B,Completed,0,5.0,Five stars!
+66308,2024-09-03,CUST_1140,South,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Organic,Supplier_D,Completed,0,5.0,Exceeded expectations.
+66309,2024-09-03,CUST_1097,West,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,4,Organic,Supplier_X,Completed,0,,Five stars!
+66310,03/09/2024,CUST_0283,East,Electronics,Smartphone Z,1,900,900,298.0,2,5.6,1,Email,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66311,2024-09-03,CUST_0273,East,Electronics,4K Monitor,1,400,400,130.0,20,15.0,2,Google Ads,Supplier_C,Completed,0,4.0,
+66312,2024-09-03,CUST_0282,South,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,4,Referral,Supplier_B,completed,0,5.0,
+66313,2024-09-04,CUST_1604,West,Electronics,Laptop Pro X,1,1500,0,-1012.0,2,10.0,2,Email,Supplier_A,Returned,1,1.0,Just didn't like it.
+66314,04/09/2024,CUST_0767,South,Audio,Bluetooth Speaker,1,80,80,40.0,0,6.6,13,Direct,Supplier_C,Completed,0,2.0,Shipping took forever. Arrived too late.
+66315,2024-09-04,CUST_1156,West,Electronics,Laptop Pro X,1,1500,1500,498.0,2,10.0,3,Email,Supplier_D,Completed,0,4.0,
+66316,2024-09-04,CUST_1604,West,Electronics,Laptop Pro X,1,1500,0,-1012.0,2,10.0,2,Email,Supplier_A,Returned,1,1.0,Just didn't like it.
+66317,2024-09-04,CUST_0103,South,Accessories,Mechanical Keyboard,1,120,120,48.0,2,7.0,2,Email,Supplier_D,Completed,0,5.0,"Love it, works perfectly."
+66318,2024-09-05,CUST_1712,South,Electronics,4K Monitor,1,400,400,140.0,10,15.0,12,Referral,Supplier_X,Completed,0,2.0,Customer service was rude. Arrived too late.
+66319,2024-09-05,CUST_1220,West ,Electronics,Tablet Pro,2,800,1600,498.0,2,7.0,4,Email,Supplier_B,Completed,0,5.0,Good value for money.
+66320,2024-09-05,CUST_1697,East,Electronics,Tablet Pro,1,800,800,235.0,15,6.0,4,Facebook Ads,Supplier_B,Completed,0,,
+66321,2024-09-05,CUST_1963 ,South,Accessories,Fast Charger,1,30,30,20.0,0,5.2,5,Organic,Supplier_X,Completed,0,5.0,Good value for money.
+66322,2024-09-05,CUST_1879,West,Electronics,Smartphone Alpha,1,700,700,240.0,10,5.6,2,Unknown,Supplier_D,Completed,0,,Exceeded expectations.
+66323,2024-09-06,CUST_0980,East,Accessories,Mechanical Keyboard,1,120,120,48.0,2,7.0,4,Email,Supplier_C,Completed,0,3.0,Five stars!
+66324,2024-09-06,CUST_1690,North,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,1,Organic,Supplier_B,Completed,0,5.0,Exceeded expectations.
+66325,2024-09-07,CUST_1979,West,Electronics,Tablet Pro,5,800,4000,1235.0,15,10.0,7,Facebook Ads,Supplier_D,Completed,0,4.0,"Love it, works perfectly."
+66326,2024-09-07,CUST_0198,South,Accessories,Fast Charger,1,30,30,5.0,15,5.2,4,Facebook Ads,Supplier_D,Completed,0,5.0,Good value for money.
+66327,2024-09-07,CUST_2160,South,Wearables,SmartWatch V2,1,300,300,100.0,20,5.2,2,Google Ads,Supplier_C,Completed,0,5.0,
+66328,2024-09-07,CUST_0380,East,Accessories,Gaming Mouse,1,50,50,10.0,20,5.4,3,Google Ads,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66329,2024-09-07,CUST_2228,North,Accessories,Mechanical Keyboard,2,120,240,85.0,15,9.0,3,Facebook Ads,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66330,2024-09-07,CUST_0326,East,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,4,Referral,Supplier_C,Completed,0,3.0,Five stars!
+66331,2024-09-07,CUST_0508,North,Electronics,Laptop Air,1,1000,1000,285.0,15,8.0,4,Facebook Ads,Supplier_C,Completed,0,4.0,Good value for money.
+66332,2024-09-07,CUST_0503,North,Electronics,4K Monitor,1,400,400,148.0,2,15.0,1,Email,Supplier_X,Completed,0,5.0,"Love it, works perfectly."
+66333,2024-09-07,CUST_0987,east,Electronics,Laptop Pro X,1,1500,1500,498.0,2,10.0,4,Email,Supplier_X,Completed,0,5.0,Five stars!
+66334,07/09/2024,CUST_1927,North ,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,2,Organic,Supplier_C,Completed,0,,Good value for money.
+66335,08/09/2024,CUST_0987,east,Electronics,Laptop Pro X,1,1500,1500,498.0,2,10.0,4,Email,Supplier_X,Completed,0,5.0,Five stars!
+66336,2024-09-08,CUST_1086,South,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,4,Direct,Supplier_C,Completed,0,4.0,
+66337,2024-09-08,CUST_0902,North,Electronics,Smartphone Z,1,900,900,280.0,20,5.6,4,Google Ads,Supplier_C,Completed,0,5.0,"Great product, fast shipping!"
+66338,08/09/2024,CUST_1642,North,Electronics,Laptop Pro X,1,1500,1500,480.0,20,10.0,3,Google Ads,Supplier_X,Completed,0,3.0,Exceeded expectations.
+66339,2024-09-08,CUST_2465,East,Electronics,Tablet Pro,1,800,800,230.0,20,6.0,5,Google Ads,Supplier_X,Completed,0,5.0,Five stars!
+66340,2024-09-08,CUST_0170,North,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,3,Referral,Supplier_X,Completed,0,5.0,"Love it, works perfectly."
+66341,09/09/2024,CUST_1464,North,Electronics,Smartphone Z,1,900,900,290.0,10,5.6,2,Referral,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66342,2024-09-09,CUST_2065,South,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,3,Referral,Supplier_C,Completed,0,5.0,Good value for money.
+66343,2024-09-09,CUST_0041,West,Electronics,Smartphone Z,2,$900,1800,580.0,20,6.2,4,Google Ads,Supplier_D,Completed,0,4.0,Five stars!
+66344,2024-09-09,CUST_1009,East,Electronics,4K Monitor,1,400,400,150.0,0,15.0,2,Direct,Supplier_A,Completed,0,4.0,Exceeded expectations.
+66345,2024-09-09,CUST_1826,South,Accessories,Fast Charger,1,30,30,20.0,0,5.2,4,Unknown,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66346,2024-09-09,CUST_0086,South,Wearables,SmartWatch V2,1,300,300,118.0,2,5.2,4,Email,Supplier_B,Completed,0,5.0,"Great product, fast shipping!"
+66347,2024-09-09,CUST_1394,East,Audio,Wireless Headphones,1,200,200,65.0,15,6.0,4,Facebook Ads,Supplier_D,Completed,0,1.0,Arrived damaged. Arrived too late.
+66348,2024-09-09,CUST_0371,South,Electronics,4K Monitor,1,400,400,130.0,20,15.0,4,Google Ads,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66349,2024-09-09,CUST_1989,East,Accessories,Gaming Mouse,1,50,0,-25.4,0,5.4,6,Organic,Supplier_C,Returned,1,,Just didn't like it.
+66350,2024-09-09,CUST_2475,South,Electronics,4K Monitor,1,400,400,150.0,0,15.0,3,Unknown,Supplier_A,Completed,0,,
+66351,2024-09-10,CUST_0207,West,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Organic,Supplier_D,Completed,0,4.0,Five stars!
+66352,2024-09-10,CUST_1295,East,Electronics,4K Monitor,1,400,400,150.0,0,15.0,4,Organic,Supplier_C,Completed,0,4.0,Exceeded expectations.
+66353,10/09/2024,CUST_1607,East,Electronics,Laptop Air,1,1000,1000,285.0,15,8.0,2,Facebook Ads,Supplier_A,Completed,0,5.0,
+66354,2024-09-10,CUST_1143,East ,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,2,Organic,Supplier_X,Completed,0,5.0,Good value for money.
+66355,2024-09-10,CUST_2038,East,Audio,Wireless Headphones,1,200,200,65.0,15,6.0,13,Facebook Ads,Supplier_B,Completed,0,,Not as described. Arrived too late.
+66356,2024-09-10,CUST_2448,North,Electronics,Smartphone Z,1,900,900,285.0,15,5.6,12,Facebook Ads,Supplier_X,Completed,0,2.0,Waste of money. Arrived too late.
+66357,2024-09-11,CUST_0097,South,Electronics,Laptop Air,2,1000,2000,600.0,0,11.0,5,Direct,Supplier_C,Completed,0,4.0,Exceeded expectations.
+66358,2024-09-11,CUST_1983,North,Audio,Bluetooth Speaker,1,80,80,30.0,10,6.6,3,Referral,Supplier_X,Completed,0,3.0,Good value for money.
+66359,11/09/2024,CUST_1864,North,Wearables,SmartWatch V2,1,300,300,105.0,15,5.2,3,Facebook Ads,Supplier_B,Completed,0,,Good value for money.
+66360,2024-09-11,CUST_2189,South,Accessories,Mechanical Keyboard,1,$120,120,50.0,0,7.0,4,Organic,Supplier_A,Completed,0,5.0,"Great product, fast shipping!"
+66361,2024-09-11,CUST_1308,South,Electronics,Laptop Pro X,1,1500,1500,485.0,15,10.0,4,Unknown,Supplier_X,Completed,0,5.0,Good value for money.
+66362,2024-09-11,CUST_0630,North,Electronics,Tablet Pro,2,800,"1,600",498.0,2,7.0,1,Email,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66363,12/09/2024,CUST_1097,West,Accessories,Gaming Mouse,2,50,100,60.0,0,5.8,3,Unknown,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66364,2024-09-12,CUST_1450,West,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,2,Referral,Supplier_C,Completed,0,5.0,"Love it, works perfectly."
+66365,12/09/2024,CUST_0130,south,Electronics,Smartphone Z,1,900,900,298.0,2,5.6,7,Email,Supplier_A,Completed,0,5.0,Good value for money.
+66366,2024-09-12,CUST_1516,North,Audio,Wireless Headphones,1,200,200,70.0,10,6.0,6,Referral,Supplier_B,Completed,0,3.0,Exceeded expectations.
+66367,2024-09-12,CUST_2497,South,Accessories,Fast Charger,1,30,30,20.0,0,5.2,5,Organic,Supplier_B,Completed,0,4.0,"Love it, works perfectly."
+66368,2024-09-13,CUST_0027,West,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,5,Organic,Supplier_C,Completed,0,4.0,"Love it, works perfectly."
+66369,2024-09-13,CUST_1661,South,Electronics,Laptop Air,1,"$1,000",1000,290.0,10,8.0,3,Unknown,Supplier_A,Completed,0,,
+66370,2024-09-13,CUST_0545,East,Wearables,SmartWatch V2,1,300,300,118.0,2,5.2,4,Email,Supplier_B,Completed,0,5.0,Exceeded expectations.
+66371,2024-09-13,CUST_0239,South,Wearables,SmartWatch V2,1,300,0,-195.2,10,5.2,4,Referral,Supplier_A,Returned,1,3.0,
+66372,2024-09-14,CUST_1799,East,Accessories,Gaming Mouse,1,50,50,15.0,15,5.4,7,Facebook Ads,Supplier_C,Completed,0,,Shipping took forever. Arrived too late.
+66373,2024-09-14,CUST_1086,South,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,4,Direct,Supplier_C,Completed,0,4.0,
+66374,2024-09-14,CUST_0980,East,Accessories,Mechanical Keyboard,1,120,120,48.0,2,7.0,4,Email,Supplier_C,Completed,0,3.0,Five stars!
+66375,2024-09-14,CUST_2278,North,Accessories,Mechanical Keyboard,1,120,120,40.0,10,7.0,4,Referral,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66376,2024-09-14,CUST_1992,East,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,4,Organic,Supplier_A,Completed,0,,Five stars!
+66377,2024-09-14,CUST_2183,North,Audio,Bluetooth Speaker,1,80,80,20.0,20,6.6,4,Google Ads,Supplier_X,Completed,0,5.0,
+66378,2024-09-14,CUST_1792,East,Electronics,Tablet Pro,1,800,800,235.0,15,6.0,3,Facebook Ads,Supplier_A,Completed,0,4.0,"Great product, fast shipping!"
+66379,2024-09-15,CUST_1405,North,Electronics,Laptop Pro X,1,"$1,500",1500,480.0,20,10.0,2,Google Ads,Supplier_B,Completed,0,5.0,Five stars!
+66380,2024-09-15,CUST_2092,West,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,3,Organic,Supplier_B,Completed,0,,Five stars!
+66381,2024-09-15,CUST_1227,East,Wearables,SmartWatch V2,2,300,600,220.0,20,5.4,4,Google Ads,Supplier_B,Completed,0,5.0,Five stars!
+66382,2024-09-15,CUST_2317,North,Electronics,4K Monitor,1,400,400,148.0,2,15.0,3,Email,Supplier_B,Completed,0,4.0,Good value for money.
+66383,15/09/2024,CUST_1642,North,Electronics,Laptop Pro X,1,1500,1500,480.0,20,10.0,3,Google Ads,Supplier_X,Completed,0,3.0,Exceeded expectations.
+66384,2024-09-16,CUST_2434,West,Electronics,4K Monitor,1,400,400,148.0,2,15.0,2,Email,Supplier_A,Completed,0,4.0,Good value for money.
+66385,2024-09-16,CUST_0490,West,Accessories,Gaming Mouse,1,50,50,10.0,20,5.4,5,Google Ads,Supplier_C,Completed,0,5.0,Exceeded expectations.
+66386,16/09/2024,CUST_0294,North,Electronics,Smartphone Alpha,1,700,700,250.0,0,5.6,5,Organic,Supplier_B,Completed,0,4.0,Five stars!
+66387,2024-09-16,CUST_1235,South,Electronics,Laptop Air,2,1000,2000,600.0,0,11.0,5,Direct,Supplier_C,Completed,0,5.0,"Love it, works perfectly."
+66388,2024-09-17,CUST_2074,South,Electronics,Laptop Air,2,1000,2000,585.0,15,11.0,2,Facebook Ads,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66389,2024-09-17,CUST_0511,East,Electronics,Smartphone Alpha,1,700,700,240.0,10,5.6,4,Referral,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66390,17/09/2024,CUST_0901,North,Electronics,Smartphone Alpha,1,700,700,235.0,15,5.6,3,Unknown,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66391,2024-09-18,CUST_0314,East,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,6,Organic,Supplier_B,Completed,0,5.0,Good value for money.
+66392,2024-09-18,CUST_1610,East,Audio,Bluetooth Speaker,1,80,80,25.0,15,6.6,4,facebook ads,Supplier_D,Completed,0,3.0,"Great product, fast shipping!"
+66393,2024-09-19,CUST_1540,East,Accessories,Mechanical Keyboard,1,120,120,40.0,10,7.0,2,Referral,Supplier_X,Completed,0,3.0,Good value for money.
+66394,2024-09-19,CUST_2350,East,Electronics,Laptop Pro X,2,1500,3000,1000.0,0,15.0,12,Organic,Supplier_C,Completed,0,1.0,Customer service was rude. Arrived too late.
+66395,19/09/2024,CUST_0033,South,Accessories,Mechanical Keyboard,5,120,600,248.0,2,15.0,2,Email,Supplier_C,Completed,0,4.0,Five stars!
+66396,2024-09-20,CUST_2475,South,Electronics,4K Monitor,1,400,400,150.0,0,15.0,3,Unknown,Supplier_A,Completed,0,,
+66397,20/09/2024,CUST_1097,West,Accessories,Gaming Mouse,2,50,100,60.0,0,5.8,3,Unknown,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66398,2024-09-20,CUST_0164,South,Electronics,Laptop Air,1,1000,1000,280.0,20,8.0,4,Google Ads,Supplier_C,Completed,0,4.0,Five stars!
+66399,2024-09-20,CUST_1472,South,Accessories,Mechanical Keyboard,1,120,120,48.0,2,7.0,7,Email,Supplier_X,Completed,0,,Good value for money.
+66400,20/09/2024,CUST_2074,South,Electronics,Laptop Air,2,1000,2000,585.0,15,11.0,2,Facebook Ads,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66401,2024-09-20,CUST_2327,East,Electronics,Laptop Pro X,1,1500,1500,485.0,15,10.0,2,Facebook Ads,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66402,2024-09-21,CUST_0519,north,Accessories,Mechanical Keyboard,1,120,120,35.0,15,7.0,3,Facebook Ads,Supplier_X,Completed,0,4.0,Good value for money.
+66403,2024-09-21,CUST_1344,West ,Electronics,Smartphone Z,5,900,4500,1485.0,15,8.0,5,Facebook Ads,Supplier_X,Completed,0,5.0,"Great product, fast shipping!"
+66404,21/09/2024,CUST_0713,North ,Electronics,Laptop Air,1,1000,1000,300.0,0,8.0,5,Direct,Supplier_X,Completed,0,,"Love it, works perfectly."
+66405,21/09/2024,CUST_0300,West ,Audio,Wireless Headphones,1,$200,200,80.0,0,6.0,2,Direct,Supplier_X,Completed,0,,"Love it, works perfectly."
+66406,2024-09-22,CUST_2107,West,Accessories,Fast Charger,1,30,30,18.0,2,5.2,4,Email,Supplier_B,Completed,0,4.0,Good value for money.
+66407,2024-09-22,CUST_1101,East,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,4,Direct,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66408,2024-09-22,CUST_0269,West,Electronics,Laptop Air,1,1000,1000,298.0,2,8.0,5,Email,Supplier_X,Completed,0,5.0,Five stars!
+66409,2024-09-22,CUST_1314,South,Electronics,Smartphone Alpha,1,700,700,248.0,2,5.6,4,Email,Supplier_D,Completed,0,4.0,"Love it, works perfectly."
+66410,2024-09-22,CUST_0563,west,Electronics,4K Monitor,1,400,400,150.0,0,15.0,4,Organic,Supplier_B,Completed,0,4.0,"Love it, works perfectly."
+66411,22/09/2024,CUST_0459,North,Accessories,Fast Charger,1,$30,30,5.0,15,5.2,4,Facebook Ads,Supplier_B,Completed,0,5.0,Exceeded expectations.
+66412,22/09/2024,CUST_2460,North,Accessories,Gaming Mouse,1,50,50,28.0,2,5.4,4,Email,Supplier_C,Completed,0,4.0,Good value for money.
+66413,2024-09-23,CUST_1927,North,Accessories,Mechanical Keyboard,1,120,120,50.0,0,7.0,3,Organic,Supplier_A,Completed,0,4.0,"Love it, works perfectly."
+66414,23/09/2024,CUST_1034,North,Audio,Bluetooth Speaker,2,80,160,80.0,0,8.2,2,Direct,Supplier_B,Completed,0,5.0,Exceeded expectations.
+66415,2024-09-23,CUST_0273,East,Electronics,4K Monitor,1,400,400,130.0,20,15.0,2,Google Ads,Supplier_C,Completed,0,4.0,
+66416,2024-09-23,CUST_0581,West,Audio,Wireless Headphones,1,200,200,80.0,0,6.0,4,Organic,Supplier_X,Completed,0,4.0,Good value for money.
+66417,2024-09-23,CUST_0111,East,Electronics,Smartphone Alpha,1,700,0,-455.6,0,5.6,4,Direct,Supplier_D,Returned,1,2.0,
+66418,2024-09-23,CUST_0987,east,Electronics,Laptop Pro X,1,1500,1500,498.0,2,10.0,4,Email,Supplier_X,Completed,0,5.0,Five stars!
+66419,2024-09-24,CUST_0120,North,Electronics,Smartphone Alpha,1,700,700,250.0,0,5.6,6,Direct,Supplier_B,Completed,0,4.0,Exceeded expectations.
+66420,2024-09-24,CUST_0478,North,Accessories,Fast Charger,1,30,30,0.0,20,5.2,3,google ads,Supplier_C,Completed,0,5.0,Five stars!
+66421,2024-09-24,CUST_0240,north,Audio,Wireless Headphones,1,200,200,60.0,20,6.0,3,Google Ads,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66422,2024-09-24,CUST_0376,East,Accessories,Gaming Mouse,1,50,50,20.0,10,5.4,11,Referral,Supplier_B,Completed,0,1.0,Waste of money. Arrived too late.
+66423,2024-09-24,CUST_1604,West,Electronics,Laptop Pro X,1,1500,0,-1012.0,2,10.0,2,Email,Supplier_A,Returned,1,1.0,Just didn't like it.
+66424,2024-09-24,CUST_1604,West ,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,3,Organic,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66425,2024-09-24,CUST_1227,East,Electronics,Tablet Pro,1,800,800,230.0,20,6.0,1,Unknown,Supplier_X,Completed,0,5.0,Good value for money.
+66426,24/09/2024,CUST_2265,South,Electronics,Laptop Air,1,1000,1000,298.0,2,8.0,3,Email,Supplier_D,Completed,0,4.0,"Love it, works perfectly."
+66427,2024-09-25,CUST_1770,East,Electronics,Smartphone Alpha,1,700,700,248.0,2,5.6,3,Email,Supplier_B,Completed,0,5.0,Good value for money.
+66428,25/09/2024,CUST_0843,North,Wearables,SmartWatch V2,2,300,600,225.0,15,5.4,3,Facebook Ads,Supplier_C,Completed,0,4.0,Exceeded expectations.
+66429,2024-09-25,CUST_0754,West,Audio,Wireless Headphones,2,200,400,158.0,2,7.0,4,Email,Supplier_D,Completed,0,4.0,Five stars!
+66430,2024-09-25,CUST_1964,North,Electronics,4K Monitor,1,400,400,130.0,20,15.0,14,Google Ads,Supplier_B,Completed,0,2.0,
+66431,2024-09-26,CUST_0303,West,Electronics,Laptop Pro X,1,1500,1500,490.0,10,10.0,3,Referral,Supplier_B,Completed,0,5.0,Good value for money.
+66432,26/09/2024,CUST_0445,South,Audio,Wireless Headphones,1,200,200,78.0,2,6.0,1,Email,Supplier_D,Completed,0,5.0,"Love it, works perfectly."
+66433,2024-09-27,CUST_1827,East,Electronics,Smartphone Z,2,900,1800,580.0,20,6.2,1,Google Ads,Supplier_A,Completed,0,5.0,Exceeded expectations.
+66434,2024-09-27,CUST_0895,West,Electronics,Laptop Air,1,1000,1000,290.0,10,8.0,2,Referral,Supplier_X,Completed,0,5.0,Good value for money.
+66435,2024-09-27,CUST_0879,North,Wearables,SmartWatch V2,1,300,300,100.0,20,5.2,4,Google Ads,Supplier_D,Completed,0,5.0,Exceeded expectations.
+66436,2024-09-27,CUST_0914,East,Audio,Wireless Headphones,1,200,200,80.0,0,6.0,7,Organic,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66437,2024-09-28,CUST_2437,South,Audio,Bluetooth Speaker,2,80,160,80.0,0,8.2,2,Direct,Supplier_X,Completed,0,5.0,Exceeded expectations.
+66438,2024-09-28,CUST_1734,East,Electronics,4K Monitor,2,400,800,300.0,0,25.0,1,Organic,Supplier_A,Completed,0,5.0,"Love it, works perfectly."
+66439,2024-09-28,CUST_2173,North,Audio,Wireless Headphones,1,200,200,60.0,20,6.0,3,Google Ads,Supplier_B,Completed,0,5.0,"Love it, works perfectly."
+66440,28/09/2024,CUST_1001,South,Audio,Bluetooth Speaker,1,80,80,38.0,2,6.6,2,Email,Supplier_B,Completed,0,5.0,Five stars!
+66441,2024-09-28,CUST_2065,South,Electronics,Tablet Pro,1,800,800,240.0,10,6.0,3,Referral,Supplier_C,Completed,0,5.0,Good value for money.
+66442,2024-09-29,CUST_1502,East,Electronics,Laptop Pro X,1,1500,1500,500.0,0,10.0,5,Direct,Supplier_B,Completed,0,5.0,Five stars!
+66443,29/09/2024,CUST_0143,West,Accessories,Fast Charger,1,30,30,18.0,2,5.2,4,Email,Supplier_C,Completed,0,3.0,Five stars!
+66444,2024-09-29,CUST_2481,East,Audio,Wireless Headphones,2,200,400,158.0,2,7.0,3,Email,Supplier_C,Completed,0,5.0,"Great product, fast shipping!"
+66445,2024-09-29,CUST_0511,West,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,2,Organic,Supplier_C,Completed,0,4.0,"Great product, fast shipping!"
+66446,2024-09-29,CUST_0522,North,Wearables,SmartWatch V2,1,300,300,110.0,10,5.2,6,Referral,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66447,2024-09-30,CUST_2328,West,Electronics,Smartphone Alpha,1,700,700,248.0,2,5.6,1,Email,Supplier_C,Completed,0,5.0,Five stars!
+66448,2024-09-30,CUST_1989,East,Accessories,Gaming Mouse,1,50,0,-25.4,0,5.4,6,Organic,Supplier_C,Returned,1,,Just didn't like it.
+66449,30/09/2024,CUST_1258,East,Wearables,SmartWatch V2,2,300,600,240.0,0,5.4,5,Organic,Supplier_B,Completed,0,4.0,Five stars!
+66450,2024-09-30,CUST_1258,South,Electronics,Tablet Pro,1,800,800,250.0,0,6.0,6,Direct,Supplier_X,Completed,0,4.0,Good value for money.
+66117,2024-07-26,CUST_1300,South,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,5,Unknown,Supplier_D,Completed,0,5.0,"Great product, fast shipping!"
+66192,2024-08-11,CUST_0164,South,Electronics,Smartphone Alpha,1,700,700,230.0,20,5.6,4,Google Ads,Supplier_A,Completed,0,5.0,"Great product, fast shipping!"
+66035,2024-07-07,CUST_1136,North,Electronics,Tablet Pro,1,800,800,248.0,2,6.0,3,Email,Supplier_A,Completed,0,5.0,Good value for money.
+66365,12/09/2024,CUST_0130,south,Electronics,Smartphone Z,1,900,900,298.0,2,5.6,7,Email,Supplier_A,Completed,0,5.0,Good value for money.

@@ -7,6 +7,21 @@
       "rows": 5000,
       "added_at": "2026-11-16T09:00:00+07:00",
       "active": true
+    },
+    {
+      "file": "techworld_2024-07_2024-09-2.csv",
+      "mode": "append",
+      "rows": 464,
+      "added_at": "2026-12-09T16:37:13+07:00",
+      "active": true
+    },
+    {
+      "file": "techworld_2024-07_2024-09.csv",
+      "mode": "append",
+      "rows": 464,
+      "added_at": "2026-12-09T16:37:13+07:00",
+      "active": false,
+      "note": "trùng hết dữ liệu đã có"
     }
   ]
 }
