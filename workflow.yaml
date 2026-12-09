@@ -1,0 +1,62 @@
+name: mission-control-engine
+# Bản đồ 4 bước của /run. Đường dẫn tính từ gốc engine; project là projects/<project>/.
+steps:
+  - id: clean
+    skill: data-quality-cleaning
+    who: SCRIPT đo · BẠN duyệt · SCRIPT làm sạch
+    reads:
+      - projects/<project>/data/raw/
+      - projects/<project>/CLAUDE.md
+      - projects/<project>/MEMORY.md
+    writes:
+      - projects/<project>/data/cleaned/
+      - projects/<project>/log/
+      - projects/<project>/MEMORY.md
+      - projects/<project>/CLAUDE.md
+    gate:
+      id: cleaning_plan
+      title: Kế hoạch làm sạch
+      proposal: runs/<run_id>/gates/cleaning_plan.md
+
+  - id: diagnose
+    skill: kpi-driver-analysis
+    who: AI dựng framing · BẠN duyệt · SCRIPT tính · AI viết phát hiện
+    reads:
+      - projects/<project>/data/cleaned/
+      - projects/<project>/CLAUDE.md
+      - projects/<project>/MEMORY.md
+    writes:
+      - projects/<project>/analysis/
+    gate:
+      id: framing
+      title: Framing phân tích
+      proposal: runs/<run_id>/gates/framing.md
+
+  - id: report
+    skill: analysis-report-html
+    who: SCRIPT dựng report
+    reads:
+      - projects/<project>/analysis/
+    writes:
+      - projects/<project>/reports/<project>_report.html
+    gate: null
+
+  - id: deck
+    skill: executive-deck-html + executive-deck-pptx
+    who: AI viết chữ · BẠN duyệt storyline · SCRIPT dựng HTML rồi PPTX
+    reads:
+      - projects/<project>/analysis/
+    writes:
+      - projects/<project>/reports/
+    gate:
+      id: storyline
+      title: Storyline deck
+      proposal: runs/<run_id>/gates/storyline.md
+
+refresh:
+  baseline: projects/<project>/baseline.json   # do rb.py set ghi
+  skill: refresh-baseline
+  clean: "rb.py match sau assess · 0 = tự áp, 3 = dừng ở cleaning_plan"
+  diagnose: "rb.py frame sau frame --force · 0 = tự áp, 3 = dừng ở framing"
+  report: skipped
+  deck: "rb.py storyline sau outline · 0 = tự áp, build --approve · 3 = dừng ở storyline"

@@ -1,0 +1,54 @@
+{
+  "version": "1",
+  "status": "draft",
+  "question": "Khoản vay giải ngân tháng 9 giảm bao nhiêu so với tháng 8, ở nhóm khách nào, và vì sao",
+  "decision": "Điều chỉnh danh sách chứng từ và quy trình duyệt cho từng nhóm khách",
+  "source": "data/cleaned/cleaned_loan_applications.csv",
+  "fingerprint": "",
+  "date_column": "app_date",
+  "periods": {
+    "current": {"label": "T9-2025", "start": "2025-09-01", "end": "2025-09-30"},
+    "baseline": {"label": "T8-2025", "start": "2025-08-01", "end": "2025-08-31"},
+    "comparison": "pop"
+  },
+  "flag_policy": [
+    {"code": "DUP_KEY", "action": "exclude", "reason": "Một hồ sơ nộp hai lần, đếm hai lần"},
+    {"code": "IMPUTED", "action": "separate", "reason": "Thu nhập khai báo được điền ở một số hồ sơ, kiểm kết luận khi bỏ ra"},
+    {"code": "OUTLIER", "action": "include", "reason": "Khoản vay lớn là khoản vay thật"}
+  ],
+  "default_flag_action": "include",
+  "metrics": [
+    {"id": "applications", "label": "Hồ sơ nộp", "agg": "count", "unit": "count"},
+    {"id": "approved", "label": "Hồ sơ được duyệt", "agg": "sum", "column": "approved", "unit": "count"},
+    {"id": "disbursed", "label": "Khoản vay giải ngân", "agg": "sum", "column": "disbursed", "unit": "count"},
+    {"id": "approval_rate", "label": "Tỷ lệ duyệt", "ratio": ["approved", "applications"], "unit": "pct"},
+    {"id": "payout_rate", "label": "Tỷ lệ giải ngân sau duyệt", "ratio": ["disbursed", "approved"], "unit": "pct"},
+    {"id": "applications_per_day", "label": "Hồ sơ nộp mỗi ngày", "per_day": "applications", "unit": "count"},
+    {"id": "disbursed_per_day", "label": "Giải ngân mỗi ngày", "per_day": "disbursed", "unit": "count"},
+    {"id": "approval_ratio", "label": "Tỷ lệ duyệt (tỷ số)", "ratio": ["approved", "applications"], "unit": "ratio"},
+    {"id": "payout_ratio", "label": "Tỷ lệ giải ngân sau duyệt (tỷ số)", "ratio": ["disbursed", "approved"], "unit": "ratio"},
+    {"id": "loan_amount", "label": "Giá trị giải ngân", "agg": "sum", "column": "amount", "where": "disbursed == 1", "unit": "currency"},
+    {"id": "rejected_income", "label": "Hồ sơ bị từ chối vì thiếu chứng minh thu nhập", "agg": "count", "where": "reject_reason == 'Thiếu chứng minh thu nhập'", "unit": "count"},
+    {"id": "rejected", "label": "Hồ sơ bị từ chối", "agg": "count", "where": "approved == 0", "unit": "count"},
+    {"id": "income_reject_share", "label": "Tỷ trọng lý do thiếu chứng minh thu nhập", "ratio": ["rejected_income", "rejected"], "unit": "pct"}
+  ],
+  "kpis": ["disbursed", "approval_rate"],
+  "trees": [
+    {"metric": "disbursed_per_day", "op": "product",
+     "children": [{"metric": "applications_per_day"}, {"metric": "approval_ratio"}, {"metric": "payout_ratio"}]}
+  ],
+  "dimensions": ["customer_segment", "branch_region", "product"],
+  "stats_columns": ["amount", "declared_income"],
+  "pareto_columns": ["reject_reason", "branch"],
+  "funnel": {"steps": ["applications", "approved", "disbursed"]},
+  "explain": {
+    "row_pairs": [["declared_income", "approved"]],
+    "bins": {"declared_income": [0, 10000000, 20000000, 40000000, 1000000000]},
+    "segment_pairs": [{"dimension": "customer_segment", "x": "rejected_income", "y": "approved"}]
+  },
+  "hypotheses": [
+    {"id": "H1", "text": "Hồ sơ nộp giảm vì nhu cầu vay giảm", "test": "trees[0]: nhánh Hồ sơ nộp mỗi ngày"},
+    {"id": "H2", "text": "Tỷ lệ duyệt giảm ở một nhóm khách vì yêu cầu chứng từ mới", "test": "is_is_not customer_segment, income_reject_share"},
+    {"id": "H3", "text": "Chi nhánh mới siết duyệt", "test": "is_is_not branch_region"}
+  ]
+}

@@ -1,0 +1,14 @@
+# Giữ nguyên file dữ liệu và kết quả: không đổi xuống dòng giữa Windows (máy bạn) và Linux (GitHub Actions, Claude trên cloud)
+* text=auto
+*.csv -text
+*.jsonl text eol=lf
+*.json text eol=lf
+*.pptx binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+# Sổ chỉ ghi thêm dòng, nhiều nơi cùng ghi (lich-refresh, email): hai bên cùng thêm dòng thì git giữ cả hai, không báo xung đột
+runs/_fires.jsonl text eol=lf merge=union
+runs/_emails.jsonl text eol=lf merge=union

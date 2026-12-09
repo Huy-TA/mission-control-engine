@@ -1,0 +1,164 @@
+{
+  "title": "TechWorld Q1−2024",
+  "subtitle": "Kết quả kinh doanh · Mô tả và Chẩn đoán",
+  "answer": "Doanh thu thuần Q1−2024 đạt 257.670, giảm 16.050 (−5,9%) so với Q1−2023, cùng lúc với việc giảm chi phí marketing tại ba kênh Referral, Google Ads và Email vốn chiếm 52,8% doanh thu kỳ gốc.",
+  "answer_detail": "Doanh thu thuần: thay đổi thực sự, số đơn giảm 13,5% là nhánh chính trong cây driver, tập trung ở ba kênh bị cắt chi phí marketing (r=0,91). Biên lợi nhuận: giảm 1,14 điểm nằm trong dải dao động thông thường, chưa xác nhận thay đổi thực sự.",
+  "sections": [
+    {
+      "id": "doanh-thu",
+      "label": "Doanh thu",
+      "kpi": "net_revenue",
+      "title": "Doanh thu thuần giảm 16.050 (−5,9%), toàn bộ mức giảm đến từ ba kênh bị cắt chi phí marketing",
+      "finding": "Doanh thu thuần Q1−2024 đạt 257.670, giảm 16.050 (−5,9%) so với 273.720 của Q1−2023, tương đương −6,9% theo ngày. Số đơn giảm từ 424 xuống 371 (−12,5%), số đơn mỗi ngày giảm 13,5%. Mức giảm tập trung ở ba kênh: Referral giảm 23.030 (−52,5%), Google Ads giảm 19.310 (−38,5%), Email giảm 11.380 (−22,5%). Ba kênh này chiếm phần lớn mức giảm vì các kênh còn lại tăng bù vào. Vùng North giảm 25.050 (−28,6%), đóng góp 156% tổng mức giảm. Các kênh Facebook Ads (+9.420), Direct (+10.790) và Organic (+16.910) tăng và bù một phần.",
+      "evidence": [
+        {
+          "ref": "diagnostic.isolate.trees.0",
+          "view": "tree",
+          "caption": "Cây driver: đóng góp của từng nhánh vào mức giảm doanh thu thuần mỗi ngày"
+        },
+        {
+          "ref": "diagnostic.explain.segment_pairs.0",
+          "view": "pairs",
+          "caption": "Thay đổi chi phí marketing và doanh thu thuần theo kênh (Q1−2024 so với Q1−2023)"
+        }
+      ],
+      "insight": "Cây driver cho thấy số đơn mỗi ngày đóng góp 202% mức giảm trong khi GMV trên mỗi đơn tăng 7,6% (bù −102%). Thay đổi chi phí marketing theo kênh tương quan chặt với thay đổi doanh thu thuần (r=0,91 trên 5 kênh có chi phí). Referral chi phí −38%, doanh thu −52,5%. Google Ads chi phí −24%, doanh thu −38,5%. Kênh tăng chi phí (Facebook Ads +5,6%) cùng lúc tăng doanh thu +21,5%.",
+      "certainty": "rat_co_kha_nang",
+      "implication": "Ba kênh Referral, Google Ads và Email cần được xem xét tăng ngân sách marketing trong kế hoạch năm tới. Vùng North cần điều tra riêng để xác định nguyên nhân giảm đơn ngoài marketing.",
+      "card": {
+        "title": "Doanh thu thuần −16.050 (−5,9%)",
+        "text": "Số đơn giảm 13,5%, tập trung ở ba kênh bị cắt chi phí marketing"
+      },
+      "hypotheses": [
+        {
+          "id": "H1",
+          "text": "Doanh thu thuần giảm vì số đơn giảm (lượng)",
+          "evidence": "Số đơn mỗi ngày giảm 13,5% (từ 4,711 xuống 4,077), đóng góp 202% mức giảm trong cây driver. Nhánh lượng là nguyên nhân chính.",
+          "verdict": "supported",
+          "verdict_text": "Nguyên nhân chính"
+        },
+        {
+          "id": "H2",
+          "text": "Doanh thu thuần giảm vì giá trị mỗi đơn hoặc giá mỗi đơn vị giảm (giá)",
+          "evidence": "GMV trên mỗi đơn tăng từ 646 lên 695 (+7,6%), GMV trên mỗi đơn vị bán tăng từ 495 lên 519 (+5,0%). Yếu tố giá tăng và bù −102% mức giảm trong cây driver.",
+          "verdict": "rejected",
+          "verdict_text": "Giá tăng, không giảm"
+        },
+        {
+          "id": "H3",
+          "text": "Doanh thu thuần giảm vì hoàn trả tăng",
+          "evidence": "Tỷ lệ hoàn đơn tăng từ 2,8% lên 3,5% (+0,67 điểm), nhưng kiểm định hai tỷ lệ không có ý nghĩa thống kê (p=0,587, 13 trên 371 đơn so với 12 trên 424 đơn).",
+          "verdict": "rejected",
+          "verdict_text": "Không có ý nghĩa thống kê"
+        },
+        {
+          "id": "H4",
+          "text": "Kênh bị cắt chi phí marketing là kênh giảm doanh thu thuần",
+          "evidence": "r=0,91 giữa thay đổi chi phí marketing và thay đổi doanh thu thuần theo kênh (5 kênh có chi phí). Referral và Google Ads là hai kênh bị cắt mạnh nhất và giảm doanh thu nhiều nhất.",
+          "verdict": "supported",
+          "verdict_text": "Tương quan chặt r=0,91"
+        },
+        {
+          "id": "H5",
+          "text": "Giao hàng chậm đi cùng tỷ lệ hoàn cao hơn và điểm đánh giá thấp hơn",
+          "evidence": "Delivery_Days không tương quan với hoàn trả (r=−0,028). Delivery_Days tương quan với điểm đánh giá (r=−0,434): nhóm giao 7−14 ngày (31 đơn) có điểm 1,8 so với 4,4 ở nhóm giao dưới 3 ngày.",
+          "verdict": "partial",
+          "verdict_text": "Chỉ ảnh hưởng đánh giá"
+        },
+        {
+          "id": "H6",
+          "text": "Mức giảm dồn vào một ngành hàng, vùng hoặc nhà cung cấp",
+          "evidence": "Traffic_Source là chiều dẫn dắt chính. Vùng North chiếm 156% mức giảm (giảm 25.050, −28,6%). Category Electronics chiếm 98% mức giảm nhưng vì đây là 87,6% doanh thu nên không phải điểm bất thường.",
+          "verdict": "supported",
+          "verdict_text": "Tập trung ở kênh và vùng"
+        }
+      ]
+    },
+    {
+      "id": "bien-loi-nhuan",
+      "label": "Biên lợi nhuận",
+      "kpi": "margin",
+      "title": "Biên lợi nhuận giảm 1,14 điểm (32,12% xuống 30,98%) nằm trong dải dao động thông thường",
+      "finding": "Biên lợi nhuận Q1−2024 đạt 30,98%, giảm 1,14 điểm so với 32,12% của Q1−2023. Tất cả 13 tuần trong kỳ hiện tại nằm trong dải cộng trừ 2 lần độ lệch chuẩn, không có chuỗi 8 tuần liên tục cùng phía đường trung bình.",
+      "evidence": [
+        {
+          "ref": "descriptive.trend.same_period_history.margin",
+          "view": "history",
+          "caption": "Biên lợi nhuận Q1 qua các năm (Q1−2022: 32,74%, Q1−2023: 32,12%, Q1−2024: 30,98%)"
+        }
+      ],
+      "insight": "Biên lợi nhuận chưa vượt dải dao động thông thường, nên không có cơ sở chẩn đoán nguyên nhân trong kỳ này. Mức giảm nhẹ liên tiếp qua ba năm Q1 cần theo dõi thêm vào Q1−2025. Lưu ý: khi loại 123 dòng RULE (Unit_Price > Sales), biên lợi nhuận Q1−2024 tăng lên 33,1% và mức thay đổi thu hẹp còn −0,16 điểm.",
+      "certainty": "nhieu_kha_nang",
+      "implication": "Biên lợi nhuận chưa cần can thiệp ngay. Nếu xu hướng giảm tiếp tục sang Q1−2025, cần phân tích sâu về cơ cấu chi phí và tác động của 123 dòng Unit_Price bất thường.",
+      "card": {
+        "title": "Biên lợi nhuận −1,14 điểm (trong dải dao động)",
+        "text": "Thay đổi chưa vượt ngưỡng có ý nghĩa thống kê, chưa tìm nguyên nhân"
+      },
+      "points_title": "Giả thuyết chi phí H7",
+      "points": [
+        {
+          "label": "Chi phí marketing / doanh thu",
+          "text": "Tỷ lệ giảm từ 1,32% xuống 1,19% (−0,13 điểm). Chi phí giảm cùng chiều doanh thu, không giải thích được mức thay đổi biên lợi nhuận."
+        },
+        {
+          "label": "Chi phí vận chuyển / doanh thu",
+          "text": "Tỷ lệ giảm từ 1,25% xuống 1,19% (−0,06 điểm). Cùng chiều giảm, không giải thích được mức thay đổi biên."
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H7",
+          "text": "Biên lợi nhuận đổi vì chi phí marketing hoặc vận chuyển trên doanh thu thuần đổi (chi phí)",
+          "evidence": "Biên lợi nhuận chưa xác nhận thay đổi thực sự (within_noise). Chi phí marketing / doanh thu giảm 0,13 điểm (1,32% xuống 1,19%), chi phí vận chuyển / doanh thu giảm 0,06 điểm (1,25% xuống 1,19%), cả hai theo hướng thuận lợi.",
+          "verdict": "untested",
+          "verdict_text": "Biên chưa thay đổi thực sự"
+        }
+      ]
+    }
+  ],
+  "context": {
+    "scope": "TechWorld e-commerce, 4.920 đơn 2022−2024, kỳ phân tích Q1−2024 (91 ngày, 414 dòng)",
+    "comparison": "So cùng kỳ năm trước Q1−2023 (90 ngày, 444 dòng) vì dữ liệu trải 3 năm và có mùa vụ Tết tháng 1−2"
+  },
+  "recommendations": [
+    {
+      "priority": "P1",
+      "action": "Tăng ngân sách marketing cho kênh Referral và Google Ads trong kế hoạch năm tới",
+      "evidence": "Referral chi phí giảm 38%, doanh thu giảm 52,5%. Google Ads chi phí giảm 24%, doanh thu giảm 38,5%. r=0,91 giữa thay đổi chi phí và thay đổi doanh thu theo kênh",
+      "owner": "Marketing",
+      "metric": "Doanh thu thuần theo kênh, chi phí marketing theo kênh"
+    },
+    {
+      "priority": "P2",
+      "action": "Điều tra nguyên nhân giảm đơn tại vùng North",
+      "evidence": "North giảm 25.050 (−28,6%), đóng góp 156% tổng mức giảm doanh thu thuần Q1−2024",
+      "owner": "Sales",
+      "metric": "Số đơn theo vùng, tỷ lệ chuyển đổi theo kênh tại North"
+    },
+    {
+      "priority": "P3",
+      "action": "Giảm tỷ lệ đơn giao trên 7 ngày để cải thiện điểm đánh giá",
+      "evidence": "Nhóm Delivery_Days 7−14 ngày có điểm đánh giá bình quân 1,8, so với 4,4 ở nhóm giao dưới 3 ngày (r=−0,434 trên 750 đơn có đánh giá)",
+      "owner": "Operations",
+      "metric": "Avg Delivery Days, Avg Review Rating"
+    }
+  ],
+  "conclusion": "Rất có khả năng việc giảm chi phí marketing ở kênh Referral và Google Ads là nguyên nhân chính dẫn đến giảm 16.050 (−5,9%) doanh thu thuần Q1−2024 (r=0,91). Cần dữ liệu thêm về lý do vùng North giảm đơn và về cơ cấu đơn giao trên 7 ngày để hoàn thiện bức tranh.",
+  "open_questions": [
+    "Vì sao chi phí marketing giảm tại Referral (−38%) và Google Ads (−24%) trong Q1−2024? Quyết định có chủ ý hay là sự cố kỹ thuật?",
+    "Vùng North giảm 25.050 (−28,6%): nguyên nhân nằm ở kênh, danh mục sản phẩm hay đối thủ cạnh tranh?",
+    "31 đơn giao 7−14 ngày có điểm đánh giá 1,8: nhà cung cấp hoặc tuyến vận chuyển nào chiếm phần lớn nhóm này?"
+  ],
+  "data_notes": [
+    {
+      "title": "123 dòng RULE: Unit_Price > Sales",
+      "text": "Dòng này được tính riêng. Bỏ ra: biên lợi nhuận Q1−2024 tăng lên 33,1% và mức thay đổi thu hẹp còn −0,16 điểm. Doanh thu thuần không đổi khi bỏ nhóm này.",
+      "bias": "low_confidence"
+    },
+    {
+      "title": "6 ngày thiếu dữ liệu trong Q1−2024",
+      "text": "Q1−2024 có 85/91 ngày có dữ liệu. Doanh thu thuần theo ngày được tính trên 91 ngày (đã chuẩn hóa theo kỳ).",
+      "bias": "under"
+    }
+  ]
+}

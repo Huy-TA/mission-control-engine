@@ -1,0 +1,13 @@
+# Lịch refresh · Mission Control sửa file này (màn Lịch chạy), GitHub Actions đọc nó mỗi giờ.
+# cron 5 trường theo GIỜ VIỆT NAM: phút giờ ngày tháng thứ. "30 7 * * 1" = 07:30 thứ 2.
+# Actions chạy ở phút 7 mỗi giờ, nên lịch nhanh nhất là mỗi giờ một lần, và có thể trễ tới khoảng 1 giờ so với giờ hẹn.
+timezone: Asia/Ho_Chi_Minh
+schedules:
+  - id: techworld-quy
+    name: TechWorld · refresh theo quý
+    project: techworld
+    cron: "30 7 * * 1"
+    enabled: true
+    email_to: ""      # để trống = gửi tới secret EMAIL_TO
+    tu_duyet: false   # true = lượt theo lịch không dừng ở cổng nào (Chạy thẳng trên cloud); email Kết quả kê việc mới đã tự duyệt
+    since: ""         # app ghi giờ bật hoặc đổi lịch; trước mốc này không xét "Không chạy"

@@ -1,0 +1,12 @@
+{
+  "raw_file": "techworld_ecommerce_dirty.csv",
+  "sources": [
+    {
+      "file": "techworld_ecommerce_dirty.csv",
+      "mode": "base",
+      "rows": 5000,
+      "added_at": "2026-11-16T09:00:00+07:00",
+      "active": true
+    }
+  ]
+}

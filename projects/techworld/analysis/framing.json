@@ -1,0 +1,347 @@
+{
+  "version": "1",
+  "status": "approved",
+  "question": "Doanh thu thuần (Net Revenue) quý 1/2024 giảm bao nhiêu so với quý 1/2023, ở nhóm nào (Category, Region, Traffic_Source, Supplier), và vì sao: do lượng, do giá, do chi phí hay do hoàn trả",
+  "decision": "Phân bổ lại ngân sách marketing và siết SLA giao vận cho năm tới",
+  "source": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
+  "fingerprint": "7baccb86005773ef",
+  "date_column": "Order_Date",
+  "periods": {
+    "current": {
+      "label": "Q1-2024",
+      "start": "2024-01-01",
+      "end": "2024-03-31"
+    },
+    "baseline": {
+      "label": "Q1-2023",
+      "start": "2023-01-01",
+      "end": "2023-03-31"
+    },
+    "comparison": "yoy"
+  },
+  "flag_policy": [
+    {
+      "code": "OUTLIER",
+      "action": "include",
+      "reason": "Net_Profit cực đoan là đơn thật; MEMORY.md ghi Net_Profit âm hợp lệ ở đơn bán lỗ hoặc khuyến mãi sâu"
+    },
+    {
+      "code": "RULE",
+      "action": "separate",
+      "reason": "123 dòng Unit_Price lớn hơn Sales, chưa biết cột nào sai: vẫn tính, và kiểm kết luận có đổi khi bỏ các dòng này ra"
+    },
+    {
+      "code": "SENTINEL",
+      "action": "include",
+      "reason": "Quantity = -1 và Net_Profit = 0 đã được làm trống ở bước làm sạch, ô trống tự rơi khỏi phép tính của cột đó"
+    }
+  ],
+  "default_flag_action": "include",
+  "metrics": [
+    {
+      "id": "gmv",
+      "label": "GMV",
+      "agg": "sum",
+      "column": "Sales",
+      "unit": "currency"
+    },
+    {
+      "id": "net_revenue",
+      "label": "Doanh thu thuần",
+      "agg": "sum",
+      "column": "Sales",
+      "where": "Return_Flag == 0",
+      "unit": "currency"
+    },
+    {
+      "id": "net_profit",
+      "label": "Lợi nhuận ròng",
+      "agg": "sum",
+      "column": "Net_Profit",
+      "unit": "currency"
+    },
+    {
+      "id": "margin",
+      "label": "Biên lợi nhuận",
+      "ratio": [
+        "net_profit",
+        "net_revenue"
+      ],
+      "unit": "pct"
+    },
+    {
+      "id": "orders",
+      "label": "Số đơn",
+      "agg": "nunique",
+      "column": "Order_ID",
+      "unit": "count"
+    },
+    {
+      "id": "returned_orders",
+      "label": "Số đơn hoàn",
+      "agg": "nunique",
+      "column": "Order_ID",
+      "where": "Return_Flag == 1",
+      "unit": "count"
+    },
+    {
+      "id": "return_rate",
+      "label": "Tỷ lệ hoàn đơn",
+      "ratio": [
+        "returned_orders",
+        "orders"
+      ],
+      "unit": "pct",
+      "good": "down"
+    },
+    {
+      "id": "aov",
+      "label": "Giá trị đơn bình quân (AOV)",
+      "ratio": [
+        "net_revenue",
+        "orders"
+      ],
+      "unit": "currency"
+    },
+    {
+      "id": "quantity",
+      "label": "Số lượng bán",
+      "agg": "sum",
+      "column": "Quantity",
+      "unit": "count"
+    },
+    {
+      "id": "marketing_cost",
+      "label": "Chi phí marketing",
+      "agg": "sum",
+      "column": "Marketing_Cost",
+      "unit": "currency",
+      "good": "down"
+    },
+    {
+      "id": "shipping_cost",
+      "label": "Chi phí vận chuyển",
+      "agg": "sum",
+      "column": "Shipping_Cost",
+      "unit": "currency",
+      "good": "down"
+    },
+    {
+      "id": "marketing_ratio",
+      "label": "Chi phí marketing trên doanh thu thuần",
+      "ratio": [
+        "marketing_cost",
+        "net_revenue"
+      ],
+      "unit": "pct",
+      "good": "down"
+    },
+    {
+      "id": "shipping_ratio",
+      "label": "Chi phí vận chuyển trên doanh thu thuần",
+      "ratio": [
+        "shipping_cost",
+        "net_revenue"
+      ],
+      "unit": "pct",
+      "good": "down"
+    },
+    {
+      "id": "avg_delivery_days",
+      "label": "Số ngày giao bình quân",
+      "agg": "mean",
+      "column": "Delivery_Days",
+      "unit": "days",
+      "good": "down"
+    },
+    {
+      "id": "avg_rating",
+      "label": "Điểm đánh giá bình quân",
+      "agg": "mean",
+      "column": "Review_Rating",
+      "unit": "score"
+    },
+    {
+      "id": "net_revenue_per_day",
+      "label": "Doanh thu thuần mỗi ngày",
+      "per_day": "net_revenue",
+      "unit": "currency"
+    },
+    {
+      "id": "gmv_per_day",
+      "label": "GMV mỗi ngày",
+      "per_day": "gmv",
+      "unit": "currency"
+    },
+    {
+      "id": "orders_per_day",
+      "label": "Số đơn mỗi ngày",
+      "per_day": "orders",
+      "unit": "count"
+    },
+    {
+      "id": "quantity_per_day",
+      "label": "Số lượng bán mỗi ngày",
+      "per_day": "quantity",
+      "unit": "count"
+    },
+    {
+      "id": "gross_aov",
+      "label": "GMV trên mỗi đơn",
+      "ratio": [
+        "gmv",
+        "orders"
+      ],
+      "unit": "currency"
+    },
+    {
+      "id": "keep_ratio",
+      "label": "Tỷ trọng doanh thu giữ lại sau hoàn (tỷ số)",
+      "ratio": [
+        "net_revenue",
+        "gmv"
+      ],
+      "unit": "ratio"
+    },
+    {
+      "id": "price_per_unit",
+      "label": "GMV trên mỗi đơn vị bán",
+      "ratio": [
+        "gmv",
+        "quantity"
+      ],
+      "unit": "currency"
+    }
+  ],
+  "kpis": [
+    "net_revenue",
+    "margin"
+  ],
+  "trees": [
+    {
+      "metric": "net_revenue_per_day",
+      "op": "product",
+      "children": [
+        {
+          "metric": "orders_per_day"
+        },
+        {
+          "metric": "gross_aov"
+        },
+        {
+          "metric": "keep_ratio"
+        }
+      ]
+    },
+    {
+      "metric": "gmv_per_day",
+      "op": "product",
+      "children": [
+        {
+          "metric": "quantity_per_day"
+        },
+        {
+          "metric": "price_per_unit"
+        }
+      ]
+    }
+  ],
+  "column_labels": {
+    "Category": "Ngành hàng",
+    "Region": "Vùng",
+    "Traffic_Source": "Kênh",
+    "Supplier": "Nhà cung cấp",
+    "Product_Name": "Sản phẩm",
+    "Customer_ID": "Khách hàng",
+    "Sales": "Doanh số dòng",
+    "Quantity": "Số lượng",
+    "Unit_Price": "Đơn giá",
+    "Net_Profit": "Lợi nhuận dòng",
+    "Delivery_Days": "Số ngày giao",
+    "Review_Rating": "Điểm đánh giá",
+    "Return_Flag": "Đơn hoàn"
+  },
+  "dimensions": [
+    "Category",
+    "Region",
+    "Traffic_Source",
+    "Supplier"
+  ],
+  "stats_columns": [
+    "Sales",
+    "Quantity",
+    "Unit_Price",
+    "Net_Profit",
+    "Delivery_Days"
+  ],
+  "pareto_columns": [
+    "Product_Name",
+    "Customer_ID"
+  ],
+  "funnel": null,
+  "explain": {
+    "row_pairs": [
+      [
+        "Delivery_Days",
+        "Return_Flag"
+      ],
+      [
+        "Delivery_Days",
+        "Review_Rating"
+      ]
+    ],
+    "bins": {
+      "Delivery_Days": [
+        0,
+        3,
+        7,
+        14,
+        60
+      ]
+    },
+    "segment_pairs": [
+      {
+        "dimension": "Traffic_Source",
+        "x": "marketing_cost",
+        "y": "net_revenue"
+      }
+    ]
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "Doanh thu thuần giảm vì số đơn giảm (lượng)",
+      "test": "trees[0]: nhánh Số đơn mỗi ngày"
+    },
+    {
+      "id": "H2",
+      "text": "Doanh thu thuần giảm vì giá trị mỗi đơn hoặc giá mỗi đơn vị giảm (giá)",
+      "test": "trees[0]: nhánh GMV trên mỗi đơn · trees[1]: nhánh GMV trên mỗi đơn vị bán"
+    },
+    {
+      "id": "H3",
+      "text": "Doanh thu thuần giảm vì hoàn trả tăng",
+      "test": "trees[0]: nhánh Tỷ trọng giữ lại sau hoàn · return_rate, rate_tests"
+    },
+    {
+      "id": "H4",
+      "text": "Kênh bị cắt chi phí marketing là kênh giảm doanh thu thuần",
+      "test": "explain.segment_pairs Traffic_Source: marketing_cost × net_revenue"
+    },
+    {
+      "id": "H5",
+      "text": "Giao hàng chậm đi cùng tỷ lệ hoàn cao hơn và điểm đánh giá thấp hơn",
+      "test": "explain.row_pairs Delivery_Days × Return_Flag, Delivery_Days × Review_Rating"
+    },
+    {
+      "id": "H6",
+      "text": "Mức giảm dồn vào một ngành hàng, vùng hoặc nhà cung cấp",
+      "test": "isolate is_is_not Category, Region, Supplier"
+    },
+    {
+      "id": "H7",
+      "text": "Biên lợi nhuận đổi vì chi phí marketing hoặc vận chuyển trên doanh thu thuần đổi (chi phí)",
+      "test": "overview marketing_ratio, shipping_ratio · segments margin"
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "schema": "deck-2",
+  "status": "approved",
+  "file_name": "TechWorld_Q1_2024_deck",
+  "source": "Nguồn: techworld_ecommerce_dirty.csv (đã làm sạch) · Q1/2024 so với Q1/2023 · 414 dòng",
+  "slides": [
+    {
+      "layout": "cover",
+      "brand": "TechWorld · E-commerce",
+      "tag": "Revenue Diagnostic · Q1/2024",
+      "report_name": "Phân tích doanh thu\nQ1/2024 ==giảm 5,86%==",
+      "sub": "Doanh thu thuần Q1/2024 giảm 16.050 (−5,86%) cùng lúc với cắt chi phí marketing tại Referral và Google Ads, hai kênh chiếm 34,3% doanh thu kỳ gốc.",
+      "meta": [
+        {
+          "label": "Presented to",
+          "value": "Ban điều hành TechWorld"
+        },
+        {
+          "label": "Reporting period",
+          "value": "01/01–31/03/2024"
+        },
+        {
+          "label": "Compared with",
+          "value": "01/01–31/03/2023"
+        }
+      ]
+    },
+    {
+      "layout": "exec_summary",
+      "kicker": [
+        "Executive summary",
+        "Answer first"
+      ],
+      "title": "Ba kênh cắt marketing kéo doanh thu thuần ==giảm 16.050 (−5,86%)==",
+      "governing": "Doanh thu thuần Q1/2024 đạt 257.670, giảm 16.050 (−5,86%) so với Q1/2023. Số đơn giảm 13,46% là nhánh chính trong cây driver, tập trung ở ba kênh bị cắt chi phí marketing (r=0,91). Biên lợi nhuận giảm 1,14 pp nằm trong dải dao động thông thường, chưa xác nhận thay đổi thực sự.",
+      "pillars": [
+        {
+          "role": "bad",
+          "head": "Doanh thu thuần −16.050 (−5,86%)",
+          "text": "Số đơn giảm 13,46%, tập trung ở ba kênh bị cắt chi phí marketing",
+          "value": "−16.050",
+          "value_label": "Doanh thu thuần"
+        },
+        {
+          "role": "bad",
+          "head": "Biên lợi nhuận −1,14 pp (trong dải dao động)",
+          "text": "Thay đổi chưa vượt ngưỡng có ý nghĩa thống kê",
+          "value": "−1,14 pp",
+          "value_label": "Biên lợi nhuận"
+        },
+        {
+          "role": "act",
+          "head": "Khôi phục marketing Referral và Google Ads",
+          "text": "Ba kênh bị cắt chiếm phần lớn mức giảm, r=0,91 với chi phí",
+          "value": "r=0,91",
+          "value_label": "Chi phí × Doanh thu"
+        }
+      ]
+    },
+    {
+      "layout": "framework",
+      "kicker": [
+        "Approach",
+        "Analysis framework"
+      ],
+      "columns": [
+        {
+          "head": "Phân tích tổng quan",
+          "text": "Xu hướng doanh thu thuần và biên lợi nhuận Q1/2024 so với Q1/2023. Kiểm thống kê xem thay đổi có thực sự không (xác nhận).",
+          "go": "→ Slide 04"
+        },
+        {
+          "head": "Phân khúc",
+          "text": "Phân khúc theo Kênh (Traffic_Source), Vùng (Region), Ngành hàng (Category), Nhà cung cấp (Supplier). Phân tích cây driver (lượng và giá). Kiểm giao hàng và điểm đánh giá.",
+          "go": "→ Slide 05–14"
+        },
+        {
+          "head": "Nguyên nhân → Giải pháp",
+          "text": "Tổng hợp mọi yếu tố, loại giả thuyết không có bằng chứng. Đề xuất hành động cho Marketing, Sales và Operations.",
+          "go": "→ Slide 15–17"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Context",
+        "What's happening"
+      ],
+      "title": "Doanh thu thuần Q1/2024 ==giảm 6,90% theo ngày==, lần đầu âm sau 8 quý tăng",
+      "exhibit": "Tăng trưởng doanh thu thuần so với cùng kỳ năm trước · %, theo quý",
+      "chart": {
+        "kind": "line",
+        "ref": "descriptive.trend.quarterly_yoy.net_revenue",
+        "name": "Doanh thu thuần",
+        "ref2": "descriptive.trend.quarterly_yoy.margin",
+        "name2": "Biên lợi nhuận"
+      },
+      "read": {
+        "eyebrow": "Xu hướng",
+        "head": "Doanh thu thuần/ngày giảm 6,90% (3.041 xuống 2.832). Q1/2024 là quý đầu tiên tăng trưởng âm sau 4 quý liên tiếp tăng trên 20%.",
+        "stat": "Q1/2024 −6,90% / Q1/2023 +20,51%",
+        "body": "Bốn quý năm 2023 tăng mạnh: Q1 +20,51%, Q2 +34,47%, Q3 +21,01%, Q4 +31,81%. Q1/2024 đảo chiều giảm 6,90%, quý 2/2024 tiếp tục giảm 4,55%. Biên lợi nhuận dao động quanh mức bình thường, chưa có xu hướng rõ."
+      },
+      "kpis": [
+        {
+          "v": "2.832",
+          "l": "Doanh thu/ngày Q1/2024"
+        },
+        {
+          "v": "−6,90%",
+          "l": "So với Q1/2023"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 01",
+        "Segment bridge"
+      ],
+      "title": "Ba kênh cắt marketing ==giảm 53.720==, bù vào doanh thu còn giảm 16.050",
+      "exhibit": "Doanh thu thuần Q1/2023 đến Q1/2024 tách theo kênh · đơn vị tiền",
+      "chart": {
+        "kind": "gun",
+        "ref": "descriptive.segments.Traffic_Source.net_revenue",
+        "highlight": [
+          "Referral",
+          "Google Ads",
+          "Email"
+        ],
+        "combine": {
+          "label": "Ba kênh giảm",
+          "items": [
+            "Referral",
+            "Google Ads",
+            "Email"
+          ]
+        }
+      },
+      "read": {
+        "eyebrow": "Kênh (Traffic_Source)",
+        "head": "Referral giảm 23.030 (−52,53%), Google Ads giảm 19.310 (−38,52%), Email giảm 11.380 (−22,50%). Ba kênh cộng lại −53.720, gấp 3,35 lần mức giảm chung.",
+        "stat": "−53.720 / 3 kênh giảm · r=0,91",
+        "body": "Kênh tăng: Facebook Ads +9.420 (+21,51%), Direct +10.790 (+26,20%), Organic +16.910 (+64,79%). Ba kênh tăng bù vào 37.670, nên mức giảm chung chỉ còn 16.050. Tương quan chi phí marketing và doanh thu theo kênh r=0,91 (trên 5 kênh có chi phí)."
+      },
+      "kpis": [
+        {
+          "v": "−53.720",
+          "l": "Mức giảm 3 kênh"
+        },
+        {
+          "v": "−52,53%",
+          "l": "Referral giảm mạnh nhất"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 02",
+        "Driver bridge"
+      ],
+      "title": "==Số đơn giảm 13,46%== là nhánh chính, AOV tăng 7,58% bù một phần",
+      "exhibit": "Doanh thu thuần mỗi ngày Q1/2023 đến Q1/2024 tách theo nhánh · đơn vị tiền",
+      "chart": {
+        "kind": "bridge",
+        "ref": "diagnostic.isolate.trees.0",
+        "order": "data",
+        "highlight": [
+          "Số đơn mỗi ngày"
+        ]
+      },
+      "read": {
+        "eyebrow": "Cây driver",
+        "head": "Số đơn/ngày giảm 13,46% (từ 4,71 xuống 4,08), đóng góp 202% mức giảm. AOV tăng 7,58%, bù −102%.",
+        "stat": "202% / đóng góp số đơn · −102% / bù AOV",
+        "body": "Doanh thu thuần/ngày = Số đơn/ngày × AOV × Tỷ trọng giữ lại. Tỷ trọng giữ lại không đổi (1,00), nên mức giảm hoàn toàn do ít đơn hơn. AOV tăng từ 646 lên 695 (+7,58%) cùng lúc với số đơn giảm 13,46%, chưa đủ bù lại. Điều này bác giả thuyết H2 (giá giảm) và hỗ trợ H1 (số đơn giảm)."
+      },
+      "kpis": [
+        {
+          "v": "4,08",
+          "l": "Đơn/ngày Q1/2024"
+        },
+        {
+          "v": "695",
+          "l": "AOV Q1/2024"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 03",
+        "Range check"
+      ],
+      "title": "Biên lợi nhuận Q1/2024 ==30,98%==, giảm 1,14 pp nhưng trong dải dao động",
+      "exhibit": "Biên lợi nhuận Q1 theo năm · % · 3 kỳ",
+      "chart": {
+        "kind": "bars",
+        "ref": "descriptive.trend.same_period_history.margin"
+      },
+      "read": {
+        "eyebrow": "Biên lợi nhuận",
+        "head": "Biên lợi nhuận giảm từ 32,12% xuống 30,98% (−1,14 pp). Mọi tuần đều trong dải ±2σ, chưa xác nhận thay đổi thực sự.",
+        "stat": "30,98% · −1,14 pp · within noise",
+        "body": "So cùng kỳ 3 năm: Q1/2022 32,74%, Q1/2023 32,12%, Q1/2024 30,98%. Xu hướng giảm nhẹ liên tiếp, nhưng chưa vượt dải dao động thống kê. Nếu xu hướng tiếp tục sang Q1/2025, cần phân tích thêm về cơ cấu chi phí và tác động của 123 dòng có Unit_Price bất thường."
+      },
+      "kpis": [
+        {
+          "v": "30,98%",
+          "l": "Biên lợi nhuận Q1/2024"
+        },
+        {
+          "v": "−1,14 pp",
+          "l": "So với Q1/2023"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 04",
+        "Segment bridge"
+      ],
+      "title": "Vùng North ==giảm 25.050 (−28,63%)==, chiếm 156% mức giảm doanh thu",
+      "exhibit": "Doanh thu thuần Q1/2023 đến Q1/2024 tách theo vùng · đơn vị tiền",
+      "chart": {
+        "kind": "bridge",
+        "ref": "descriptive.segments.Region.net_revenue",
+        "highlight": [
+          "North"
+        ]
+      },
+      "read": {
+        "eyebrow": "Vùng (Region)",
+        "head": "Vùng North giảm 25.050 (−28,63%), đóng góp 156% mức giảm. Vùng West, East, South tăng và bù vào 9.000.",
+        "stat": "−25.050 (−28,63%) / North",
+        "body": "North là vùng duy nhất giảm trong Q1/2024. West tăng 580 (+0,88%), East tăng 3.740 (+5,84%), South tăng 4.680 (+8,32%). Nguyên nhân giảm đơn tại North chưa rõ, cần điều tra thêm (đối thủ, danh mục, kênh)."
+      },
+      "kpis": [
+        {
+          "v": "62.440",
+          "l": "Doanh thu North Q1/2024"
+        },
+        {
+          "v": "−28,63%",
+          "l": "So với Q1/2023 (North)"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 05",
+        "Concentration"
+      ],
+      "title": "Mức giảm không tập trung theo ngành hàng, Electronics ==−6,59%== cùng mức chung",
+      "exhibit": "Doanh thu thuần Q1/2023 đến Q1/2024 tách theo ngành hàng · đơn vị tiền",
+      "chart": {
+        "kind": "gun",
+        "ref": "descriptive.segments.Category.net_revenue"
+      },
+      "read": {
+        "eyebrow": "Ngành hàng (Category)",
+        "head": "Electronics chiếm 86,89% doanh thu Q1/2024 và giảm 6,59%, xấp xỉ mức chung. Không có ngành hàng nào có dấu hiệu bất thường.",
+        "stat": "86,89% / Electronics · −6,59%",
+        "body": "Electronics chiếm 86,89% doanh thu Q1/2024, giảm 15.800 (−6,59%). Accessories giảm 2.990 (−29,60%) nhưng chỉ chiếm 2,76% doanh thu. Audio và Wearables tăng nhẹ. Không có ngành hàng nào giảm bất thường so với tỷ trọng. Mức giảm chung đến từ kênh marketing, không phải ngành hàng."
+      },
+      "kpis": [
+        {
+          "v": "86,89%",
+          "l": "Tỷ trọng Electronics"
+        },
+        {
+          "v": "−6,59%",
+          "l": "Electronics, so Q1/2023"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 06",
+        "Segment bridge"
+      ],
+      "title": "Supplier_B và C ==giảm 23.510==, chiếm 146% mức giảm doanh thu thuần",
+      "exhibit": "Doanh thu thuần Q1/2023 đến Q1/2024 tách theo nhà cung cấp · đơn vị tiền",
+      "chart": {
+        "kind": "dumbbell",
+        "ref": "descriptive.segments.Supplier.net_revenue",
+        "highlight": [
+          "Supplier_B",
+          "Supplier_C"
+        ]
+      },
+      "read": {
+        "eyebrow": "Nhà cung cấp (Supplier)",
+        "head": "Supplier_B giảm 12.000, Supplier_C giảm 11.510. Hai nhà cung cấp đóng góp 146% mức giảm. Supplier_A tăng 4.810, Supplier_X tăng 6.440.",
+        "stat": "−23.510 / Supplier_B + C",
+        "body": "Supplier_B và C giảm 23.510 (146% mức giảm). Đi cùng với giảm đơn ở kênh, chưa có bằng chứng sự cố riêng từ nhà cung cấp. Supplier_A tăng 4.810, Supplier_X tăng 6.440."
+      },
+      "kpis": [
+        {
+          "v": "−23.510",
+          "l": "Mức giảm B và C"
+        },
+        {
+          "v": "146%",
+          "l": "Tỷ trọng mức giảm"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 07",
+        "Driver bridge"
+      ],
+      "title": "==Số lượng bán giảm 11,29%== theo ngày, cùng chiều với giảm đơn",
+      "exhibit": "GMV mỗi ngày Q1/2023 đến Q1/2024 tách theo nhánh · đơn vị tiền",
+      "chart": {
+        "kind": "bridge",
+        "ref": "diagnostic.isolate.trees.1",
+        "order": "data",
+        "highlight": [
+          "Số lượng bán mỗi ngày"
+        ]
+      },
+      "read": {
+        "eyebrow": "Cây driver (Lượng × Giá)",
+        "head": "Số lượng bán/ngày giảm 11,29% (từ 6,14 xuống 5,45), đóng góp 168% mức giảm GMV. Giá/đơn vị tăng 4,95%, bù −68%.",
+        "stat": "−11,29% số lượng · +4,95% giá/đơn vị",
+        "body": "GMV/ngày = Số lượng bán/ngày × Giá/đơn vị. Lượng giảm 11,29% phù hợp với giảm đơn 13,46%. Giá/đơn vị tăng từ 495 lên 519,50 (+4,95%), chứng minh H2 bị loại (không phải do giá giảm). Lý do giảm lượng là cùng nguồn gốc với giảm đơn."
+      },
+      "kpis": [
+        {
+          "v": "5,45",
+          "l": "Số lượng/ngày Q1/2024"
+        },
+        {
+          "v": "519,50",
+          "l": "Giá/đơn vị Q1/2024"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 08",
+        "Range check"
+      ],
+      "title": "Thời gian giao không liên quan hoàn đơn ==(r=−0,028)==, H5a bị loại",
+      "exhibit": "Đơn hoàn bình quân theo số ngày giao",
+      "chart": {
+        "kind": "bars",
+        "ref": "diagnostic.explain.row_pairs.0",
+        "highlight": "0-3",
+        "suffix": " ngày"
+      },
+      "read": {
+        "eyebrow": "Giao hàng × Hoàn trả",
+        "head": "Giao hàng chậm không đi cùng tỷ lệ hoàn cao (r=−0,028). Kiểm định hai tỷ lệ không có ý nghĩa thống kê (p=0,587).",
+        "stat": "r=−0,028 · p=0,587 · 858 đơn",
+        "body": "Nhóm 0–3 ngày có tỷ lệ hoàn 3,50%, nhóm 3–7 ngày 2,64%, nhóm 7–14 ngày 0,00% (38 đơn, mẫu nhỏ). Xu hướng ngược chiều nhưng kiểm định không có ý nghĩa thống kê (p=0,587, 13 trên 371 đơn so với 12 trên 424 đơn). Giả thuyết H5a: thời gian giao không giải thích tỷ lệ hoàn."
+      },
+      "kpis": [
+        {
+          "v": "3,50%",
+          "l": "Hoàn đơn 0–3 ngày"
+        },
+        {
+          "v": "0,00%",
+          "l": "Hoàn đơn 7–14 ngày"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 09",
+        "Range check"
+      ],
+      "title": "Nhóm giao 7–14 ngày có điểm đánh giá ==1,77==, thấp hơn 2,64 điểm so với ≤3 ngày",
+      "exhibit": "Điểm đánh giá bình quân theo số ngày giao",
+      "chart": {
+        "kind": "bars",
+        "ref": "diagnostic.explain.row_pairs.1",
+        "highlight": "14-60",
+        "suffix": " ngày"
+      },
+      "read": {
+        "eyebrow": "Giao hàng × Điểm đánh giá",
+        "head": "Nhóm giao 7–14 ngày (31 đơn, mẫu nhỏ) có điểm 1,77, so với 4,41 ở nhóm dưới 3 ngày (r=−0,434).",
+        "stat": "r=−0,434 · 750 đơn có đánh giá",
+        "body": "Nhóm 0–3 ngày: 4,41 điểm (353 đơn). Nhóm 3–7 ngày: 4,38 điểm (363 đơn). Nhóm 7–14 ngày: 1,77 điểm (31 đơn, mẫu nhỏ). Nhóm 14–60 ngày: 1,33 điểm (3 đơn, mẫu nhỏ). Giảm điểm rõ rệt khi giao trên 7 ngày, cần kiểm thêm nhà cung cấp hoặc tuyến vận chuyển nào chiếm phần lớn nhóm này."
+      },
+      "kpis": [
+        {
+          "v": "4,41",
+          "l": "Điểm đánh giá ≤3 ngày"
+        },
+        {
+          "v": "1,77",
+          "l": "Điểm đánh giá 7–14 ngày"
+        }
+      ]
+    },
+    {
+      "layout": "insight",
+      "kicker": [
+        "Finding 10",
+        "Before vs after"
+      ],
+      "title": "==r=0,91== giữa cắt chi phí marketing và giảm doanh thu theo kênh",
+      "exhibit": "Doanh thu thuần theo kênh, Q1/2023 và Q1/2024 · chi phí marketing",
+      "chart": {
+        "kind": "dumbbell",
+        "ref": "diagnostic.explain.segment_pairs.0",
+        "x_name": "chi phí marketing",
+        "highlight": [
+          "Referral",
+          "Google Ads",
+          "Email"
+        ],
+        "groups": [
+          {
+            "title": "Kênh bị cắt marketing",
+            "items": [
+              "Referral",
+              "Google Ads",
+              "Email"
+            ]
+          },
+          {
+            "title": "Kênh khác",
+            "items": [
+              "Facebook Ads",
+              "Unknown",
+              "Direct",
+              "Organic"
+            ]
+          }
+        ]
+      },
+      "read": {
+        "eyebrow": "Chi phí marketing × Doanh thu (kênh)",
+        "head": "Kênh giảm chi phí marketing cùng lúc giảm doanh thu, kênh tăng chi phí cùng lúc tăng doanh thu (r=0,91).",
+        "stat": "r=0,91 · 5 kênh",
+        "body": "Referral: chi phí −38,03%, doanh thu −52,53%. Google Ads: chi phí −24,00%, doanh thu −38,52%. Email: chi phí −8,22%, doanh thu −22,50%. Facebook Ads: chi phí +5,56%, doanh thu +21,51%. Direct và Organic không có chi phí marketing và tăng mạnh, cần giải thích riêng."
+      },
+      "kpis": [
+        {
+          "v": "r=0,91",
+          "l": "Tương quan chi phí×doanh thu"
+        },
+        {
+          "v": "−53.720",
+          "l": "Mức giảm 3 kênh bị cắt"
+        }
+      ]
+    },
+    {
+      "layout": "diagnosis",
+      "kicker": [
+        "Diagnosis",
+        "Root cause"
+      ],
+      "title": "Ba kênh cắt marketing kéo doanh thu ==giảm 16.050==, North −28,63% cần xác nhận",
+      "factors": [
+        {
+          "factor": "Số đơn / ngày giảm",
+          "text": "Số đơn mỗi ngày giảm 13,46% (từ 4,71 xuống 4,08), đóng góp 202% mức giảm trong cây driver.",
+          "value": "−13,46%",
+          "verdict": "main"
+        },
+        {
+          "factor": "Chi phí marketing cắt",
+          "text": "r=0,91: kênh cắt chi phí cùng lúc giảm doanh thu. Referral −38% chi phí → −52,53% doanh thu.",
+          "value": "r=0,91",
+          "verdict": "main"
+        },
+        {
+          "factor": "Vùng North giảm đột biến",
+          "text": "North giảm 25.050 (−28,63%), chiếm 156% mức giảm. Nguyên nhân chưa rõ, cần điều tra thêm.",
+          "value": "−28,63%",
+          "verdict": "check"
+        },
+        {
+          "factor": "Supplier_B + C",
+          "text": "Supplier_B và C giảm 23.510 (146% mức giảm). Đi cùng với giảm đơn ở kênh, chưa có bằng chứng sự cố riêng.",
+          "value": "−23.510",
+          "verdict": "check"
+        },
+        {
+          "factor": "SLA giao hàng > 7 ngày",
+          "text": "Nhóm giao 7–14 ngày (31 đơn): điểm đánh giá 1,77 so với 4,41 ở nhóm ≤3 ngày (r=−0,434).",
+          "value": "r=−0,434",
+          "verdict": "watch"
+        },
+        {
+          "factor": "Ngành hàng (Category)",
+          "text": "Electronics chiếm 86,89% doanh thu và giảm 6,59%, xấp xỉ mức chung. Không có ngành hàng bất thường.",
+          "value": "−6,59%",
+          "verdict": "out"
+        },
+        {
+          "factor": "Các yếu tố đã loại",
+          "text": "Giá (AOV tăng 7,58%), tỷ lệ hoàn (p=0,587, không có ý nghĩa thống kê), biên lợi nhuận (within_noise).",
+          "value": "loại bỏ",
+          "verdict": "out"
+        }
+      ],
+      "cause": {
+        "label": "Nguyên nhân gốc · cần xác nhận",
+        "text": "**Rất có khả năng:** cắt chi phí marketing tại Referral (−38%) và Google Ads (−24%) trong quý 1/2024 dẫn đến giảm đơn 13,46% và doanh thu thuần −16.050 (r=0,91). Vùng North giảm 25.050 (−28,63%) cần xác nhận riêng với Sales: đối thủ, danh mục hay phân phối?"
+      }
+    },
+    {
+      "layout": "matrix",
+      "kicker": [
+        "Action",
+        "Prioritization"
+      ],
+      "exhibit": "Ma trận tác động và độ dễ của khuyến nghị · đánh giá định tính, thang 0–100",
+      "chart": {
+        "kind": "matrix",
+        "items": [
+          {
+            "id": "R1",
+            "name": "Tăng ngân sách Referral và Google Ads",
+            "ease": 75,
+            "impact": 85,
+            "priority": "P1"
+          },
+          {
+            "id": "R2",
+            "name": "Điều tra nguyên nhân North giảm đơn",
+            "ease": 50,
+            "impact": 65,
+            "priority": "P2"
+          },
+          {
+            "id": "R3",
+            "name": "Giảm tỷ lệ đơn giao trên 7 ngày",
+            "ease": 55,
+            "impact": 45,
+            "priority": "P3"
+          }
+        ],
+        "y_label": "Tác động lên doanh thu thuần"
+      },
+      "read": {
+        "eyebrow": "Ưu tiên hành động",
+        "head": "Ba hành động ưu tiên theo bằng chứng và độ dễ triển khai.",
+        "stat": "3 khuyến nghị · P1 cần ra quyết định ngay",
+        "body": "P1 (khôi phục marketing Referral và Google Ads) có bằng chứng mạnh nhất (r=0,91) và có thể thực hiện ngay. P2 (điều tra North) cần thêm dữ liệu trước khi hành động. P3 (giảm đơn giao trên 7 ngày) là ưu tiên thấp hơn nhưng tác động đến trải nghiệm khách hàng."
+      },
+      "kpis": [
+        {
+          "v": "3",
+          "l": "Khuyến nghị"
+        },
+        {
+          "v": "P1",
+          "l": "Ưu tiên cao nhất"
+        }
+      ]
+    },
+    {
+      "layout": "recs",
+      "kicker": [
+        "Action",
+        "Recommendations"
+      ],
+      "rows": [
+        {
+          "head": "Tăng ngân sách marketing cho kênh Referral và Google Ads trong kế hoạch năm tới.",
+          "text": "Theo dõi doanh thu thuần theo kênh và chi phí marketing theo kênh.",
+          "owner": "Marketing",
+          "priority": "P1",
+          "due": "Q1/2025"
+        },
+        {
+          "head": "Điều tra nguyên nhân giảm đơn tại vùng North.",
+          "text": "Theo dõi số đơn theo vùng, tỷ lệ chuyển đổi theo kênh tại North.",
+          "owner": "Sales",
+          "priority": "P2",
+          "due": "30 ngày"
+        },
+        {
+          "head": "Giảm tỷ lệ đơn giao trên 7 ngày để cải thiện điểm đánh giá.",
+          "text": "Theo dõi Số ngày giao bình quân và Điểm đánh giá bình quân.",
+          "owner": "Operations",
+          "priority": "P3",
+          "due": "Q2/2025"
+        }
+      ],
+      "bottomline": "Rất có khả năng việc cắt chi phí marketing ở Referral và Google Ads là nguyên nhân chính dẫn đến giảm 16.050 (−5,86%) doanh thu thuần Q1/2024 (r=0,91). Cần dữ liệu thêm về lý do vùng North giảm đơn và về cơ cấu đơn giao trên 7 ngày để hoàn thiện bức tranh."
+    },
+    {
+      "layout": "appendix",
+      "kicker": [
+        "Appendix",
+        "Data notes"
+      ],
+      "title": "Lưu ý dữ liệu và cách tính",
+      "notes": [
+        "123 dòng RULE: Unit_Price > Sales. Dòng này được tính riêng. Bỏ ra: biên lợi nhuận Q1−2024 tăng lên 33,1% và mức thay đổi thu hẹp còn −0,16 điểm. Doanh thu thuần không đổi khi bỏ nhóm này. Số liệu: **độ tin cậy thấp**.",
+        "6 ngày thiếu dữ liệu trong Q1−2024. Q1−2024 có 85/91 ngày có dữ liệu. Doanh thu thuần theo ngày được tính trên 91 ngày (đã chuẩn hóa theo kỳ). Số liệu: **ước tính thấp**."
+      ],
+      "trace": "**Nguồn cleaned_techworld_ecommerce_dirty.csv** → **4920 dòng sau làm sạch** → **Q1/2024 so với Q1/2023** → **analysis/*.json** → **story_arc.json** → **deck**"
+    }
+  ]
+}

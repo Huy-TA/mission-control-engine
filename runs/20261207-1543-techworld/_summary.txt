@@ -1,0 +1,1 @@
+Framing so sánh Doanh thu thuần và Biên lợi nhuận quý 1/2024 với quý 1/2023, chia theo Category, Region, Traffic_Source, Supplier, với hai cây driver (số đơn × GMV mỗi đơn × tỷ trọng giữ lại sau hoàn, và số lượng × giá mỗi đơn vị) và 7 giả thuyết. Cần duyệt định nghĩa chỉ số, kỳ so sánh, cách xử lý cờ (RULE tính riêng) và ngưỡng ngày giao tạm.

@@ -1,0 +1,10 @@
+# Thư viện cho máy cloud của Claude scheduled task (setup script: pip install -r requirements.txt)
+# và cho máy GitHub Actions (chỉ cần pyyaml, croniter).
+pandas
+numpy
+openpyxl
+python-pptx
+pillow
+lxml
+pyyaml
+croniter

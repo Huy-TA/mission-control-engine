@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-07T15:46:06",
+  "skill_version": "3.1.0",
+  "gate": "PASS",
+  "checks": [
+    {
+      "check": "row_reconciliation",
+      "result": "PASS",
+      "detail": "cleaned 4920 + quarantined 80 = 5000; original 5000"
+    },
+    {
+      "check": "untouched_columns_unchanged",
+      "result": "PASS",
+      "detail": "12 column(s) had no action changing them; drifted: none"
+    },
+    {
+      "check": "no_undeclared_columns",
+      "result": "PASS",
+      "detail": "new columns: ['Data_Flag']; undeclared: none"
+    },
+    {
+      "check": "no_undeclared_column_loss",
+      "result": "PASS",
+      "detail": "declared drops: none; undeclared: none"
+    },
+    {
+      "check": "all_approved_executed",
+      "result": "PASS",
+      "detail": "approved 12, executed 12; missing: none"
+    },
+    {
+      "check": "no_unapproved_execution",
+      "result": "PASS",
+      "detail": "executed without approval: none"
+    }
+  ],
+  "failed_count": 0
+}

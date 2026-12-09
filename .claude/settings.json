@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "additionalDirectories": ["../tai-lieu"],
+    "allow": [
+      "Read(../tai-lieu/**)",
+      "Bash(python *)", "Bash(python3 *)", "Bash(py *)", "Bash(pip *)",
+      "Bash(cd *)", "Bash(ls *)", "Bash(mkdir *)", "Bash(cp *)", "Bash(unzip *)", "Bash(cat *)", "Bash(head *)", "Bash(find *)",
+      "PowerShell(python *)", "PowerShell(py *)", "PowerShell(pip *)",
+      "PowerShell(cd *)", "PowerShell(Set-Location *)", "PowerShell(Get-ChildItem *)", "PowerShell(Get-Content *)",
+      "PowerShell(Expand-Archive *)", "PowerShell(New-Item *)", "PowerShell(Copy-Item *)", "PowerShell(Test-Path *)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)", "Bash(rm -r *)",
+      "PowerShell(Remove-Item -Recurse *)", "PowerShell(Remove-Item * -Recurse*)"
+    ]
+  }
+}

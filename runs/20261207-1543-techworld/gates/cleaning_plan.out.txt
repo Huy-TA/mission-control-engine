@@ -1,0 +1,7 @@
+Project:            C:\Users\TRUONG ANH HUY\Desktop\03_Agentic AI & Learning\Maz Agentic AI\AI4DA\AIDA-B10\My workspace\projects\techworld  (auto: input is in <project>/data/raw/)
+Plan written:       C:\Users\TRUONG ANH HUY\Desktop\03_Agentic AI & Learning\Maz Agentic AI\AI4DA\AIDA-B10\My workspace\projects\techworld\log\plan.json
+Assessment written: C:\Users\TRUONG ANH HUY\Desktop\03_Agentic AI & Learning\Maz Agentic AI\AI4DA\AIDA-B10\My workspace\projects\techworld\log\assessment.md
+Profile written:    C:\Users\TRUONG ANH HUY\Desktop\03_Agentic AI & Learning\Maz Agentic AI\AI4DA\AIDA-B10\My workspace\projects\techworld\log\profile.json
+  12 action(s): 7 fix, 3 flag, 2 ask; 0 pre-approved by policy 'conservative'
+  3 note(s); as_of 2026-12-07 (today — not declared)
+  Nothing will be changed until you set status to 'approved' in the plan.

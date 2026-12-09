@@ -1,0 +1,73 @@
+# Lịch refresh · phát sẵn trong gói Buổi 11. Ba cách kích hoạt, cả ba chạy cùng một việc:
+#   schedule           mỗi giờ ở phút 7 (giờ UTC của GitHub); script tự so với cron giờ Việt Nam trong schedules.yaml
+#   push               có file .csv mới được đẩy vào projects/<project>/inbox/
+#   workflow_dispatch  bấm Run workflow trong tab Actions
+# Không có file mới thì ghi "skipped" vào runs/_fires.jsonl và không gọi Claude.
+name: lich-refresh
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "projects/*/inbox/*.csv"
+  workflow_dispatch:
+    inputs:
+      schedule_id:
+        description: "Lịch cần chạy (để trống = mọi lịch đang bật)"
+        required: false
+        default: ""
+      force:
+        description: "Refresh cả khi inbox không có file mới"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lich-refresh        # mỗi lúc một lượt; ghi repo trùng lúc với email.yml thì script pull --rebase rồi push lại
+  cancel-in-progress: false
+
+jobs:
+  lich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Cài thư viện của script
+        run: pip install --quiet pyyaml croniter
+      - name: Người ký commit
+        run: |
+          git config user.name "mission-control-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Xét lịch, nhận inbox, gọi Claude khi có việc
+        env:
+          CLAUDE_FIRE_URL: ${{ secrets.CLAUDE_FIRE_URL }}
+          CLAUDE_FIRE_TOKEN: ${{ secrets.CLAUDE_FIRE_TOKEN }}
+        run: |
+          case "${{ github.event_name }}" in
+            schedule) python scripts/goi_claude.py --kind schedule ;;
+            push)     python scripts/goi_claude.py --kind push ;;
+            *)        python scripts/goi_claude.py --kind manual --schedule-id "${{ inputs.schedule_id }}" ${{ inputs.force && '--force' || '' }} ;;
+          esac
+      - name: Email cho lần kích hoạt lỗi hoặc có file bị từ chối
+        if: always()
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python scripts/gui_email.py
+      - name: Email chưa gửi được (khi chưa có secret Gmail)
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: outbox-${{ github.run_id }}
+          path: _outbox/
+          if-no-files-found: ignore

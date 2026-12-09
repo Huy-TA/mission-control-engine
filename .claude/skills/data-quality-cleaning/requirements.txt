@@ -1,0 +1,6 @@
+# data-quality-cleaning skill - runtime dependencies
+# Tested on pandas 2.2.3 / numpy 2.2.6 and pandas 3.0.3 / numpy 2.4.6.
+pandas>=2.0,<4
+numpy>=1.23
+openpyxl>=3.1   # .xlsx read/write
+xlrd>=2.0       # legacy .xls read only

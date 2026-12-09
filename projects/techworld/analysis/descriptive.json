@@ -1,0 +1,3442 @@
+{
+  "skill_version": "1.0.0",
+  "generated": "2026-12-07T16:06:04",
+  "meta": {
+    "source": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
+    "fingerprint": "7baccb86005773ef",
+    "periods": {
+      "current": {
+        "label": "Q1-2024",
+        "start": "2024-01-01",
+        "end": "2024-03-31"
+      },
+      "baseline": {
+        "label": "Q1-2023",
+        "start": "2023-01-01",
+        "end": "2023-03-31"
+      },
+      "comparison": "yoy"
+    },
+    "days": {
+      "current": 91,
+      "baseline": 90
+    },
+    "rows": {
+      "current": 414,
+      "baseline": 444,
+      "used_total": 4920
+    },
+    "flags": {
+      "rows_in": 4920,
+      "excluded": 0,
+      "separate": 123,
+      "rows_used": 4920,
+      "default_action": "include",
+      "rules": [
+        {
+          "code": "OUTLIER",
+          "action": "include",
+          "rows": 164,
+          "reason": "Net_Profit cực đoan là đơn thật; MEMORY.md ghi Net_Profit âm hợp lệ ở đơn bán lỗ hoặc khuyến mãi sâu"
+        },
+        {
+          "code": "RULE",
+          "action": "separate",
+          "rows": 123,
+          "reason": "123 dòng Unit_Price lớn hơn Sales, chưa biết cột nào sai: vẫn tính, và kiểm kết luận có đổi khi bỏ các dòng này ra"
+        },
+        {
+          "code": "SENTINEL",
+          "action": "include",
+          "rows": 62,
+          "reason": "Quantity = -1 và Net_Profit = 0 đã được làm trống ở bước làm sạch, ô trống tự rơi khỏi phép tính của cột đó"
+        }
+      ],
+      "bad_dates": 0,
+      "numeric_text": {
+        "Unit_Price": {
+          "converted": 196,
+          "unparsed": 0,
+          "examples": [
+            "$300",
+            "$900",
+            "$700",
+            "$400",
+            "$30"
+          ]
+        },
+        "Sales": {
+          "converted": 34,
+          "unparsed": 0,
+          "examples": [
+            "1,000",
+            "1,500",
+            "7,500",
+            "1,600",
+            "2,000"
+          ]
+        }
+      }
+    },
+    "kpis": [
+      "net_revenue",
+      "margin"
+    ],
+    "labels": {
+      "gmv": "GMV",
+      "net_revenue": "Doanh thu thuần",
+      "net_profit": "Lợi nhuận ròng",
+      "margin": "Biên lợi nhuận",
+      "orders": "Số đơn",
+      "returned_orders": "Số đơn hoàn",
+      "return_rate": "Tỷ lệ hoàn đơn",
+      "aov": "Giá trị đơn bình quân (AOV)",
+      "quantity": "Số lượng bán",
+      "marketing_cost": "Chi phí marketing",
+      "shipping_cost": "Chi phí vận chuyển",
+      "marketing_ratio": "Chi phí marketing trên doanh thu thuần",
+      "shipping_ratio": "Chi phí vận chuyển trên doanh thu thuần",
+      "avg_delivery_days": "Số ngày giao bình quân",
+      "avg_rating": "Điểm đánh giá bình quân",
+      "net_revenue_per_day": "Doanh thu thuần mỗi ngày",
+      "gmv_per_day": "GMV mỗi ngày",
+      "orders_per_day": "Số đơn mỗi ngày",
+      "quantity_per_day": "Số lượng bán mỗi ngày",
+      "gross_aov": "GMV trên mỗi đơn",
+      "keep_ratio": "Tỷ trọng doanh thu giữ lại sau hoàn (tỷ số)",
+      "price_per_unit": "GMV trên mỗi đơn vị bán"
+    },
+    "units": {
+      "gmv": "currency",
+      "net_revenue": "currency",
+      "net_profit": "currency",
+      "margin": "pct",
+      "orders": "count",
+      "returned_orders": "count",
+      "return_rate": "pct",
+      "aov": "currency",
+      "quantity": "count",
+      "marketing_cost": "currency",
+      "shipping_cost": "currency",
+      "marketing_ratio": "pct",
+      "shipping_ratio": "pct",
+      "avg_delivery_days": "days",
+      "avg_rating": "score",
+      "net_revenue_per_day": "currency",
+      "gmv_per_day": "currency",
+      "orders_per_day": "count",
+      "quantity_per_day": "count",
+      "gross_aov": "currency",
+      "keep_ratio": "ratio",
+      "price_per_unit": "currency"
+    },
+    "good": {
+      "gmv": "up",
+      "net_revenue": "up",
+      "net_profit": "up",
+      "margin": "up",
+      "orders": "up",
+      "returned_orders": "up",
+      "return_rate": "down",
+      "aov": "up",
+      "quantity": "up",
+      "marketing_cost": "down",
+      "shipping_cost": "down",
+      "marketing_ratio": "down",
+      "shipping_ratio": "down",
+      "avg_delivery_days": "down",
+      "avg_rating": "up",
+      "net_revenue_per_day": "up",
+      "gmv_per_day": "up",
+      "orders_per_day": "up",
+      "quantity_per_day": "up",
+      "gross_aov": "up",
+      "keep_ratio": "up",
+      "price_per_unit": "up"
+    },
+    "column_labels": {
+      "Category": "Ngành hàng",
+      "Region": "Vùng",
+      "Traffic_Source": "Kênh",
+      "Supplier": "Nhà cung cấp",
+      "Product_Name": "Sản phẩm",
+      "Customer_ID": "Khách hàng",
+      "Sales": "Doanh số dòng",
+      "Quantity": "Số lượng",
+      "Unit_Price": "Đơn giá",
+      "Net_Profit": "Lợi nhuận dòng",
+      "Delivery_Days": "Số ngày giao",
+      "Review_Rating": "Điểm đánh giá",
+      "Return_Flag": "Đơn hoàn"
+    }
+  },
+  "overview": {
+    "gmv": {
+      "current": 257670.0,
+      "baseline": 273720.0,
+      "delta": -16050.0,
+      "delta_pct": -5.863656,
+      "label": "GMV",
+      "unit": "currency",
+      "per_day": {
+        "current": 2831.538462,
+        "baseline": 3041.333333,
+        "delta": -209.794872,
+        "delta_pct": -6.898122
+      }
+    },
+    "net_revenue": {
+      "current": 257670.0,
+      "baseline": 273720.0,
+      "delta": -16050.0,
+      "delta_pct": -5.863656,
+      "label": "Doanh thu thuần",
+      "unit": "currency",
+      "per_day": {
+        "current": 2831.538462,
+        "baseline": 3041.333333,
+        "delta": -209.794872,
+        "delta_pct": -6.898122
+      }
+    },
+    "net_profit": {
+      "current": 79826.0,
+      "baseline": 87922.4,
+      "delta": -8096.4,
+      "delta_pct": -9.208575,
+      "label": "Lợi nhuận ròng",
+      "unit": "currency",
+      "per_day": {
+        "current": 877.208791,
+        "baseline": 976.915556,
+        "delta": -99.706764,
+        "delta_pct": -10.206283
+      }
+    },
+    "margin": {
+      "current": 30.979936,
+      "baseline": 32.121292,
+      "delta": -1.141356,
+      "delta_pct": -3.55327,
+      "delta_pts": -1.141356,
+      "label": "Biên lợi nhuận",
+      "unit": "pct"
+    },
+    "orders": {
+      "current": 371.0,
+      "baseline": 424.0,
+      "delta": -53.0,
+      "delta_pct": -12.5,
+      "label": "Số đơn",
+      "unit": "count"
+    },
+    "returned_orders": {
+      "current": 13.0,
+      "baseline": 12.0,
+      "delta": 1.0,
+      "delta_pct": 8.333333,
+      "label": "Số đơn hoàn",
+      "unit": "count"
+    },
+    "return_rate": {
+      "current": 3.504043,
+      "baseline": 2.830189,
+      "delta": 0.673854,
+      "delta_pct": 23.809524,
+      "delta_pts": 0.673854,
+      "label": "Tỷ lệ hoàn đơn",
+      "unit": "pct"
+    },
+    "aov": {
+      "current": 694.528302,
+      "baseline": 645.566038,
+      "delta": 48.962264,
+      "delta_pct": 7.584393,
+      "label": "Giá trị đơn bình quân (AOV)",
+      "unit": "currency"
+    },
+    "quantity": {
+      "current": 496.0,
+      "baseline": 553.0,
+      "delta": -57.0,
+      "delta_pct": -10.307414,
+      "label": "Số lượng bán",
+      "unit": "count",
+      "per_day": {
+        "current": 5.450549,
+        "baseline": 6.144444,
+        "delta": -0.693895,
+        "delta_pct": -11.293047
+      }
+    },
+    "marketing_cost": {
+      "current": 3067.0,
+      "baseline": 3617.0,
+      "delta": -550.0,
+      "delta_pct": -15.205972,
+      "label": "Chi phí marketing",
+      "unit": "currency",
+      "per_day": {
+        "current": 33.703297,
+        "baseline": 40.188889,
+        "delta": -6.485592,
+        "delta_pct": -16.137774
+      }
+    },
+    "shipping_cost": {
+      "current": 3061.6,
+      "baseline": 3414.8,
+      "delta": -353.2,
+      "delta_pct": -10.343212,
+      "label": "Chi phí vận chuyển",
+      "unit": "currency",
+      "per_day": {
+        "current": 33.643956,
+        "baseline": 37.942222,
+        "delta": -4.298266,
+        "delta_pct": -11.328451
+      }
+    },
+    "marketing_ratio": {
+      "current": 1.190282,
+      "baseline": 1.321423,
+      "delta": -0.131141,
+      "delta_pct": -9.924239,
+      "delta_pts": -0.131141,
+      "label": "Chi phí marketing trên doanh thu thuần",
+      "unit": "pct"
+    },
+    "shipping_ratio": {
+      "current": 1.188186,
+      "baseline": 1.247552,
+      "delta": -0.059366,
+      "delta_pct": -4.758583,
+      "delta_pts": -0.059366,
+      "label": "Chi phí vận chuyển trên doanh thu thuần",
+      "unit": "pct"
+    },
+    "avg_delivery_days": {
+      "current": 3.857488,
+      "baseline": 3.903153,
+      "delta": -0.045665,
+      "delta_pct": -1.169957,
+      "label": "Số ngày giao bình quân",
+      "unit": "days"
+    },
+    "avg_rating": {
+      "current": 4.310056,
+      "baseline": 4.244898,
+      "delta": 0.065158,
+      "delta_pct": 1.53497,
+      "label": "Điểm đánh giá bình quân",
+      "unit": "score"
+    },
+    "net_revenue_per_day": {
+      "current": 2831.538462,
+      "baseline": 3041.333333,
+      "delta": -209.794872,
+      "delta_pct": -6.898122,
+      "label": "Doanh thu thuần mỗi ngày",
+      "unit": "currency"
+    },
+    "gmv_per_day": {
+      "current": 2831.538462,
+      "baseline": 3041.333333,
+      "delta": -209.794872,
+      "delta_pct": -6.898122,
+      "label": "GMV mỗi ngày",
+      "unit": "currency"
+    },
+    "orders_per_day": {
+      "current": 4.076923,
+      "baseline": 4.711111,
+      "delta": -0.634188,
+      "delta_pct": -13.461538,
+      "label": "Số đơn mỗi ngày",
+      "unit": "count"
+    },
+    "quantity_per_day": {
+      "current": 5.450549,
+      "baseline": 6.144444,
+      "delta": -0.693895,
+      "delta_pct": -11.293047,
+      "label": "Số lượng bán mỗi ngày",
+      "unit": "count"
+    },
+    "gross_aov": {
+      "current": 694.528302,
+      "baseline": 645.566038,
+      "delta": 48.962264,
+      "delta_pct": 7.584393,
+      "label": "GMV trên mỗi đơn",
+      "unit": "currency"
+    },
+    "keep_ratio": {
+      "current": 1.0,
+      "baseline": 1.0,
+      "delta": 0.0,
+      "delta_pct": 0.0,
+      "label": "Tỷ trọng doanh thu giữ lại sau hoàn (tỷ số)",
+      "unit": "ratio"
+    },
+    "price_per_unit": {
+      "current": 519.495968,
+      "baseline": 494.972875,
+      "delta": 24.523093,
+      "delta_pct": 4.954432,
+      "label": "GMV trên mỗi đơn vị bán",
+      "unit": "currency"
+    }
+  },
+  "sensitivity": {
+    "net_revenue": {
+      "with_separate": {
+        "current": 257670.0,
+        "baseline": 273720.0,
+        "delta": -16050.0,
+        "delta_pct": -5.863656,
+        "label": "Doanh thu thuần",
+        "unit": "currency",
+        "per_day": {
+          "current": 2831.538462,
+          "baseline": 3041.333333,
+          "delta": -209.794872,
+          "delta_pct": -6.898122
+        }
+      },
+      "without_separate": {
+        "current": 257670.0,
+        "baseline": 273720.0,
+        "delta": -16050.0,
+        "delta_pct": -5.863656,
+        "label": "Doanh thu thuần",
+        "unit": "currency",
+        "per_day": {
+          "current": 2831.538462,
+          "baseline": 3041.333333,
+          "delta": -209.794872,
+          "delta_pct": -6.898122
+        }
+      }
+    },
+    "margin": {
+      "with_separate": {
+        "current": 30.979936,
+        "baseline": 32.121292,
+        "delta": -1.141356,
+        "delta_pct": -3.55327,
+        "delta_pts": -1.141356,
+        "label": "Biên lợi nhuận",
+        "unit": "pct"
+      },
+      "without_separate": {
+        "current": 33.060504,
+        "baseline": 33.222636,
+        "delta": -0.162133,
+        "delta_pct": -0.488018,
+        "delta_pts": -0.162133,
+        "label": "Biên lợi nhuận",
+        "unit": "pct"
+      }
+    }
+  },
+  "summary_stats": {
+    "Sales": {
+      "current": {
+        "n": 414,
+        "mean": 622.391304,
+        "median": 400.0,
+        "p25": 120.0,
+        "p75": 900.0,
+        "min": 0.0,
+        "max": 7500.0,
+        "skew": 3.471231,
+        "shape": "lệch phải",
+        "mean_vs_median_pct": 55.597826
+      },
+      "baseline": {
+        "n": 444,
+        "mean": 616.486486,
+        "median": 400.0,
+        "p25": 120.0,
+        "p75": 900.0,
+        "min": 0.0,
+        "max": 7500.0,
+        "skew": 4.341211
+      }
+    },
+    "Quantity": {
+      "current": {
+        "n": 414,
+        "mean": 1.198068,
+        "median": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "min": 1.0,
+        "max": 5.0,
+        "skew": 4.507956,
+        "shape": "lệch phải",
+        "mean_vs_median_pct": 19.806763
+      },
+      "baseline": {
+        "n": 443,
+        "mean": 1.248307,
+        "median": 1.0,
+        "p25": 1.0,
+        "p75": 1.0,
+        "min": 1.0,
+        "max": 5.0,
+        "skew": 4.049036
+      }
+    },
+    "Unit_Price": {
+      "current": {
+        "n": 414,
+        "mean": 537.971014,
+        "median": 400.0,
+        "p25": 120.0,
+        "p75": 900.0,
+        "min": 30.0,
+        "max": 1500.0,
+        "skew": 0.672684,
+        "shape": "gần đối xứng",
+        "mean_vs_median_pct": 34.492754
+      },
+      "baseline": {
+        "n": 444,
+        "mean": 508.220721,
+        "median": 400.0,
+        "p25": 120.0,
+        "p75": 800.0,
+        "min": 30.0,
+        "max": 1500.0,
+        "skew": 0.734172
+      }
+    },
+    "Net_Profit": {
+      "current": {
+        "n": 407,
+        "mean": 196.132678,
+        "median": 150.0,
+        "p25": 40.0,
+        "p75": 285.0,
+        "min": -1127.0,
+        "max": 2500.0,
+        "skew": 1.810429,
+        "shape": "lệch phải",
+        "mean_vs_median_pct": 30.755119
+      },
+      "baseline": {
+        "n": 440,
+        "mean": 199.823636,
+        "median": 148.0,
+        "p25": 48.0,
+        "p75": 285.0,
+        "min": -615.6,
+        "max": 2498.0,
+        "skew": 3.841687
+      }
+    },
+    "Delivery_Days": {
+      "current": {
+        "n": 414,
+        "mean": 3.857488,
+        "median": 4.0,
+        "p25": 3.0,
+        "p75": 4.0,
+        "min": 1,
+        "max": 16,
+        "skew": 2.180097,
+        "shape": "lệch phải",
+        "mean_vs_median_pct": -3.562802
+      },
+      "baseline": {
+        "n": 444,
+        "mean": 3.903153,
+        "median": 4.0,
+        "p25": 3.0,
+        "p75": 5.0,
+        "min": 1,
+        "max": 16,
+        "skew": 1.972377
+      }
+    }
+  },
+  "trend": {
+    "weekly": {
+      "net_revenue": [
+        {
+          "week": "2022-11-28",
+          "days": 1,
+          "rows": 3,
+          "value": 1720.0
+        },
+        {
+          "week": "2022-12-05",
+          "days": 7,
+          "rows": 40,
+          "value": 3202.857143
+        },
+        {
+          "week": "2022-12-12",
+          "days": 7,
+          "rows": 49,
+          "value": 4064.285714
+        },
+        {
+          "week": "2022-12-19",
+          "days": 7,
+          "rows": 77,
+          "value": 7468.571429
+        },
+        {
+          "week": "2022-12-26",
+          "days": 7,
+          "rows": 62,
+          "value": 5898.571429
+        },
+        {
+          "week": "2023-01-02",
+          "days": 7,
+          "rows": 22,
+          "value": 1811.428571
+        },
+        {
+          "week": "2023-01-09",
+          "days": 7,
+          "rows": 56,
+          "value": 5364.285714
+        },
+        {
+          "week": "2023-01-16",
+          "days": 7,
+          "rows": 32,
+          "value": 1787.142857
+        },
+        {
+          "week": "2023-01-23",
+          "days": 7,
+          "rows": 35,
+          "value": 2774.285714
+        },
+        {
+          "week": "2023-01-30",
+          "days": 7,
+          "rows": 37,
+          "value": 3480.0
+        },
+        {
+          "week": "2023-02-06",
+          "days": 7,
+          "rows": 48,
+          "value": 5462.857143
+        },
+        {
+          "week": "2023-02-13",
+          "days": 7,
+          "rows": 21,
+          "value": 1918.571429
+        },
+        {
+          "week": "2023-02-20",
+          "days": 7,
+          "rows": 32,
+          "value": 2292.857143
+        },
+        {
+          "week": "2023-02-27",
+          "days": 7,
+          "rows": 29,
+          "value": 1528.571429
+        },
+        {
+          "week": "2023-03-06",
+          "days": 7,
+          "rows": 36,
+          "value": 3195.714286
+        },
+        {
+          "week": "2023-03-13",
+          "days": 7,
+          "rows": 40,
+          "value": 3657.142857
+        },
+        {
+          "week": "2023-03-20",
+          "days": 7,
+          "rows": 32,
+          "value": 3254.285714
+        },
+        {
+          "week": "2023-03-27",
+          "days": 7,
+          "rows": 24,
+          "value": 2271.428571
+        },
+        {
+          "week": "2023-04-03",
+          "days": 7,
+          "rows": 43,
+          "value": 2815.714286
+        },
+        {
+          "week": "2023-04-10",
+          "days": 7,
+          "rows": 42,
+          "value": 4894.285714
+        },
+        {
+          "week": "2023-04-17",
+          "days": 7,
+          "rows": 37,
+          "value": 4605.714286
+        },
+        {
+          "week": "2023-04-24",
+          "days": 7,
+          "rows": 29,
+          "value": 2520.0
+        },
+        {
+          "week": "2023-05-01",
+          "days": 7,
+          "rows": 44,
+          "value": 4120.0
+        },
+        {
+          "week": "2023-05-08",
+          "days": 7,
+          "rows": 42,
+          "value": 3615.714286
+        },
+        {
+          "week": "2023-05-15",
+          "days": 7,
+          "rows": 41,
+          "value": 3200.0
+        },
+        {
+          "week": "2023-05-22",
+          "days": 7,
+          "rows": 27,
+          "value": 1712.857143
+        },
+        {
+          "week": "2023-05-29",
+          "days": 7,
+          "rows": 30,
+          "value": 3062.857143
+        },
+        {
+          "week": "2023-06-05",
+          "days": 7,
+          "rows": 39,
+          "value": 2280.0
+        },
+        {
+          "week": "2023-06-12",
+          "days": 7,
+          "rows": 51,
+          "value": 3225.714286
+        },
+        {
+          "week": "2023-06-19",
+          "days": 7,
+          "rows": 46,
+          "value": 5294.285714
+        },
+        {
+          "week": "2023-06-26",
+          "days": 7,
+          "rows": 42,
+          "value": 3184.285714
+        },
+        {
+          "week": "2023-07-03",
+          "days": 7,
+          "rows": 27,
+          "value": 1932.857143
+        },
+        {
+          "week": "2023-07-10",
+          "days": 7,
+          "rows": 56,
+          "value": 5645.714286
+        },
+        {
+          "week": "2023-07-17",
+          "days": 7,
+          "rows": 60,
+          "value": 4981.428571
+        },
+        {
+          "week": "2023-07-24",
+          "days": 7,
+          "rows": 70,
+          "value": 5215.714286
+        },
+        {
+          "week": "2023-07-31",
+          "days": 7,
+          "rows": 46,
+          "value": 3460.0
+        },
+        {
+          "week": "2023-08-07",
+          "days": 7,
+          "rows": 39,
+          "value": 4257.142857
+        },
+        {
+          "week": "2023-08-14",
+          "days": 7,
+          "rows": 34,
+          "value": 2734.285714
+        },
+        {
+          "week": "2023-08-21",
+          "days": 7,
+          "rows": 25,
+          "value": 2331.428571
+        },
+        {
+          "week": "2023-08-28",
+          "days": 7,
+          "rows": 33,
+          "value": 2264.285714
+        },
+        {
+          "week": "2023-09-04",
+          "days": 7,
+          "rows": 30,
+          "value": 2424.285714
+        },
+        {
+          "week": "2023-09-11",
+          "days": 7,
+          "rows": 31,
+          "value": 2240.0
+        },
+        {
+          "week": "2023-09-18",
+          "days": 7,
+          "rows": 32,
+          "value": 2707.142857
+        },
+        {
+          "week": "2023-09-25",
+          "days": 7,
+          "rows": 34,
+          "value": 2725.714286
+        },
+        {
+          "week": "2023-10-02",
+          "days": 7,
+          "rows": 40,
+          "value": 2942.857143
+        },
+        {
+          "week": "2023-10-09",
+          "days": 7,
+          "rows": 62,
+          "value": 5728.571429
+        },
+        {
+          "week": "2023-10-16",
+          "days": 7,
+          "rows": 29,
+          "value": 2048.571429
+        },
+        {
+          "week": "2023-10-23",
+          "days": 7,
+          "rows": 44,
+          "value": 3148.571429
+        },
+        {
+          "week": "2023-10-30",
+          "days": 7,
+          "rows": 45,
+          "value": 3515.714286
+        },
+        {
+          "week": "2023-11-06",
+          "days": 7,
+          "rows": 55,
+          "value": 5787.142857
+        },
+        {
+          "week": "2023-11-13",
+          "days": 7,
+          "rows": 80,
+          "value": 7394.285714
+        },
+        {
+          "week": "2023-11-20",
+          "days": 7,
+          "rows": 64,
+          "value": 5057.142857
+        },
+        {
+          "week": "2023-11-27",
+          "days": 7,
+          "rows": 62,
+          "value": 6137.142857
+        },
+        {
+          "week": "2023-12-04",
+          "days": 7,
+          "rows": 36,
+          "value": 2071.428571
+        },
+        {
+          "week": "2023-12-11",
+          "days": 7,
+          "rows": 62,
+          "value": 6614.285714
+        },
+        {
+          "week": "2023-12-18",
+          "days": 7,
+          "rows": 81,
+          "value": 6612.857143
+        },
+        {
+          "week": "2023-12-25",
+          "days": 7,
+          "rows": 88,
+          "value": 8822.857143
+        },
+        {
+          "week": "2024-01-01",
+          "days": 7,
+          "rows": 26,
+          "value": 2388.571429
+        },
+        {
+          "week": "2024-01-08",
+          "days": 7,
+          "rows": 69,
+          "value": 6361.428571
+        },
+        {
+          "week": "2024-01-15",
+          "days": 7,
+          "rows": 19,
+          "value": 2184.285714
+        },
+        {
+          "week": "2024-01-22",
+          "days": 7,
+          "rows": 33,
+          "value": 2662.857143
+        },
+        {
+          "week": "2024-01-29",
+          "days": 7,
+          "rows": 23,
+          "value": 2338.571429
+        },
+        {
+          "week": "2024-02-05",
+          "days": 7,
+          "rows": 64,
+          "value": 5522.857143
+        },
+        {
+          "week": "2024-02-12",
+          "days": 7,
+          "rows": 22,
+          "value": 1527.142857
+        },
+        {
+          "week": "2024-02-19",
+          "days": 7,
+          "rows": 14,
+          "value": 1180.0
+        },
+        {
+          "week": "2024-02-26",
+          "days": 7,
+          "rows": 15,
+          "value": 2621.428571
+        },
+        {
+          "week": "2024-03-04",
+          "days": 7,
+          "rows": 54,
+          "value": 5047.142857
+        },
+        {
+          "week": "2024-03-11",
+          "days": 7,
+          "rows": 36,
+          "value": 2191.428571
+        },
+        {
+          "week": "2024-03-18",
+          "days": 7,
+          "rows": 22,
+          "value": 1745.714286
+        },
+        {
+          "week": "2024-03-25",
+          "days": 7,
+          "rows": 17,
+          "value": 1038.571429
+        }
+      ],
+      "margin": [
+        {
+          "week": "2022-11-28",
+          "days": 1,
+          "rows": 3,
+          "value": 34.651163
+        },
+        {
+          "week": "2022-12-05",
+          "days": 7,
+          "rows": 40,
+          "value": 32.854594
+        },
+        {
+          "week": "2022-12-12",
+          "days": 7,
+          "rows": 49,
+          "value": 30.094903
+        },
+        {
+          "week": "2022-12-19",
+          "days": 7,
+          "rows": 77,
+          "value": 30.977429
+        },
+        {
+          "week": "2022-12-26",
+          "days": 7,
+          "rows": 62,
+          "value": 33.560184
+        },
+        {
+          "week": "2023-01-02",
+          "days": 7,
+          "rows": 22,
+          "value": 34.290221
+        },
+        {
+          "week": "2023-01-09",
+          "days": 7,
+          "rows": 56,
+          "value": 32.167776
+        },
+        {
+          "week": "2023-01-16",
+          "days": 7,
+          "rows": 32,
+          "value": 34.036771
+        },
+        {
+          "week": "2023-01-23",
+          "days": 7,
+          "rows": 35,
+          "value": 32.219361
+        },
+        {
+          "week": "2023-01-30",
+          "days": 7,
+          "rows": 37,
+          "value": 31.15353
+        },
+        {
+          "week": "2023-02-06",
+          "days": 7,
+          "rows": 48,
+          "value": 31.393828
+        },
+        {
+          "week": "2023-02-13",
+          "days": 7,
+          "rows": 21,
+          "value": 30.847357
+        },
+        {
+          "week": "2023-02-20",
+          "days": 7,
+          "rows": 32,
+          "value": 33.501558
+        },
+        {
+          "week": "2023-02-27",
+          "days": 7,
+          "rows": 29,
+          "value": 30.414953
+        },
+        {
+          "week": "2023-03-06",
+          "days": 7,
+          "rows": 36,
+          "value": 33.450156
+        },
+        {
+          "week": "2023-03-13",
+          "days": 7,
+          "rows": 40,
+          "value": 29.647656
+        },
+        {
+          "week": "2023-03-20",
+          "days": 7,
+          "rows": 32,
+          "value": 32.588235
+        },
+        {
+          "week": "2023-03-27",
+          "days": 7,
+          "rows": 24,
+          "value": 34.062893
+        },
+        {
+          "week": "2023-04-03",
+          "days": 7,
+          "rows": 43,
+          "value": 21.718924
+        },
+        {
+          "week": "2023-04-10",
+          "days": 7,
+          "rows": 42,
+          "value": 31.28955
+        },
+        {
+          "week": "2023-04-17",
+          "days": 7,
+          "rows": 37,
+          "value": 32.655087
+        },
+        {
+          "week": "2023-04-24",
+          "days": 7,
+          "rows": 29,
+          "value": 29.106576
+        },
+        {
+          "week": "2023-05-01",
+          "days": 7,
+          "rows": 44,
+          "value": 32.787795
+        },
+        {
+          "week": "2023-05-08",
+          "days": 7,
+          "rows": 42,
+          "value": 18.766495
+        },
+        {
+          "week": "2023-05-15",
+          "days": 7,
+          "rows": 41,
+          "value": 34.5625
+        },
+        {
+          "week": "2023-05-22",
+          "days": 7,
+          "rows": 27,
+          "value": 32.543786
+        },
+        {
+          "week": "2023-05-29",
+          "days": 7,
+          "rows": 30,
+          "value": 33.017724
+        },
+        {
+          "week": "2023-06-05",
+          "days": 7,
+          "rows": 39,
+          "value": 33.640351
+        },
+        {
+          "week": "2023-06-12",
+          "days": 7,
+          "rows": 51,
+          "value": 30.141718
+        },
+        {
+          "week": "2023-06-19",
+          "days": 7,
+          "rows": 46,
+          "value": 29.714517
+        },
+        {
+          "week": "2023-06-26",
+          "days": 7,
+          "rows": 42,
+          "value": 30.367878
+        },
+        {
+          "week": "2023-07-03",
+          "days": 7,
+          "rows": 27,
+          "value": 24.999261
+        },
+        {
+          "week": "2023-07-10",
+          "days": 7,
+          "rows": 56,
+          "value": 31.093623
+        },
+        {
+          "week": "2023-07-17",
+          "days": 7,
+          "rows": 60,
+          "value": 33.168913
+        },
+        {
+          "week": "2023-07-24",
+          "days": 7,
+          "rows": 70,
+          "value": 29.18762
+        },
+        {
+          "week": "2023-07-31",
+          "days": 7,
+          "rows": 46,
+          "value": 32.932287
+        },
+        {
+          "week": "2023-08-07",
+          "days": 7,
+          "rows": 39,
+          "value": 33.654362
+        },
+        {
+          "week": "2023-08-14",
+          "days": 7,
+          "rows": 34,
+          "value": 33.218391
+        },
+        {
+          "week": "2023-08-21",
+          "days": 7,
+          "rows": 25,
+          "value": 32.447304
+        },
+        {
+          "week": "2023-08-28",
+          "days": 7,
+          "rows": 33,
+          "value": 33.097792
+        },
+        {
+          "week": "2023-09-04",
+          "days": 7,
+          "rows": 30,
+          "value": 30.164997
+        },
+        {
+          "week": "2023-09-11",
+          "days": 7,
+          "rows": 31,
+          "value": 33.998724
+        },
+        {
+          "week": "2023-09-18",
+          "days": 7,
+          "rows": 32,
+          "value": 30.893931
+        },
+        {
+          "week": "2023-09-25",
+          "days": 7,
+          "rows": 34,
+          "value": 34.061845
+        },
+        {
+          "week": "2023-10-02",
+          "days": 7,
+          "rows": 40,
+          "value": 28.38835
+        },
+        {
+          "week": "2023-10-09",
+          "days": 7,
+          "rows": 62,
+          "value": 33.291771
+        },
+        {
+          "week": "2023-10-16",
+          "days": 7,
+          "rows": 29,
+          "value": 32.440725
+        },
+        {
+          "week": "2023-10-23",
+          "days": 7,
+          "rows": 44,
+          "value": 30.571688
+        },
+        {
+          "week": "2023-10-30",
+          "days": 7,
+          "rows": 45,
+          "value": 28.062576
+        },
+        {
+          "week": "2023-11-06",
+          "days": 7,
+          "rows": 55,
+          "value": 31.20316
+        },
+        {
+          "week": "2023-11-13",
+          "days": 7,
+          "rows": 80,
+          "value": 32.656491
+        },
+        {
+          "week": "2023-11-20",
+          "days": 7,
+          "rows": 64,
+          "value": 33.185876
+        },
+        {
+          "week": "2023-11-27",
+          "days": 7,
+          "rows": 62,
+          "value": 32.793296
+        },
+        {
+          "week": "2023-12-04",
+          "days": 7,
+          "rows": 36,
+          "value": 32.82069
+        },
+        {
+          "week": "2023-12-11",
+          "days": 7,
+          "rows": 62,
+          "value": 29.065227
+        },
+        {
+          "week": "2023-12-18",
+          "days": 7,
+          "rows": 81,
+          "value": 32.877079
+        },
+        {
+          "week": "2023-12-25",
+          "days": 7,
+          "rows": 88,
+          "value": 28.790803
+        },
+        {
+          "week": "2024-01-01",
+          "days": 7,
+          "rows": 26,
+          "value": 29.565789
+        },
+        {
+          "week": "2024-01-08",
+          "days": 7,
+          "rows": 69,
+          "value": 31.17898
+        },
+        {
+          "week": "2024-01-15",
+          "days": 7,
+          "rows": 19,
+          "value": 32.105952
+        },
+        {
+          "week": "2024-01-22",
+          "days": 7,
+          "rows": 33,
+          "value": 28.224249
+        },
+        {
+          "week": "2024-01-29",
+          "days": 7,
+          "rows": 23,
+          "value": 32.51069
+        },
+        {
+          "week": "2024-02-05",
+          "days": 7,
+          "rows": 64,
+          "value": 31.057424
+        },
+        {
+          "week": "2024-02-12",
+          "days": 7,
+          "rows": 22,
+          "value": 34.836296
+        },
+        {
+          "week": "2024-02-19",
+          "days": 7,
+          "rows": 14,
+          "value": 33.123487
+        },
+        {
+          "week": "2024-02-26",
+          "days": 7,
+          "rows": 15,
+          "value": 32.446866
+        },
+        {
+          "week": "2024-03-04",
+          "days": 7,
+          "rows": 54,
+          "value": 30.661761
+        },
+        {
+          "week": "2024-03-11",
+          "days": 7,
+          "rows": 36,
+          "value": 27.900913
+        },
+        {
+          "week": "2024-03-18",
+          "days": 7,
+          "rows": 22,
+          "value": 32.577741
+        },
+        {
+          "week": "2024-03-25",
+          "days": 7,
+          "rows": 17,
+          "value": 27.400275
+        }
+      ]
+    },
+    "monthly": {
+      "net_revenue": [
+        {
+          "month": "2022-01",
+          "value": 98410.0,
+          "days_with_data": 30,
+          "days": 31,
+          "per_day": 3174.516129
+        },
+        {
+          "month": "2022-02",
+          "value": 60770.0,
+          "days_with_data": 28,
+          "days": 28,
+          "per_day": 2170.357143
+        },
+        {
+          "month": "2022-03",
+          "value": 67950.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 2191.935484
+        },
+        {
+          "month": "2022-04",
+          "value": 66230.0,
+          "days_with_data": 28,
+          "days": 30,
+          "per_day": 2207.666667
+        },
+        {
+          "month": "2022-05",
+          "value": 78290.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 2525.483871
+        },
+        {
+          "month": "2022-06",
+          "value": 84710.0,
+          "days_with_data": 29,
+          "days": 30,
+          "per_day": 2823.666667
+        },
+        {
+          "month": "2022-07",
+          "value": 112210.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 3619.677419
+        },
+        {
+          "month": "2022-08",
+          "value": 70760.0,
+          "days_with_data": 30,
+          "days": 31,
+          "per_day": 2282.580645
+        },
+        {
+          "month": "2022-09",
+          "value": 66020.0,
+          "days_with_data": 28,
+          "days": 30,
+          "per_day": 2200.666667
+        },
+        {
+          "month": "2022-10",
+          "value": 86750.0,
+          "days_with_data": 30,
+          "days": 31,
+          "per_day": 2798.387097
+        },
+        {
+          "month": "2022-11",
+          "value": 122050.0,
+          "days_with_data": 30,
+          "days": 30,
+          "per_day": 4068.333333
+        },
+        {
+          "month": "2022-12",
+          "value": 144600.0,
+          "days_with_data": 29,
+          "days": 31,
+          "per_day": 4664.516129
+        },
+        {
+          "month": "2023-01",
+          "value": 94090.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 3035.16129
+        },
+        {
+          "month": "2023-02",
+          "value": 88070.0,
+          "days_with_data": 28,
+          "days": 28,
+          "per_day": 3145.357143
+        },
+        {
+          "month": "2023-03",
+          "value": 91560.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 2953.548387
+        },
+        {
+          "month": "2023-04",
+          "value": 105880.0,
+          "days_with_data": 30,
+          "days": 30,
+          "per_day": 3529.333333
+        },
+        {
+          "month": "2023-05",
+          "value": 101930.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 3288.064516
+        },
+        {
+          "month": "2023-06",
+          "value": 100440.0,
+          "days_with_data": 29,
+          "days": 30,
+          "per_day": 3348.0
+        },
+        {
+          "month": "2023-07",
+          "value": 137480.0,
+          "days_with_data": 30,
+          "days": 31,
+          "per_day": 4434.83871
+        },
+        {
+          "month": "2023-08",
+          "value": 93450.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 3014.516129
+        },
+        {
+          "month": "2023-09",
+          "value": 70370.0,
+          "days_with_data": 29,
+          "days": 30,
+          "per_day": 2345.666667
+        },
+        {
+          "month": "2023-10",
+          "value": 111820.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 3607.096774
+        },
+        {
+          "month": "2023-11",
+          "value": 178110.0,
+          "days_with_data": 30,
+          "days": 30,
+          "per_day": 5937.0
+        },
+        {
+          "month": "2023-12",
+          "value": 175880.0,
+          "days_with_data": 31,
+          "days": 31,
+          "per_day": 5673.548387
+        },
+        {
+          "month": "2024-01",
+          "value": 104880.0,
+          "days_with_data": 30,
+          "days": 31,
+          "per_day": 3383.225806
+        },
+        {
+          "month": "2024-02",
+          "value": 76250.0,
+          "days_with_data": 26,
+          "days": 29,
+          "per_day": 2629.310345
+        },
+        {
+          "month": "2024-03",
+          "value": 76540.0,
+          "days_with_data": 29,
+          "days": 31,
+          "per_day": 2469.032258
+        },
+        {
+          "month": "2024-04",
+          "value": 99320.0,
+          "days_with_data": 29,
+          "days": 30,
+          "per_day": 3310.666667
+        },
+        {
+          "month": "2024-05",
+          "value": 91950.0,
+          "days_with_data": 29,
+          "days": 31,
+          "per_day": 2966.129032
+        },
+        {
+          "month": "2024-06",
+          "value": 102950.0,
+          "days_with_data": 29,
+          "days": 30,
+          "per_day": 3431.666667
+        },
+        {
+          "month": "2024-07",
+          "value": 3710.0,
+          "days_with_data": 4,
+          "days": 31,
+          "per_day": 119.677419
+        },
+        {
+          "month": "2024-08",
+          "value": 2940.0,
+          "days_with_data": 3,
+          "days": 31,
+          "per_day": 94.83871
+        },
+        {
+          "month": "2024-09",
+          "value": 2900.0,
+          "days_with_data": 4,
+          "days": 30,
+          "per_day": 96.666667
+        },
+        {
+          "month": "2024-10",
+          "value": 5320.0,
+          "days_with_data": 4,
+          "days": 31,
+          "per_day": 171.612903
+        },
+        {
+          "month": "2024-11",
+          "value": 5000.0,
+          "days_with_data": 3,
+          "days": 30,
+          "per_day": 166.666667
+        },
+        {
+          "month": "2024-12",
+          "value": 4810.0,
+          "days_with_data": 6,
+          "days": 31,
+          "per_day": 155.16129
+        }
+      ],
+      "margin": [
+        {
+          "month": "2022-01",
+          "value": 32.661721,
+          "days_with_data": 30,
+          "days": 31
+        },
+        {
+          "month": "2022-02",
+          "value": 32.536778,
+          "days_with_data": 28,
+          "days": 28
+        },
+        {
+          "month": "2022-03",
+          "value": 33.030169,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2022-04",
+          "value": 32.129549,
+          "days_with_data": 28,
+          "days": 30
+        },
+        {
+          "month": "2022-05",
+          "value": 31.537617,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2022-06",
+          "value": 29.356392,
+          "days_with_data": 29,
+          "days": 30
+        },
+        {
+          "month": "2022-07",
+          "value": 30.121736,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2022-08",
+          "value": 32.192482,
+          "days_with_data": 30,
+          "days": 31
+        },
+        {
+          "month": "2022-09",
+          "value": 32.714026,
+          "days_with_data": 28,
+          "days": 30
+        },
+        {
+          "month": "2022-10",
+          "value": 32.060865,
+          "days_with_data": 30,
+          "days": 31
+        },
+        {
+          "month": "2022-11",
+          "value": 33.042524,
+          "days_with_data": 30,
+          "days": 30
+        },
+        {
+          "month": "2022-12",
+          "value": 31.835408,
+          "days_with_data": 29,
+          "days": 31
+        },
+        {
+          "month": "2023-01",
+          "value": 32.870656,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2023-02",
+          "value": 31.5197,
+          "days_with_data": 28,
+          "days": 28
+        },
+        {
+          "month": "2023-03",
+          "value": 31.929882,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2023-04",
+          "value": 29.630714,
+          "days_with_data": 30,
+          "days": 30
+        },
+        {
+          "month": "2023-05",
+          "value": 29.700579,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2023-06",
+          "value": 30.657308,
+          "days_with_data": 29,
+          "days": 30
+        },
+        {
+          "month": "2023-07",
+          "value": 30.656241,
+          "days_with_data": 30,
+          "days": 31
+        },
+        {
+          "month": "2023-08",
+          "value": 33.182879,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2023-09",
+          "value": 32.265738,
+          "days_with_data": 29,
+          "days": 30
+        },
+        {
+          "month": "2023-10",
+          "value": 31.560007,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2023-11",
+          "value": 31.855033,
+          "days_with_data": 30,
+          "days": 30
+        },
+        {
+          "month": "2023-12",
+          "value": 30.487378,
+          "days_with_data": 31,
+          "days": 31
+        },
+        {
+          "month": "2024-01",
+          "value": 30.638253,
+          "days_with_data": 30,
+          "days": 31
+        },
+        {
+          "month": "2024-02",
+          "value": 32.238426,
+          "days_with_data": 26,
+          "days": 29
+        },
+        {
+          "month": "2024-03",
+          "value": 30.194408,
+          "days_with_data": 29,
+          "days": 31
+        },
+        {
+          "month": "2024-04",
+          "value": 30.722513,
+          "days_with_data": 29,
+          "days": 30
+        },
+        {
+          "month": "2024-05",
+          "value": 30.177705,
+          "days_with_data": 29,
+          "days": 31
+        },
+        {
+          "month": "2024-06",
+          "value": 27.616513,
+          "days_with_data": 29,
+          "days": 30
+        },
+        {
+          "month": "2024-07",
+          "value": 27.973046,
+          "days_with_data": 4,
+          "days": 31
+        },
+        {
+          "month": "2024-08",
+          "value": 2.612245,
+          "days_with_data": 3,
+          "days": 31
+        },
+        {
+          "month": "2024-09",
+          "value": 35.62069,
+          "days_with_data": 4,
+          "days": 30
+        },
+        {
+          "month": "2024-10",
+          "value": 34.266917,
+          "days_with_data": 4,
+          "days": 31
+        },
+        {
+          "month": "2024-11",
+          "value": 32.66,
+          "days_with_data": 3,
+          "days": 30
+        },
+        {
+          "month": "2024-12",
+          "value": 35.966736,
+          "days_with_data": 6,
+          "days": 31
+        }
+      ]
+    },
+    "same_period_history": {
+      "net_revenue": [
+        {
+          "label": "Q1-2022",
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "days": 90,
+          "value": 227130.0,
+          "per_day": 2523.666667
+        },
+        {
+          "label": "Q1-2023",
+          "start": "2023-01-01",
+          "end": "2023-03-31",
+          "days": 90,
+          "value": 273720.0,
+          "per_day": 3041.333333
+        },
+        {
+          "label": "Q1-2024",
+          "start": "2024-01-01",
+          "end": "2024-03-31",
+          "days": 91,
+          "value": 257670.0,
+          "per_day": 2831.538462
+        }
+      ],
+      "margin": [
+        {
+          "label": "Q1-2022",
+          "start": "2022-01-01",
+          "end": "2022-03-31",
+          "days": 90,
+          "value": 32.73852
+        },
+        {
+          "label": "Q1-2023",
+          "start": "2023-01-01",
+          "end": "2023-03-31",
+          "days": 90,
+          "value": 32.121292
+        },
+        {
+          "label": "Q1-2024",
+          "start": "2024-01-01",
+          "end": "2024-03-31",
+          "days": 91,
+          "value": 30.979936
+        }
+      ]
+    },
+    "quarterly_yoy": {
+      "net_revenue": [
+        {
+          "quarter": "2022Q1",
+          "label": "Q1-2022",
+          "value": 2523.666667,
+          "partial": false
+        },
+        {
+          "quarter": "2022Q2",
+          "label": "Q2-2022",
+          "value": 2519.010989,
+          "partial": false
+        },
+        {
+          "quarter": "2022Q3",
+          "label": "Q3-2022",
+          "value": 2706.413043,
+          "partial": false
+        },
+        {
+          "quarter": "2022Q4",
+          "label": "Q4-2022",
+          "value": 3841.304348,
+          "partial": false
+        },
+        {
+          "quarter": "2023Q1",
+          "label": "Q1-2023",
+          "value": 3041.333333,
+          "partial": false,
+          "growth": 20.512482
+        },
+        {
+          "quarter": "2023Q2",
+          "label": "Q2-2023",
+          "value": 3387.362637,
+          "partial": false,
+          "growth": 34.471928
+        },
+        {
+          "quarter": "2023Q3",
+          "label": "Q3-2023",
+          "value": 3275.0,
+          "partial": false,
+          "growth": 21.008876
+        },
+        {
+          "quarter": "2023Q4",
+          "label": "Q4-2023",
+          "value": 5063.152174,
+          "partial": false,
+          "growth": 31.808149
+        },
+        {
+          "quarter": "2024Q1",
+          "label": "Q1-2024",
+          "value": 2831.538462,
+          "partial": false,
+          "growth": -6.898122
+        },
+        {
+          "quarter": "2024Q2",
+          "label": "Q2-2024",
+          "value": 3233.186813,
+          "partial": false,
+          "growth": -4.5515
+        },
+        {
+          "quarter": "2024Q3",
+          "label": "Q3-2024",
+          "value": 103.804348,
+          "partial": true
+        },
+        {
+          "quarter": "2024Q4",
+          "label": "Q4-2024",
+          "value": 164.456522,
+          "partial": true
+        }
+      ],
+      "margin": [
+        {
+          "quarter": "2022Q1",
+          "label": "Q1-2022",
+          "value": 32.73852,
+          "partial": false
+        },
+        {
+          "quarter": "2022Q2",
+          "label": "Q2-2022",
+          "value": 30.902587,
+          "partial": false
+        },
+        {
+          "quarter": "2022Q3",
+          "label": "Q3-2022",
+          "value": 31.397566,
+          "partial": false
+        },
+        {
+          "quarter": "2022Q4",
+          "label": "Q4-2022",
+          "value": 32.30764,
+          "partial": false
+        },
+        {
+          "quarter": "2023Q1",
+          "label": "Q1-2023",
+          "value": 32.121292,
+          "partial": false,
+          "growth": -0.617228
+        },
+        {
+          "quarter": "2023Q2",
+          "label": "Q2-2023",
+          "value": 29.988321,
+          "partial": false,
+          "growth": -0.914266
+        },
+        {
+          "quarter": "2023Q3",
+          "label": "Q3-2023",
+          "value": 31.815798,
+          "partial": false,
+          "growth": 0.418232
+        },
+        {
+          "quarter": "2023Q4",
+          "label": "Q4-2023",
+          "value": 31.267813,
+          "partial": false,
+          "growth": -1.039827
+        },
+        {
+          "quarter": "2024Q1",
+          "label": "Q1-2024",
+          "value": 30.979936,
+          "partial": false,
+          "growth": -1.141356
+        },
+        {
+          "quarter": "2024Q2",
+          "label": "Q2-2024",
+          "value": 29.465434,
+          "partial": false,
+          "growth": -0.522887
+        },
+        {
+          "quarter": "2024Q3",
+          "label": "Q3-2024",
+          "value": 22.487958,
+          "partial": true
+        },
+        {
+          "quarter": "2024Q4",
+          "label": "Q4-2024",
+          "value": 34.276272,
+          "partial": true
+        }
+      ]
+    }
+  },
+  "segments": {
+    "Category": {
+      "net_revenue": [
+        {
+          "segment": "Electronics",
+          "rows_current": 216,
+          "rows_baseline": 231,
+          "current": 223900.0,
+          "baseline": 239700.0,
+          "delta": -15800.0,
+          "delta_pct": -6.591573,
+          "share_current": 86.894089,
+          "base_share": 87.571241,
+          "contribution_pct": 98.442368
+        },
+        {
+          "segment": "Accessories",
+          "rows_current": 99,
+          "rows_baseline": 113,
+          "current": 7110.0,
+          "baseline": 10100.0,
+          "delta": -2990.0,
+          "delta_pct": -29.60396,
+          "share_current": 2.759343,
+          "base_share": 3.689902,
+          "contribution_pct": 18.629283
+        },
+        {
+          "segment": "Audio",
+          "rows_current": 63,
+          "rows_baseline": 62,
+          "current": 11960.0,
+          "baseline": 10720.0,
+          "delta": 1240.0,
+          "delta_pct": 11.567164,
+          "share_current": 4.641596,
+          "base_share": 3.916411,
+          "contribution_pct": -7.725857
+        },
+        {
+          "segment": "Wearables",
+          "rows_current": 36,
+          "rows_baseline": 38,
+          "current": 14700.0,
+          "baseline": 13200.0,
+          "delta": 1500.0,
+          "delta_pct": 11.363636,
+          "share_current": 5.704971,
+          "base_share": 4.822446,
+          "contribution_pct": -9.345794
+        }
+      ],
+      "margin": [
+        {
+          "segment": "Electronics",
+          "rows_current": 216,
+          "rows_baseline": 231,
+          "current": 30.020992,
+          "baseline": 31.501794,
+          "delta": -1.480802,
+          "delta_pct": -4.700692,
+          "delta_pts": -1.480802,
+          "weight_current": 86.894089,
+          "weight_baseline": 87.571241,
+          "base_share": 87.571241,
+          "rate_effect": -1.28673,
+          "mix_effect": -0.213315,
+          "contribution_pct": 131.4265
+        },
+        {
+          "segment": "Accessories",
+          "rows_current": 99,
+          "rows_baseline": 113,
+          "current": 36.618847,
+          "baseline": 37.128713,
+          "delta": -0.509866,
+          "delta_pct": -1.37324,
+          "delta_pts": -0.509866,
+          "weight_current": 2.759343,
+          "weight_baseline": 3.689902,
+          "base_share": 3.689902,
+          "rate_effect": -0.014069,
+          "mix_effect": -0.345504,
+          "contribution_pct": 31.50405
+        },
+        {
+          "segment": "Audio",
+          "rows_current": 63,
+          "rows_baseline": 62,
+          "current": 36.675585,
+          "baseline": 37.845149,
+          "delta": -1.169564,
+          "delta_pct": -3.090393,
+          "delta_pts": -1.169564,
+          "weight_current": 4.641596,
+          "weight_baseline": 3.916411,
+          "base_share": 3.916411,
+          "rate_effect": -0.054286,
+          "mix_effect": 0.274447,
+          "contribution_pct": -19.289409
+        },
+        {
+          "segment": "Wearables",
+          "rows_current": 36,
+          "rows_baseline": 38,
+          "current": 38.22449,
+          "baseline": 34.890909,
+          "delta": 3.333581,
+          "delta_pct": 9.554296,
+          "delta_pts": 3.333581,
+          "weight_current": 5.704971,
+          "weight_baseline": 4.822446,
+          "base_share": 4.822446,
+          "rate_effect": 0.19018,
+          "mix_effect": 0.307921,
+          "contribution_pct": -43.64114
+        }
+      ]
+    },
+    "Region": {
+      "net_revenue": [
+        {
+          "segment": "North",
+          "rows_current": 100,
+          "rows_baseline": 125,
+          "current": 62440.0,
+          "baseline": 87490.0,
+          "delta": -25050.0,
+          "delta_pct": -28.631844,
+          "share_current": 24.232546,
+          "base_share": 31.96332,
+          "contribution_pct": 156.074766
+        },
+        {
+          "segment": "West",
+          "rows_current": 100,
+          "rows_baseline": 109,
+          "current": 66560.0,
+          "baseline": 65980.0,
+          "delta": 580.0,
+          "delta_pct": 0.879054,
+          "share_current": 25.83149,
+          "base_share": 24.104925,
+          "contribution_pct": -3.613707
+        },
+        {
+          "segment": "East",
+          "rows_current": 114,
+          "rows_baseline": 106,
+          "current": 67760.0,
+          "baseline": 64020.0,
+          "delta": 3740.0,
+          "delta_pct": 5.841924,
+          "share_current": 26.297202,
+          "base_share": 23.388865,
+          "contribution_pct": -23.302181
+        },
+        {
+          "segment": "South",
+          "rows_current": 100,
+          "rows_baseline": 104,
+          "current": 60910.0,
+          "baseline": 56230.0,
+          "delta": 4680.0,
+          "delta_pct": 8.322959,
+          "share_current": 23.638763,
+          "base_share": 20.542891,
+          "contribution_pct": -29.158879
+        }
+      ],
+      "margin": [
+        {
+          "segment": "North",
+          "rows_current": 100,
+          "rows_baseline": 125,
+          "current": 33.227098,
+          "baseline": 30.013259,
+          "delta": 3.213839,
+          "delta_pct": 10.708065,
+          "delta_pts": 3.213839,
+          "weight_current": 24.232546,
+          "weight_baseline": 31.96332,
+          "base_share": 31.96332,
+          "rate_effect": 0.778795,
+          "mix_effect": -2.320257,
+          "contribution_pct": 135.055318
+        },
+        {
+          "segment": "East",
+          "rows_current": 114,
+          "rows_baseline": 106,
+          "current": 29.046635,
+          "baseline": 33.547329,
+          "delta": -4.500694,
+          "delta_pct": -13.415953,
+          "delta_pts": -4.500694,
+          "weight_current": 26.297202,
+          "weight_baseline": 23.388865,
+          "base_share": 23.388865,
+          "rate_effect": -1.183557,
+          "mix_effect": 0.975669,
+          "contribution_pct": 18.214036
+        },
+        {
+          "segment": "West",
+          "rows_current": 100,
+          "rows_baseline": 109,
+          "current": 31.159555,
+          "baseline": 32.684753,
+          "delta": -1.525198,
+          "delta_pct": -4.666389,
+          "delta_pts": -1.525198,
+          "weight_current": 25.83149,
+          "weight_baseline": 24.104925,
+          "base_share": 24.104925,
+          "rate_effect": -0.393981,
+          "mix_effect": 0.564324,
+          "contribution_pct": -14.924549
+        },
+        {
+          "segment": "South",
+          "rows_current": 100,
+          "rows_baseline": 104,
+          "current": 30.630767,
+          "baseline": 33.116486,
+          "delta": -2.485719,
+          "delta_pct": -7.505987,
+          "delta_pts": -2.485719,
+          "weight_current": 23.638763,
+          "weight_baseline": 20.542891,
+          "base_share": 20.542891,
+          "rate_effect": -0.587593,
+          "mix_effect": 1.025244,
+          "contribution_pct": -38.344805
+        }
+      ]
+    },
+    "Traffic_Source": {
+      "net_revenue": [
+        {
+          "segment": "Referral",
+          "rows_current": 44,
+          "rows_baseline": 71,
+          "current": 20810.0,
+          "baseline": 43840.0,
+          "delta": -23030.0,
+          "delta_pct": -52.531934,
+          "share_current": 8.076222,
+          "base_share": 16.016367,
+          "contribution_pct": 143.489097
+        },
+        {
+          "segment": "Google Ads",
+          "rows_current": 57,
+          "rows_baseline": 75,
+          "current": 30820.0,
+          "baseline": 50130.0,
+          "delta": -19310.0,
+          "delta_pct": -38.519848,
+          "share_current": 11.961035,
+          "base_share": 18.314336,
+          "contribution_pct": 120.311526
+        },
+        {
+          "segment": "Email",
+          "rows_current": 67,
+          "rows_baseline": 73,
+          "current": 39200.0,
+          "baseline": 50580.0,
+          "delta": -11380.0,
+          "delta_pct": -22.499011,
+          "share_current": 15.213257,
+          "base_share": 18.478737,
+          "contribution_pct": 70.903427
+        },
+        {
+          "segment": "Unknown",
+          "rows_current": 30,
+          "rows_baseline": 25,
+          "current": 18630.0,
+          "baseline": 18080.0,
+          "delta": 550.0,
+          "delta_pct": 3.042035,
+          "share_current": 7.230178,
+          "base_share": 6.60529,
+          "contribution_pct": -3.426791
+        },
+        {
+          "segment": "Facebook Ads",
+          "rows_current": 76,
+          "rows_baseline": 72,
+          "current": 53220.0,
+          "baseline": 43800.0,
+          "delta": 9420.0,
+          "delta_pct": 21.506849,
+          "share_current": 20.654325,
+          "base_share": 16.001754,
+          "contribution_pct": -58.691589
+        },
+        {
+          "segment": "Direct",
+          "rows_current": 64,
+          "rows_baseline": 67,
+          "current": 51980.0,
+          "baseline": 41190.0,
+          "delta": 10790.0,
+          "delta_pct": 26.195679,
+          "share_current": 20.17309,
+          "base_share": 15.048224,
+          "contribution_pct": -67.227414
+        },
+        {
+          "segment": "Organic",
+          "rows_current": 76,
+          "rows_baseline": 61,
+          "current": 43010.0,
+          "baseline": 26100.0,
+          "delta": 16910.0,
+          "delta_pct": 64.789272,
+          "share_current": 16.691893,
+          "base_share": 9.535292,
+          "contribution_pct": -105.358255
+        }
+      ],
+      "margin": [
+        {
+          "segment": "Referral",
+          "rows_current": 44,
+          "rows_baseline": 71,
+          "current": 29.404133,
+          "baseline": 30.777828,
+          "delta": -1.373696,
+          "delta_pct": -4.463264,
+          "delta_pts": -1.373696,
+          "weight_current": 8.076222,
+          "weight_baseline": 16.016367,
+          "base_share": 16.016367,
+          "rate_effect": -0.110943,
+          "mix_effect": -2.443804,
+          "contribution_pct": 223.834328
+        },
+        {
+          "segment": "Google Ads",
+          "rows_current": 57,
+          "rows_baseline": 75,
+          "current": 27.589228,
+          "baseline": 31.547576,
+          "delta": -3.958349,
+          "delta_pct": -12.547235,
+          "delta_pts": -3.958349,
+          "weight_current": 11.961035,
+          "weight_baseline": 18.314336,
+          "base_share": 18.314336,
+          "rate_effect": -0.473459,
+          "mix_effect": -2.004312,
+          "contribution_pct": 217.090128
+        },
+        {
+          "segment": "Email",
+          "rows_current": 67,
+          "rows_baseline": 73,
+          "current": 32.609694,
+          "baseline": 33.260973,
+          "delta": -0.651279,
+          "delta_pct": -1.958087,
+          "delta_pts": -0.651279,
+          "weight_current": 15.213257,
+          "weight_baseline": 18.478737,
+          "base_share": 18.478737,
+          "rate_effect": -0.099081,
+          "mix_effect": -1.08613,
+          "contribution_pct": 103.842352
+        },
+        {
+          "segment": "Unknown",
+          "rows_current": 30,
+          "rows_baseline": 25,
+          "current": 32.369297,
+          "baseline": 31.105088,
+          "delta": 1.264208,
+          "delta_pct": 4.064314,
+          "delta_pts": 1.264208,
+          "weight_current": 7.230178,
+          "weight_baseline": 6.60529,
+          "base_share": 6.60529,
+          "rate_effect": 0.091405,
+          "mix_effect": 0.194372,
+          "contribution_pct": -25.038326
+        },
+        {
+          "segment": "Direct",
+          "rows_current": 64,
+          "rows_baseline": 67,
+          "current": 31.008465,
+          "baseline": 34.984219,
+          "delta": -3.975755,
+          "delta_pct": -11.364423,
+          "delta_pts": -3.975755,
+          "weight_current": 20.17309,
+          "weight_baseline": 15.048224,
+          "base_share": 15.048224,
+          "rate_effect": -0.802033,
+          "mix_effect": 1.792894,
+          "contribution_pct": -86.814394
+        },
+        {
+          "segment": "Facebook Ads",
+          "rows_current": 76,
+          "rows_baseline": 72,
+          "current": 31.58587,
+          "baseline": 31.0,
+          "delta": 0.58587,
+          "delta_pct": 1.889903,
+          "delta_pts": 0.58587,
+          "weight_current": 20.654325,
+          "weight_baseline": 16.001754,
+          "base_share": 16.001754,
+          "rate_effect": 0.121007,
+          "mix_effect": 1.442297,
+          "contribution_pct": -136.969041
+        },
+        {
+          "segment": "Organic",
+          "rows_current": 76,
+          "rows_baseline": 61,
+          "current": 31.300628,
+          "baseline": 31.338697,
+          "delta": -0.03807,
+          "delta_pct": -0.121478,
+          "delta_pts": -0.03807,
+          "weight_current": 16.691893,
+          "weight_baseline": 9.535292,
+          "base_share": 9.535292,
+          "rate_effect": -0.006355,
+          "mix_effect": 2.242786,
+          "contribution_pct": -195.945048
+        }
+      ]
+    },
+    "Supplier": {
+      "net_revenue": [
+        {
+          "segment": "Supplier_B",
+          "rows_current": 89,
+          "rows_baseline": 91,
+          "current": 42490.0,
+          "baseline": 54490.0,
+          "delta": -12000.0,
+          "delta_pct": -22.022389,
+          "share_current": 16.490084,
+          "base_share": 19.907204,
+          "contribution_pct": 74.766355
+        },
+        {
+          "segment": "Supplier_C",
+          "rows_current": 73,
+          "rows_baseline": 102,
+          "current": 51040.0,
+          "baseline": 62550.0,
+          "delta": -11510.0,
+          "delta_pct": -18.401279,
+          "share_current": 19.808282,
+          "base_share": 22.851819,
+          "contribution_pct": 71.713396
+        },
+        {
+          "segment": "Supplier_D",
+          "rows_current": 63,
+          "rows_baseline": 84,
+          "current": 40710.0,
+          "baseline": 44500.0,
+          "delta": -3790.0,
+          "delta_pct": -8.516854,
+          "share_current": 15.799278,
+          "base_share": 16.257489,
+          "contribution_pct": 23.613707
+        },
+        {
+          "segment": "Supplier_A",
+          "rows_current": 98,
+          "rows_baseline": 85,
+          "current": 62550.0,
+          "baseline": 57740.0,
+          "delta": 4810.0,
+          "delta_pct": 8.330447,
+          "share_current": 24.275236,
+          "base_share": 21.094549,
+          "contribution_pct": -29.968847
+        },
+        {
+          "segment": "Supplier_X",
+          "rows_current": 91,
+          "rows_baseline": 82,
+          "current": 60880.0,
+          "baseline": 54440.0,
+          "delta": 6440.0,
+          "delta_pct": 11.829537,
+          "share_current": 23.62712,
+          "base_share": 19.888938,
+          "contribution_pct": -40.124611
+        }
+      ],
+      "margin": [
+        {
+          "segment": "Supplier_C",
+          "rows_current": 73,
+          "rows_baseline": 102,
+          "current": 31.782915,
+          "baseline": 33.195524,
+          "delta": -1.412608,
+          "delta_pct": -4.255418,
+          "delta_pts": -1.412608,
+          "weight_current": 19.808282,
+          "weight_baseline": 22.851819,
+          "base_share": 22.851819,
+          "rate_effect": -0.279813,
+          "mix_effect": -1.010318,
+          "contribution_pct": 113.034963
+        },
+        {
+          "segment": "Supplier_D",
+          "rows_current": 63,
+          "rows_baseline": 84,
+          "current": 26.769344,
+          "baseline": 31.547865,
+          "delta": -4.778521,
+          "delta_pct": -15.146892,
+          "delta_pts": -4.778521,
+          "weight_current": 15.799278,
+          "weight_baseline": 16.257489,
+          "base_share": 16.257489,
+          "rate_effect": -0.754972,
+          "mix_effect": -0.144556,
+          "contribution_pct": 78.812176
+        },
+        {
+          "segment": "Supplier_B",
+          "rows_current": 89,
+          "rows_baseline": 91,
+          "current": 30.182161,
+          "baseline": 29.277299,
+          "delta": 0.904862,
+          "delta_pct": 3.090661,
+          "delta_pts": 0.904862,
+          "weight_current": 16.490084,
+          "weight_baseline": 19.907204,
+          "base_share": 19.907204,
+          "rate_effect": 0.149212,
+          "mix_effect": -1.00044,
+          "contribution_pct": 74.580395
+        },
+        {
+          "segment": "Supplier_A",
+          "rows_current": 98,
+          "rows_baseline": 85,
+          "current": 31.760831,
+          "baseline": 33.22584,
+          "delta": -1.465009,
+          "delta_pct": -4.409245,
+          "delta_pts": -1.465009,
+          "weight_current": 24.275236,
+          "weight_baseline": 21.094549,
+          "base_share": 21.094549,
+          "rate_effect": -0.355634,
+          "mix_effect": 1.05681,
+          "contribution_pct": -61.433539
+        },
+        {
+          "segment": "Supplier_X",
+          "rows_current": 91,
+          "rows_baseline": 82,
+          "current": 32.876807,
+          "baseline": 33.03086,
+          "delta": -0.154053,
+          "delta_pct": -0.466391,
+          "delta_pts": -0.154053,
+          "weight_current": 23.62712,
+          "weight_baseline": 19.888938,
+          "base_share": 19.888938,
+          "rate_effect": -0.036398,
+          "mix_effect": 1.234754,
+          "contribution_pct": -104.993994
+        }
+      ]
+    }
+  },
+  "segments_2d": {
+    "net_revenue": [
+      {
+        "dimensions": [
+          "Category",
+          "Region"
+        ],
+        "segment": "Electronics × North",
+        "current": 52800.0,
+        "baseline": 79400.0,
+        "delta": -26600.0,
+        "delta_pct": -33.501259,
+        "contribution_pct": 165.732087
+      },
+      {
+        "dimensions": [
+          "Category",
+          "Traffic_Source"
+        ],
+        "segment": "Electronics × Referral",
+        "current": 16400.0,
+        "baseline": 39800.0,
+        "delta": -23400.0,
+        "delta_pct": -58.79397,
+        "contribution_pct": 145.794393
+      },
+      {
+        "dimensions": [
+          "Category",
+          "Traffic_Source"
+        ],
+        "segment": "Electronics × Google Ads",
+        "current": 24800.0,
+        "baseline": 45100.0,
+        "delta": -20300.0,
+        "delta_pct": -45.011086,
+        "contribution_pct": 126.479751
+      },
+      {
+        "dimensions": [
+          "Category",
+          "Supplier"
+        ],
+        "segment": "Electronics × Supplier_B",
+        "current": 32300.0,
+        "baseline": 48300.0,
+        "delta": -16000.0,
+        "delta_pct": -33.126294,
+        "contribution_pct": 99.688474
+      },
+      {
+        "dimensions": [
+          "Region",
+          "Traffic_Source"
+        ],
+        "segment": "East × Referral",
+        "current": 3530.0,
+        "baseline": 16830.0,
+        "delta": -13300.0,
+        "delta_pct": -79.02555,
+        "contribution_pct": 82.866044
+      },
+      {
+        "dimensions": [
+          "Category",
+          "Traffic_Source"
+        ],
+        "segment": "Electronics × Email",
+        "current": 34100.0,
+        "baseline": 46100.0,
+        "delta": -12000.0,
+        "delta_pct": -26.030369,
+        "contribution_pct": 74.766355
+      }
+    ],
+    "margin": []
+  },
+  "segments_2d_by_pair": {
+    "net_revenue": {
+      "Category × Region": [
+        {
+          "dimensions": [
+            "Category",
+            "Region"
+          ],
+          "segment": "Electronics × North",
+          "current": 52800.0,
+          "baseline": 79400.0,
+          "delta": -26600.0,
+          "delta_pct": -33.501259,
+          "contribution_pct": 165.732087
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Region"
+          ],
+          "segment": "Accessories × South",
+          "current": 1630.0,
+          "baseline": 3270.0,
+          "delta": -1640.0,
+          "delta_pct": -50.152905,
+          "contribution_pct": 10.218069
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Region"
+          ],
+          "segment": "Accessories × West",
+          "current": 1160.0,
+          "baseline": 2660.0,
+          "delta": -1500.0,
+          "delta_pct": -56.390977,
+          "contribution_pct": 9.345794
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Region"
+          ],
+          "segment": "Wearables × East",
+          "current": 3600.0,
+          "baseline": 4500.0,
+          "delta": -900.0,
+          "delta_pct": -20.0,
+          "contribution_pct": 5.607477
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Region"
+          ],
+          "segment": "Audio × West",
+          "current": 3000.0,
+          "baseline": 3520.0,
+          "delta": -520.0,
+          "delta_pct": -14.772727,
+          "contribution_pct": 3.239875
+        }
+      ],
+      "Category × Traffic_Source": [
+        {
+          "dimensions": [
+            "Category",
+            "Traffic_Source"
+          ],
+          "segment": "Electronics × Referral",
+          "current": 16400.0,
+          "baseline": 39800.0,
+          "delta": -23400.0,
+          "delta_pct": -58.79397,
+          "contribution_pct": 145.794393
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Traffic_Source"
+          ],
+          "segment": "Electronics × Google Ads",
+          "current": 24800.0,
+          "baseline": 45100.0,
+          "delta": -20300.0,
+          "delta_pct": -45.011086,
+          "contribution_pct": 126.479751
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Traffic_Source"
+          ],
+          "segment": "Electronics × Email",
+          "current": 34100.0,
+          "baseline": 46100.0,
+          "delta": -12000.0,
+          "delta_pct": -26.030369,
+          "contribution_pct": 74.766355
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Traffic_Source"
+          ],
+          "segment": "Accessories × Direct",
+          "current": 380.0,
+          "baseline": 1830.0,
+          "delta": -1450.0,
+          "delta_pct": -79.234973,
+          "contribution_pct": 9.034268
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Traffic_Source"
+          ],
+          "segment": "Wearables × Facebook Ads",
+          "current": 1800.0,
+          "baseline": 3000.0,
+          "delta": -1200.0,
+          "delta_pct": -40.0,
+          "contribution_pct": 7.476636
+        }
+      ],
+      "Category × Supplier": [
+        {
+          "dimensions": [
+            "Category",
+            "Supplier"
+          ],
+          "segment": "Electronics × Supplier_B",
+          "current": 32300.0,
+          "baseline": 48300.0,
+          "delta": -16000.0,
+          "delta_pct": -33.126294,
+          "contribution_pct": 99.688474
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Supplier"
+          ],
+          "segment": "Electronics × Supplier_C",
+          "current": 45200.0,
+          "baseline": 54900.0,
+          "delta": -9700.0,
+          "delta_pct": -17.668488,
+          "contribution_pct": 60.436137
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Supplier"
+          ],
+          "segment": "Accessories × Supplier_C",
+          "current": 1080.0,
+          "baseline": 3730.0,
+          "delta": -2650.0,
+          "delta_pct": -71.045576,
+          "contribution_pct": 16.510903
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Supplier"
+          ],
+          "segment": "Electronics × Supplier_D",
+          "current": 34500.0,
+          "baseline": 36600.0,
+          "delta": -2100.0,
+          "delta_pct": -5.737705,
+          "contribution_pct": 13.084112
+        },
+        {
+          "dimensions": [
+            "Category",
+            "Supplier"
+          ],
+          "segment": "Wearables × Supplier_D",
+          "current": 2100.0,
+          "baseline": 3900.0,
+          "delta": -1800.0,
+          "delta_pct": -46.153846,
+          "contribution_pct": 11.214953
+        }
+      ],
+      "Region × Traffic_Source": [
+        {
+          "dimensions": [
+            "Region",
+            "Traffic_Source"
+          ],
+          "segment": "East × Referral",
+          "current": 3530.0,
+          "baseline": 16830.0,
+          "delta": -13300.0,
+          "delta_pct": -79.02555,
+          "contribution_pct": 82.866044
+        },
+        {
+          "dimensions": [
+            "Region",
+            "Traffic_Source"
+          ],
+          "segment": "North × Google Ads",
+          "current": 6220.0,
+          "baseline": 18180.0,
+          "delta": -11960.0,
+          "delta_pct": -65.786579,
+          "contribution_pct": 74.517134
+        },
+        {
+          "dimensions": [
+            "Region",
+            "Traffic_Source"
+          ],
+          "segment": "North × Referral",
+          "current": 4950.0,
+          "baseline": 12920.0,
+          "delta": -7970.0,
+          "delta_pct": -61.687307,
+          "contribution_pct": 49.657321
+        },
+        {
+          "dimensions": [
+            "Region",
+            "Traffic_Source"
+          ],
+          "segment": "East × Email",
+          "current": 10280.0,
+          "baseline": 17530.0,
+          "delta": -7250.0,
+          "delta_pct": -41.357673,
+          "contribution_pct": 45.17134
+        },
+        {
+          "dimensions": [
+            "Region",
+            "Traffic_Source"
+          ],
+          "segment": "West × Unknown",
+          "current": 4380.0,
+          "baseline": 9980.0,
+          "delta": -5600.0,
+          "delta_pct": -56.112224,
+          "contribution_pct": 34.890966
+        }
+      ],
+      "Region × Supplier": [
+        {
+          "dimensions": [
+            "Region",
+            "Supplier"
+          ],
+          "segment": "North × Supplier_C",
+          "current": 13490.0,
+          "baseline": 24370.0,
+          "delta": -10880.0,
+          "delta_pct": -44.645055,
+          "contribution_pct": 67.788162
+        },
+        {
+          "dimensions": [
+            "Region",
+            "Supplier"
+          ],
+          "segment": "South × Supplier_B",
+          "current": 1610.0,
+          "baseline": 9900.0,
+          "delta": -8290.0,
+          "delta_pct": -83.737374,
+          "contribution_pct": 51.65109
+        },
+        {
+          "dimensions": [
+            "Region",
+            "Supplier"
+          ],
+          "segment": "South × Supplier_X",
+          "current": 10250.0,
+          "baseline": 17890.0,
+          "delta": -7640.0,
+          "delta_pct": -42.705422,
+          "contribution_pct": 47.601246
+        },
+        {
+          "dimensions": [
+            "Region",
+            "Supplier"
+          ],
+          "segment": "North × Supplier_B",
+          "current": 11380.0,
+          "baseline": 18500.0,
+          "delta": -7120.0,
+          "delta_pct": -38.486486,
+          "contribution_pct": 44.361371
+        },
+        {
+          "dimensions": [
+            "Region",
+            "Supplier"
+          ],
+          "segment": "North × Supplier_A",
+          "current": 14350.0,
+          "baseline": 20550.0,
+          "delta": -6200.0,
+          "delta_pct": -30.170316,
+          "contribution_pct": 38.629283
+        }
+      ],
+      "Traffic_Source × Supplier": [
+        {
+          "dimensions": [
+            "Traffic_Source",
+            "Supplier"
+          ],
+          "segment": "Google Ads × Supplier_C",
+          "current": 6110.0,
+          "baseline": 14280.0,
+          "delta": -8170.0,
+          "delta_pct": -57.212885,
+          "contribution_pct": 50.903427
+        },
+        {
+          "dimensions": [
+            "Traffic_Source",
+            "Supplier"
+          ],
+          "segment": "Email × Supplier_A",
+          "current": 5450.0,
+          "baseline": 12990.0,
+          "delta": -7540.0,
+          "delta_pct": -58.04465,
+          "contribution_pct": 46.978193
+        },
+        {
+          "dimensions": [
+            "Traffic_Source",
+            "Supplier"
+          ],
+          "segment": "Referral × Supplier_C",
+          "current": 3020.0,
+          "baseline": 10400.0,
+          "delta": -7380.0,
+          "delta_pct": -70.961538,
+          "contribution_pct": 45.981308
+        },
+        {
+          "dimensions": [
+            "Traffic_Source",
+            "Supplier"
+          ],
+          "segment": "Email × Supplier_C",
+          "current": 4770.0,
+          "baseline": 12130.0,
+          "delta": -7360.0,
+          "delta_pct": -60.67601,
+          "contribution_pct": 45.856698
+        },
+        {
+          "dimensions": [
+            "Traffic_Source",
+            "Supplier"
+          ],
+          "segment": "Google Ads × Supplier_A",
+          "current": 4560.0,
+          "baseline": 11030.0,
+          "delta": -6470.0,
+          "delta_pct": -58.658205,
+          "contribution_pct": 40.311526
+        }
+      ]
+    },
+    "margin": []
+  },
+  "pareto": {
+    "Category": {
+      "net_revenue": {
+        "items": 4,
+        "n_for_80pct": 1,
+        "top_20pct_items": 1,
+        "top_20pct_share": 86.894089,
+        "top": [
+          {
+            "item": "Electronics",
+            "value": 223900.0,
+            "share": 86.894089,
+            "cumulative": 86.894089
+          },
+          {
+            "item": "Wearables",
+            "value": 14700.0,
+            "share": 5.704971,
+            "cumulative": 92.599061
+          },
+          {
+            "item": "Audio",
+            "value": 11960.0,
+            "share": 4.641596,
+            "cumulative": 97.240657
+          },
+          {
+            "item": "Accessories",
+            "value": 7110.0,
+            "share": 2.759343,
+            "cumulative": 100.0
+          }
+        ]
+      }
+    },
+    "Region": {
+      "net_revenue": {
+        "items": 4,
+        "n_for_80pct": 4,
+        "top_20pct_items": 1,
+        "top_20pct_share": 26.297202,
+        "top": [
+          {
+            "item": "East",
+            "value": 67760.0,
+            "share": 26.297202,
+            "cumulative": 26.297202
+          },
+          {
+            "item": "West",
+            "value": 66560.0,
+            "share": 25.83149,
+            "cumulative": 52.128692
+          },
+          {
+            "item": "North",
+            "value": 62440.0,
+            "share": 24.232546,
+            "cumulative": 76.361237
+          },
+          {
+            "item": "South",
+            "value": 60910.0,
+            "share": 23.638763,
+            "cumulative": 100.0
+          }
+        ]
+      }
+    },
+    "Traffic_Source": {
+      "net_revenue": {
+        "items": 7,
+        "n_for_80pct": 5,
+        "top_20pct_items": 1,
+        "top_20pct_share": 20.654325,
+        "top": [
+          {
+            "item": "Facebook Ads",
+            "value": 53220.0,
+            "share": 20.654325,
+            "cumulative": 20.654325
+          },
+          {
+            "item": "Direct",
+            "value": 51980.0,
+            "share": 20.17309,
+            "cumulative": 40.827415
+          },
+          {
+            "item": "Organic",
+            "value": 43010.0,
+            "share": 16.691893,
+            "cumulative": 57.519308
+          },
+          {
+            "item": "Email",
+            "value": 39200.0,
+            "share": 15.213257,
+            "cumulative": 72.732565
+          },
+          {
+            "item": "Google Ads",
+            "value": 30820.0,
+            "share": 11.961035,
+            "cumulative": 84.6936
+          },
+          {
+            "item": "Referral",
+            "value": 20810.0,
+            "share": 8.076222,
+            "cumulative": 92.769822
+          },
+          {
+            "item": "Unknown",
+            "value": 18630.0,
+            "share": 7.230178,
+            "cumulative": 100.0
+          }
+        ]
+      }
+    },
+    "Supplier": {
+      "net_revenue": {
+        "items": 5,
+        "n_for_80pct": 4,
+        "top_20pct_items": 1,
+        "top_20pct_share": 24.275236,
+        "top": [
+          {
+            "item": "Supplier_A",
+            "value": 62550.0,
+            "share": 24.275236,
+            "cumulative": 24.275236
+          },
+          {
+            "item": "Supplier_X",
+            "value": 60880.0,
+            "share": 23.62712,
+            "cumulative": 47.902356
+          },
+          {
+            "item": "Supplier_C",
+            "value": 51040.0,
+            "share": 19.808282,
+            "cumulative": 67.710638
+          },
+          {
+            "item": "Supplier_B",
+            "value": 42490.0,
+            "share": 16.490084,
+            "cumulative": 84.200722
+          },
+          {
+            "item": "Supplier_D",
+            "value": 40710.0,
+            "share": 15.799278,
+            "cumulative": 100.0
+          }
+        ]
+      }
+    },
+    "Product_Name": {
+      "net_revenue": {
+        "items": 12,
+        "n_for_80pct": 5,
+        "top_20pct_items": 2,
+        "top_20pct_share": 43.194784,
+        "top": [
+          {
+            "item": "Laptop Pro X",
+            "value": 69000.0,
+            "share": 26.778438,
+            "cumulative": 26.778438
+          },
+          {
+            "item": "Smartphone Z",
+            "value": 42300.0,
+            "share": 16.416346,
+            "cumulative": 43.194784
+          },
+          {
+            "item": "Laptop Air",
+            "value": 39000.0,
+            "share": 15.135639,
+            "cumulative": 58.330423
+          },
+          {
+            "item": "Tablet Pro",
+            "value": 36000.0,
+            "share": 13.971359,
+            "cumulative": 72.301781
+          },
+          {
+            "item": "Smartphone Alpha",
+            "value": 25200.0,
+            "share": 9.779951,
+            "cumulative": 82.081732
+          },
+          {
+            "item": "SmartWatch V2",
+            "value": 14700.0,
+            "share": 5.704971,
+            "cumulative": 87.786704
+          },
+          {
+            "item": "4K Monitor",
+            "value": 12400.0,
+            "share": 4.812357,
+            "cumulative": 92.599061
+          },
+          {
+            "item": "Wireless Headphones",
+            "value": 9000.0,
+            "share": 3.49284,
+            "cumulative": 96.0919
+          },
+          {
+            "item": "Mechanical Keyboard",
+            "value": 4440.0,
+            "share": 1.723134,
+            "cumulative": 97.815035
+          },
+          {
+            "item": "Bluetooth Speaker",
+            "value": 2960.0,
+            "share": 1.148756,
+            "cumulative": 98.963791
+          }
+        ]
+      }
+    },
+    "Customer_ID": {
+      "net_revenue": {
+        "items": 352,
+        "n_for_80pct": 148,
+        "top_20pct_items": 70,
+        "top_20pct_share": 51.24772,
+        "top": [
+          {
+            "item": "CUST_2473",
+            "value": 7500.0,
+            "share": 2.9107,
+            "cumulative": 2.9107
+          },
+          {
+            "item": "CUST_1344",
+            "value": 5500.0,
+            "share": 2.134513,
+            "cumulative": 5.045213
+          },
+          {
+            "item": "CUST_2350",
+            "value": 3800.0,
+            "share": 1.474755,
+            "cumulative": 6.519967
+          },
+          {
+            "item": "CUST_1212",
+            "value": 3000.0,
+            "share": 1.16428,
+            "cumulative": 7.684247
+          },
+          {
+            "item": "CUST_1308",
+            "value": 3000.0,
+            "share": 1.16428,
+            "cumulative": 8.848527
+          },
+          {
+            "item": "CUST_2496",
+            "value": 3000.0,
+            "share": 1.16428,
+            "cumulative": 10.012807
+          },
+          {
+            "item": "CUST_1298",
+            "value": 2400.0,
+            "share": 0.931424,
+            "cumulative": 10.944231
+          },
+          {
+            "item": "CUST_0754",
+            "value": 2200.0,
+            "share": 0.853805,
+            "cumulative": 11.798036
+          },
+          {
+            "item": "CUST_0056",
+            "value": 2000.0,
+            "share": 0.776187,
+            "cumulative": 12.574223
+          },
+          {
+            "item": "CUST_0097",
+            "value": 2000.0,
+            "share": 0.776187,
+            "cumulative": 13.350409
+          }
+        ]
+      }
+    }
+  }
+}

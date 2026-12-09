@@ -1,0 +1,51 @@
+/* deck_style_forecast.css — phần riêng của deck dự báo (story "input": "forecast"), nạp SAU deck_style.css.
+   Màu chỉ dùng biến của :root trong deck_style.css. Deck phân tích không nạp file này.
+   Bản gốc nằm ở skill executive-deck-html. Skill executive-deck-pptx giữ một bản chép, đừng sửa bản chép. */
+/* executive summary và phương pháp 4 cột (4 câu hỏi Descriptive → Prescriptive) */
+.pillars.n4{grid-template-columns:repeat(4,1fr);gap:14px}
+.pillars.n4 .pillar{padding:18px 18px}
+.pillars.n4 .pl-l{font-size:9.5px;letter-spacing:.12em}
+.pillars.n4 .pl-h{font-size:15px;margin-top:12px}
+.pillars.n4 .pl-b{font-size:13px;line-height:1.55}
+.pillars.n4 .pl-stat{left:18px;right:18px}
+.pillars.n4 .pl-v{font-size:22px}
+.fw.n4{grid-template-columns:repeat(4,1fr);gap:14px}
+.fw.n4 .fw-col,.fw.n4:only-child .fw-col{padding:26px 24px 22px}
+.fw.n4:only-child .fw-n{font-size:46px}
+.fw.n4:only-child .fw-h{font-size:18px}
+.fw.n4:only-child .fw-t{font-size:14.5px;line-height:1.65}
+/* vùng thời gian: đã chốt · còn chỉnh · còn mở */
+.zn{position:absolute;inset:0;display:flex;flex-direction:column;gap:16px}
+.zn-cards{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.zn-card{padding:16px 20px 16px;min-height:150px}
+.zn-tag,.zn-chip{display:inline-block;border-radius:999px;padding:4px 11px;font-size:10px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;white-space:nowrap}
+.zn-h{font-size:15.5px;font-weight:600;color:var(--ink);margin-top:10px}
+.zn-t{font-size:13.5px;line-height:1.55;color:var(--body);margin-top:6px}
+.z-frozen .zn-tag,.z-frozen .zn-chip{background:var(--rule);color:var(--sub)}
+.z-adjust .zn-tag,.z-adjust .zn-chip{background:var(--p3);color:var(--accent)}
+.z-open .zn-tag,.z-open .zn-chip{background:var(--primary);color:var(--white)}
+.zt{flex:1;min-height:0;display:flex;flex-direction:column}
+.zt-row{display:grid;align-items:stretch;border-bottom:1px solid var(--rule)}
+.zt-row.hd{border-bottom:1px solid var(--rule2)}
+.zt-l{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);padding:10px 6px;display:flex;align-items:center}
+.zt-c{font-size:14px;font-weight:500;color:var(--body);padding:9px 10px;text-align:right;white-space:nowrap}
+.zt-row.hd .zt-c{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:5px;padding:4px 10px 9px}
+.zt-row.hd .zt-c b{font-size:13px;font-weight:700;color:var(--ink)}
+.zt-row.mid .zt-c{font-weight:700;color:var(--primary);font-size:15px}
+.zt-row.dl .zt-c{font-size:11.5px;font-weight:500;line-height:1.45;color:var(--sub);text-align:right;white-space:normal}
+.zt-c.z-frozen{background:rgba(232,232,232,.35)}
+.zt-c.z-adjust{background:rgba(204,222,245,.28)}
+.zn.only .zt-c{font-size:15px;padding:13px 10px}
+/* kế hoạch theo vùng thời gian */
+.pln{position:absolute;inset:0;display:flex;flex-direction:column}
+.pl-row{display:grid;column-gap:28px;align-items:stretch;border-bottom:1px solid var(--rule);padding:11px 4px}
+.pl-row.hd{border-bottom:1px solid var(--rule2);padding:0 4px 10px;align-items:end}
+.pl-row.hd .pl-s{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sub)}
+.pl-row.hd .pl-c{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.pl-row.hd .pl-c b{font-size:13px;font-weight:700;color:var(--ink)}
+.pl-s b{display:block;font-size:14.5px;font-weight:600;color:var(--ink)}
+.pl-s span{display:block;font-size:12px;font-weight:600;color:var(--primary);margin-top:3px}
+.pl-c{font-size:15px;line-height:1.5;color:var(--body)}
+.pl-row:not(.hd){flex:1;align-items:center;max-height:150px}
+.pl-s b{font-size:16px}

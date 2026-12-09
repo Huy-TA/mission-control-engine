@@ -1,0 +1,1133 @@
+{
+  "skill_version": "1.0.0",
+  "generated": "2026-12-07T16:06:09",
+  "meta": {
+    "source": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
+    "fingerprint": "7baccb86005773ef",
+    "periods": {
+      "current": {
+        "label": "Q1-2024",
+        "start": "2024-01-01",
+        "end": "2024-03-31"
+      },
+      "baseline": {
+        "label": "Q1-2023",
+        "start": "2023-01-01",
+        "end": "2023-03-31"
+      },
+      "comparison": "yoy"
+    },
+    "days": {
+      "current": 91,
+      "baseline": 90
+    },
+    "rows": {
+      "current": 414,
+      "baseline": 444,
+      "used_total": 4920
+    },
+    "flags": {
+      "rows_in": 4920,
+      "excluded": 0,
+      "separate": 123,
+      "rows_used": 4920,
+      "default_action": "include",
+      "rules": [
+        {
+          "code": "OUTLIER",
+          "action": "include",
+          "rows": 164,
+          "reason": "Net_Profit cực đoan là đơn thật; MEMORY.md ghi Net_Profit âm hợp lệ ở đơn bán lỗ hoặc khuyến mãi sâu"
+        },
+        {
+          "code": "RULE",
+          "action": "separate",
+          "rows": 123,
+          "reason": "123 dòng Unit_Price lớn hơn Sales, chưa biết cột nào sai: vẫn tính, và kiểm kết luận có đổi khi bỏ các dòng này ra"
+        },
+        {
+          "code": "SENTINEL",
+          "action": "include",
+          "rows": 62,
+          "reason": "Quantity = -1 và Net_Profit = 0 đã được làm trống ở bước làm sạch, ô trống tự rơi khỏi phép tính của cột đó"
+        }
+      ],
+      "bad_dates": 0,
+      "numeric_text": {
+        "Unit_Price": {
+          "converted": 196,
+          "unparsed": 0,
+          "examples": [
+            "$300",
+            "$900",
+            "$700",
+            "$400",
+            "$30"
+          ]
+        },
+        "Sales": {
+          "converted": 34,
+          "unparsed": 0,
+          "examples": [
+            "1,000",
+            "1,500",
+            "7,500",
+            "1,600",
+            "2,000"
+          ]
+        }
+      }
+    },
+    "kpis": [
+      "net_revenue",
+      "margin"
+    ],
+    "labels": {
+      "gmv": "GMV",
+      "net_revenue": "Doanh thu thuần",
+      "net_profit": "Lợi nhuận ròng",
+      "margin": "Biên lợi nhuận",
+      "orders": "Số đơn",
+      "returned_orders": "Số đơn hoàn",
+      "return_rate": "Tỷ lệ hoàn đơn",
+      "aov": "Giá trị đơn bình quân (AOV)",
+      "quantity": "Số lượng bán",
+      "marketing_cost": "Chi phí marketing",
+      "shipping_cost": "Chi phí vận chuyển",
+      "marketing_ratio": "Chi phí marketing trên doanh thu thuần",
+      "shipping_ratio": "Chi phí vận chuyển trên doanh thu thuần",
+      "avg_delivery_days": "Số ngày giao bình quân",
+      "avg_rating": "Điểm đánh giá bình quân",
+      "net_revenue_per_day": "Doanh thu thuần mỗi ngày",
+      "gmv_per_day": "GMV mỗi ngày",
+      "orders_per_day": "Số đơn mỗi ngày",
+      "quantity_per_day": "Số lượng bán mỗi ngày",
+      "gross_aov": "GMV trên mỗi đơn",
+      "keep_ratio": "Tỷ trọng doanh thu giữ lại sau hoàn (tỷ số)",
+      "price_per_unit": "GMV trên mỗi đơn vị bán"
+    },
+    "units": {
+      "gmv": "currency",
+      "net_revenue": "currency",
+      "net_profit": "currency",
+      "margin": "pct",
+      "orders": "count",
+      "returned_orders": "count",
+      "return_rate": "pct",
+      "aov": "currency",
+      "quantity": "count",
+      "marketing_cost": "currency",
+      "shipping_cost": "currency",
+      "marketing_ratio": "pct",
+      "shipping_ratio": "pct",
+      "avg_delivery_days": "days",
+      "avg_rating": "score",
+      "net_revenue_per_day": "currency",
+      "gmv_per_day": "currency",
+      "orders_per_day": "count",
+      "quantity_per_day": "count",
+      "gross_aov": "currency",
+      "keep_ratio": "ratio",
+      "price_per_unit": "currency"
+    },
+    "good": {
+      "gmv": "up",
+      "net_revenue": "up",
+      "net_profit": "up",
+      "margin": "up",
+      "orders": "up",
+      "returned_orders": "up",
+      "return_rate": "down",
+      "aov": "up",
+      "quantity": "up",
+      "marketing_cost": "down",
+      "shipping_cost": "down",
+      "marketing_ratio": "down",
+      "shipping_ratio": "down",
+      "avg_delivery_days": "down",
+      "avg_rating": "up",
+      "net_revenue_per_day": "up",
+      "gmv_per_day": "up",
+      "orders_per_day": "up",
+      "quantity_per_day": "up",
+      "gross_aov": "up",
+      "keep_ratio": "up",
+      "price_per_unit": "up"
+    },
+    "column_labels": {
+      "Category": "Ngành hàng",
+      "Region": "Vùng",
+      "Traffic_Source": "Kênh",
+      "Supplier": "Nhà cung cấp",
+      "Product_Name": "Sản phẩm",
+      "Customer_ID": "Khách hàng",
+      "Sales": "Doanh số dòng",
+      "Quantity": "Số lượng",
+      "Unit_Price": "Đơn giá",
+      "Net_Profit": "Lợi nhuận dòng",
+      "Delivery_Days": "Số ngày giao",
+      "Review_Rating": "Điểm đánh giá",
+      "Return_Flag": "Đơn hoàn"
+    }
+  },
+  "confirm": {
+    "net_revenue": {
+      "data_check": {
+        "days_with_data_current": 85,
+        "days_current": 91,
+        "days_with_data_baseline": 90,
+        "days_baseline": 90,
+        "missing_days_current": 6,
+        "missing_days_baseline": 0,
+        "excluded_rows": 0,
+        "separate_rows": 123
+      },
+      "calendar": {
+        "days_current": 91,
+        "days_baseline": 90,
+        "raw": {
+          "current": 257670.0,
+          "baseline": 273720.0,
+          "delta": -16050.0,
+          "delta_pct": -5.863656
+        },
+        "per_day": {
+          "current": 2831.538462,
+          "baseline": 3041.333333,
+          "delta": -209.794872,
+          "delta_pct": -6.898122
+        }
+      },
+      "control": {
+        "grain": "week",
+        "baseline_weeks": 26,
+        "points": [
+          {
+            "week": "2024-01-01",
+            "days": 7,
+            "rows": 26,
+            "value": 2388.571429,
+            "z": -0.920981,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-01-08",
+            "days": 7,
+            "rows": 69,
+            "value": 6361.428571,
+            "z": 1.116171,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-01-15",
+            "days": 7,
+            "rows": 19,
+            "value": 2184.285714,
+            "z": -1.025732,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-01-22",
+            "days": 7,
+            "rows": 33,
+            "value": 2662.857143,
+            "z": -0.780336,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-01-29",
+            "days": 7,
+            "rows": 23,
+            "value": 2338.571429,
+            "z": -0.946619,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-02-05",
+            "days": 7,
+            "rows": 64,
+            "value": 5522.857143,
+            "z": 0.686179,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-02-12",
+            "days": 7,
+            "rows": 22,
+            "value": 1527.142857,
+            "z": -1.362694,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-02-19",
+            "days": 7,
+            "rows": 14,
+            "value": 1180.0,
+            "z": -1.540697,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-02-26",
+            "days": 7,
+            "rows": 15,
+            "value": 2621.428571,
+            "z": -0.80158,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-03-04",
+            "days": 7,
+            "rows": 54,
+            "value": 5047.142857,
+            "z": 0.442248,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-03-11",
+            "days": 7,
+            "rows": 36,
+            "value": 2191.428571,
+            "z": -1.02207,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-03-18",
+            "days": 7,
+            "rows": 22,
+            "value": 1745.714286,
+            "z": -1.250617,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-03-25",
+            "days": 7,
+            "rows": 17,
+            "value": 1038.571429,
+            "z": -1.613217,
+            "zone": "trong dải"
+          }
+        ],
+        "mean": 4184.67033,
+        "sd": 1950.201729,
+        "lower2": 284.266871,
+        "upper2": 8085.073788,
+        "lower3": -1665.934858,
+        "upper3": 10035.275518,
+        "window": {
+          "start": "2023-07-03",
+          "end": "2023-12-25"
+        },
+        "first_break": null,
+        "points_outside_2sd": 0,
+        "longest_run_same_side": 3,
+        "mean_current": 2831.538462,
+        "shift_in_sd": -0.693842,
+        "rule1_beyond_3sd": false,
+        "rule2_two_of_three_beyond_2sd": false,
+        "rule4_run_of_8_same_side": false
+      },
+      "yoy_growth": {
+        "unit": "%",
+        "baseline_months": 12,
+        "points": [
+          {
+            "month": "2024-01",
+            "growth": 11.467744,
+            "z": -0.973026
+          },
+          {
+            "month": "2024-02",
+            "growth": -16.40662,
+            "z": -2.568958
+          },
+          {
+            "month": "2024-03",
+            "growth": -16.404543,
+            "z": -2.568839
+          }
+        ],
+        "baseline_points": [
+          {
+            "month": "2023-01",
+            "growth": -4.389798
+          },
+          {
+            "month": "2023-02",
+            "growth": 44.923482
+          },
+          {
+            "month": "2023-03",
+            "growth": 34.746137
+          },
+          {
+            "month": "2023-04",
+            "growth": 59.86713
+          },
+          {
+            "month": "2023-05",
+            "growth": 30.195427
+          },
+          {
+            "month": "2023-06",
+            "growth": 18.569236
+          },
+          {
+            "month": "2023-07",
+            "growth": 22.520274
+          },
+          {
+            "month": "2023-08",
+            "growth": 32.066139
+          },
+          {
+            "month": "2023-09",
+            "growth": 6.588912
+          },
+          {
+            "month": "2023-10",
+            "growth": 28.899135
+          },
+          {
+            "month": "2023-11",
+            "growth": 45.931995
+          },
+          {
+            "month": "2023-12",
+            "growth": 21.632089
+          }
+        ],
+        "skipped_months": [
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12"
+        ],
+        "breaks": [
+          "2024-02",
+          "2024-03"
+        ],
+        "mean": 28.462513,
+        "sd": 17.46589,
+        "lower2": -6.469267,
+        "upper2": 63.394293,
+        "window": {
+          "start": "2023-01",
+          "end": "2023-12"
+        }
+      },
+      "verdict": "real",
+      "reasons": [
+        "Tăng trưởng so với cùng kỳ của 2/3 tháng trong kỳ nằm ngoài dải ±2σ của 12 tháng trước đó (bình quân +28,5%).",
+        "Theo tuần, mức thay đổi chưa vượt dải dao động vì dữ liệu tuần dao động lớn."
+      ]
+    },
+    "margin": {
+      "data_check": {
+        "days_with_data_current": 85,
+        "days_current": 91,
+        "days_with_data_baseline": 90,
+        "days_baseline": 90,
+        "missing_days_current": 6,
+        "missing_days_baseline": 0,
+        "excluded_rows": 0,
+        "separate_rows": 123
+      },
+      "calendar": {
+        "days_current": 91,
+        "days_baseline": 90,
+        "raw": {
+          "current": 30.979936,
+          "baseline": 32.121292,
+          "delta": -1.141356,
+          "delta_pct": -3.55327,
+          "delta_pts": -1.141356
+        }
+      },
+      "control": {
+        "grain": "week",
+        "baseline_weeks": 26,
+        "points": [
+          {
+            "week": "2024-01-01",
+            "days": 7,
+            "rows": 26,
+            "value": 29.565789,
+            "z": -0.856233,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-01-08",
+            "days": 7,
+            "rows": 69,
+            "value": 31.17898,
+            "z": -0.143056,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-01-15",
+            "days": 7,
+            "rows": 19,
+            "value": 32.105952,
+            "z": 0.26675,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-01-22",
+            "days": 7,
+            "rows": 33,
+            "value": 28.224249,
+            "z": -1.449317,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-01-29",
+            "days": 7,
+            "rows": 23,
+            "value": 32.51069,
+            "z": 0.445682,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-02-05",
+            "days": 7,
+            "rows": 64,
+            "value": 31.057424,
+            "z": -0.196795,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-02-12",
+            "days": 7,
+            "rows": 22,
+            "value": 34.836296,
+            "z": 1.473812,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-02-19",
+            "days": 7,
+            "rows": 14,
+            "value": 33.123487,
+            "z": 0.716594,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-02-26",
+            "days": 7,
+            "rows": 15,
+            "value": 32.446866,
+            "z": 0.417466,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-03-04",
+            "days": 7,
+            "rows": 54,
+            "value": 30.661761,
+            "z": -0.371714,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-03-11",
+            "days": 7,
+            "rows": 36,
+            "value": 27.900913,
+            "z": -1.592261,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-03-18",
+            "days": 7,
+            "rows": 22,
+            "value": 32.577741,
+            "z": 0.475325,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-03-25",
+            "days": 7,
+            "rows": 17,
+            "value": 27.400275,
+            "z": -1.813589,
+            "zone": "trong dải"
+          }
+        ],
+        "mean": 31.502569,
+        "sd": 2.261975,
+        "lower2": 26.978618,
+        "upper2": 36.02652,
+        "lower3": 24.716642,
+        "upper3": 38.288495,
+        "window": {
+          "start": "2023-07-03",
+          "end": "2023-12-25"
+        },
+        "first_break": null,
+        "points_outside_2sd": 0,
+        "longest_run_same_side": 3,
+        "mean_current": 31.045417,
+        "shift_in_sd": -0.202103,
+        "rule1_beyond_3sd": false,
+        "rule2_two_of_three_beyond_2sd": false,
+        "rule4_run_of_8_same_side": false
+      },
+      "yoy_growth": {
+        "unit": " điểm",
+        "baseline_months": 12,
+        "points": [
+          {
+            "month": "2024-01",
+            "growth": -2.232403,
+            "z": -1.439651
+          },
+          {
+            "month": "2024-02",
+            "growth": 0.718726,
+            "z": 1.124161
+          },
+          {
+            "month": "2024-03",
+            "growth": -1.735474,
+            "z": -1.007941
+          }
+        ],
+        "baseline_points": [
+          {
+            "month": "2023-01",
+            "growth": 0.208934
+          },
+          {
+            "month": "2023-02",
+            "growth": -1.017078
+          },
+          {
+            "month": "2023-03",
+            "growth": -1.100287
+          },
+          {
+            "month": "2023-04",
+            "growth": -2.498835
+          },
+          {
+            "month": "2023-05",
+            "growth": -1.837038
+          },
+          {
+            "month": "2023-06",
+            "growth": 1.300915
+          },
+          {
+            "month": "2023-07",
+            "growth": 0.534505
+          },
+          {
+            "month": "2023-08",
+            "growth": 0.990397
+          },
+          {
+            "month": "2023-09",
+            "growth": -0.448288
+          },
+          {
+            "month": "2023-10",
+            "growth": -0.500857
+          },
+          {
+            "month": "2023-11",
+            "growth": -1.18749
+          },
+          {
+            "month": "2023-12",
+            "growth": -1.34803
+          }
+        ],
+        "skipped_months": [
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12"
+        ],
+        "breaks": [],
+        "mean": -0.575263,
+        "sd": 1.15107,
+        "lower2": -2.877403,
+        "upper2": 1.726878,
+        "window": {
+          "start": "2023-01",
+          "end": "2023-12"
+        }
+      },
+      "verdict": "within_noise",
+      "reasons": [
+        "Mọi tuần của kỳ hiện tại nằm trong dải ±2σ và không có chuỗi 8 tuần cùng phía."
+      ]
+    }
+  },
+  "isolate": {
+    "by_kpi": {
+      "net_revenue": {
+        "is_is_not": {
+          "Category": {
+            "is": [],
+            "is_not": [
+              "Audio",
+              "Wearables"
+            ],
+            "concentration_pct": 0,
+            "is_base_share_pct": 0,
+            "concentration_ratio": null,
+            "own_change_ratio": {
+              "Electronics": 1.12414,
+              "Accessories": 5.04872,
+              "Audio": -1.972688,
+              "Wearables": -1.937978
+            }
+          },
+          "Region": {
+            "is": [
+              "North"
+            ],
+            "is_not": [
+              "West",
+              "East",
+              "South"
+            ],
+            "concentration_pct": 156.074766,
+            "is_base_share_pct": 31.96332,
+            "concentration_ratio": 4.882934,
+            "own_change_ratio": {
+              "North": 4.882934,
+              "West": -0.149916,
+              "East": -0.996294,
+              "South": -1.419415
+            }
+          },
+          "Traffic_Source": {
+            "is": [
+              "Referral",
+              "Google Ads",
+              "Email"
+            ],
+            "is_not": [
+              "Unknown",
+              "Facebook Ads",
+              "Direct",
+              "Organic"
+            ],
+            "concentration_pct": 334.70405,
+            "is_base_share_pct": 52.80944,
+            "concentration_ratio": 6.337959,
+            "own_change_ratio": {
+              "Referral": 8.958904,
+              "Google Ads": 6.569254,
+              "Email": 3.837028,
+              "Unknown": -0.518795,
+              "Facebook Ads": -3.667822,
+              "Direct": -4.467465,
+              "Organic": -11.049296
+            }
+          },
+          "Supplier": {
+            "is": [
+              "Supplier_B",
+              "Supplier_C"
+            ],
+            "is_not": [
+              "Supplier_A",
+              "Supplier_X"
+            ],
+            "concentration_pct": 146.479751,
+            "is_base_share_pct": 42.759023,
+            "concentration_ratio": 3.425704,
+            "own_change_ratio": {
+              "Supplier_B": 3.755744,
+              "Supplier_C": 3.138192,
+              "Supplier_D": 1.452482,
+              "Supplier_A": -1.420692,
+              "Supplier_X": -2.017434
+            }
+          }
+        },
+        "lead_dimension": "Traffic_Source",
+        "first_break_week": null,
+        "significance": null
+      },
+      "margin": {
+        "is_is_not": {
+          "Category": {
+            "is": [],
+            "is_not": [
+              "Accessories",
+              "Wearables"
+            ],
+            "concentration_pct": 0,
+            "is_base_share_pct": 0,
+            "concentration_ratio": null,
+            "own_change_ratio": {
+              "Electronics": 1.297406,
+              "Accessories": 0.44672,
+              "Audio": 1.024714,
+              "Wearables": -2.92072
+            }
+          },
+          "Region": {
+            "is": [],
+            "is_not": [
+              "North"
+            ],
+            "concentration_pct": 0,
+            "is_base_share_pct": 0,
+            "concentration_ratio": null,
+            "own_change_ratio": {
+              "North": -2.815808,
+              "East": 3.943287,
+              "West": 1.336303,
+              "South": 2.177865
+            }
+          },
+          "Traffic_Source": {
+            "is": [
+              "Google Ads"
+            ],
+            "is_not": [
+              "Unknown",
+              "Facebook Ads",
+              "Organic"
+            ],
+            "concentration_pct": 217.090128,
+            "is_base_share_pct": 18.314336,
+            "concentration_ratio": 11.853563,
+            "own_change_ratio": {
+              "Referral": 1.203565,
+              "Google Ads": 3.468111,
+              "Email": 0.570619,
+              "Unknown": -1.107637,
+              "Direct": 3.483361,
+              "Facebook Ads": -0.51331,
+              "Organic": 0.033355
+            }
+          },
+          "Supplier": {
+            "is": [
+              "Supplier_D"
+            ],
+            "is_not": [
+              "Supplier_B",
+              "Supplier_X"
+            ],
+            "concentration_pct": 78.812176,
+            "is_base_share_pct": 16.257489,
+            "concentration_ratio": 4.847746,
+            "own_change_ratio": {
+              "Supplier_C": 1.237658,
+              "Supplier_D": 4.186705,
+              "Supplier_B": -0.792796,
+              "Supplier_A": 1.283569,
+              "Supplier_X": 0.134974
+            }
+          }
+        },
+        "lead_dimension": "Traffic_Source",
+        "first_break_week": null,
+        "significance": null
+      }
+    },
+    "trees": [
+      {
+        "metric": "net_revenue_per_day",
+        "label": "Doanh thu thuần mỗi ngày",
+        "unit": "currency",
+        "current": 2831.538462,
+        "baseline": 3041.333333,
+        "delta": -209.794872,
+        "delta_pct": -6.898122,
+        "op": "product",
+        "children": [
+          {
+            "metric": "orders_per_day",
+            "label": "Số đơn mỗi ngày",
+            "unit": "count",
+            "current": 4.076923,
+            "baseline": 4.711111,
+            "delta": -0.634188,
+            "delta_pct": -13.461538,
+            "contribution_share": 202.2799,
+            "log_ratio": -0.144581
+          },
+          {
+            "metric": "gross_aov",
+            "label": "GMV trên mỗi đơn",
+            "unit": "currency",
+            "current": 694.528302,
+            "baseline": 645.566038,
+            "delta": 48.962264,
+            "delta_pct": 7.584393,
+            "contribution_share": -102.2799,
+            "log_ratio": 0.073105
+          },
+          {
+            "metric": "keep_ratio",
+            "label": "Tỷ trọng doanh thu giữ lại sau hoàn (tỷ số)",
+            "unit": "ratio",
+            "current": 1.0,
+            "baseline": 1.0,
+            "delta": 0.0,
+            "delta_pct": 0.0,
+            "contribution_share": -0.0,
+            "log_ratio": 0.0
+          }
+        ],
+        "identity_ok": true
+      },
+      {
+        "metric": "gmv_per_day",
+        "label": "GMV mỗi ngày",
+        "unit": "currency",
+        "current": 2831.538462,
+        "baseline": 3041.333333,
+        "delta": -209.794872,
+        "delta_pct": -6.898122,
+        "op": "product",
+        "children": [
+          {
+            "metric": "quantity_per_day",
+            "label": "Số lượng bán mỗi ngày",
+            "unit": "count",
+            "current": 5.450549,
+            "baseline": 6.144444,
+            "delta": -0.693895,
+            "delta_pct": -11.293047,
+            "contribution_share": 167.653762,
+            "log_ratio": -0.119832
+          },
+          {
+            "metric": "price_per_unit",
+            "label": "GMV trên mỗi đơn vị bán",
+            "unit": "currency",
+            "current": 519.495968,
+            "baseline": 494.972875,
+            "delta": 24.523093,
+            "delta_pct": 4.954432,
+            "contribution_share": -67.653762,
+            "log_ratio": 0.048356
+          }
+        ],
+        "identity_ok": true
+      }
+    ],
+    "funnel": null
+  },
+  "explain": {
+    "row_pairs": [
+      {
+        "x": "Delivery_Days",
+        "y": "Return_Flag",
+        "n": 858,
+        "pearson": -0.028474,
+        "spearman": -0.014771,
+        "bins": [
+          {
+            "bin": "0-3",
+            "n": 400,
+            "y_mean": 3.5
+          },
+          {
+            "bin": "3-7",
+            "n": 417,
+            "y_mean": 2.63789
+          },
+          {
+            "bin": "7-14",
+            "n": 38,
+            "y_mean": 0.0
+          },
+          {
+            "bin": "14-60",
+            "n": 3,
+            "y_mean": 0.0
+          }
+        ],
+        "y_binary_as_pct": true
+      },
+      {
+        "x": "Delivery_Days",
+        "y": "Review_Rating",
+        "n": 750,
+        "pearson": -0.433859,
+        "spearman": -0.138073,
+        "bins": [
+          {
+            "bin": "0-3",
+            "n": 353,
+            "y_mean": 4.410765
+          },
+          {
+            "bin": "3-7",
+            "n": 363,
+            "y_mean": 4.38292
+          },
+          {
+            "bin": "7-14",
+            "n": 31,
+            "y_mean": 1.774194
+          },
+          {
+            "bin": "14-60",
+            "n": 3,
+            "y_mean": 1.333333
+          }
+        ],
+        "y_binary_as_pct": false
+      }
+    ],
+    "segment_pairs": [
+      {
+        "dimension": "Traffic_Source",
+        "x": "marketing_cost",
+        "y": "net_revenue",
+        "x_label": "Chi phí marketing",
+        "y_label": "Doanh thu thuần",
+        "rows": [
+          {
+            "segment": "Referral",
+            "x_current": 440.0,
+            "x_baseline": 710.0,
+            "y_current": 20810.0,
+            "y_baseline": 43840.0,
+            "x_delta_pct": -38.028169,
+            "y_delta_pct": -52.531934,
+            "y_delta": -23030.0,
+            "x_per_y_current": 0.021144,
+            "x_per_y_baseline": 0.016195
+          },
+          {
+            "segment": "Google Ads",
+            "x_current": 1140.0,
+            "x_baseline": 1500.0,
+            "y_current": 30820.0,
+            "y_baseline": 50130.0,
+            "x_delta_pct": -24.0,
+            "y_delta_pct": -38.519848,
+            "y_delta": -19310.0,
+            "x_per_y_current": 0.036989,
+            "x_per_y_baseline": 0.029922
+          },
+          {
+            "segment": "Email",
+            "x_current": 134.0,
+            "x_baseline": 146.0,
+            "y_current": 39200.0,
+            "y_baseline": 50580.0,
+            "x_delta_pct": -8.219178,
+            "y_delta_pct": -22.499011,
+            "y_delta": -11380.0,
+            "x_per_y_current": 0.003418,
+            "x_per_y_baseline": 0.002887
+          },
+          {
+            "segment": "Facebook Ads",
+            "x_current": 1140.0,
+            "x_baseline": 1080.0,
+            "y_current": 53220.0,
+            "y_baseline": 43800.0,
+            "x_delta_pct": 5.555556,
+            "y_delta_pct": 21.506849,
+            "y_delta": 9420.0,
+            "x_per_y_current": 0.021421,
+            "x_per_y_baseline": 0.024658
+          },
+          {
+            "segment": "Unknown",
+            "x_current": 213.0,
+            "x_baseline": 181.0,
+            "y_current": 18630.0,
+            "y_baseline": 18080.0,
+            "x_delta_pct": 17.679558,
+            "y_delta_pct": 3.042035,
+            "y_delta": 550.0,
+            "x_per_y_current": 0.011433,
+            "x_per_y_baseline": 0.010011
+          },
+          {
+            "segment": "Direct",
+            "x_current": 0.0,
+            "x_baseline": 0.0,
+            "y_current": 51980.0,
+            "y_baseline": 41190.0,
+            "x_delta_pct": null,
+            "y_delta_pct": 26.195679,
+            "y_delta": 10790.0,
+            "x_per_y_current": 0.0,
+            "x_per_y_baseline": 0.0
+          },
+          {
+            "segment": "Organic",
+            "x_current": 0.0,
+            "x_baseline": 0.0,
+            "y_current": 43010.0,
+            "y_baseline": 26100.0,
+            "x_delta_pct": null,
+            "y_delta_pct": 64.789272,
+            "y_delta": 16910.0,
+            "x_per_y_current": 0.0,
+            "x_per_y_baseline": 0.0
+          }
+        ],
+        "r_of_changes": 0.908011,
+        "n_segments": 5
+      }
+    ],
+    "rate_tests": {
+      "return_rate": {
+        "successes_current": 13.0,
+        "n_current": 371.0,
+        "successes_baseline": 12.0,
+        "n_baseline": 424.0,
+        "z": 0.54313,
+        "p_value": 0.58704,
+        "significant_5pct": false
+      }
+    },
+    "hypotheses": [
+      {
+        "id": "H1",
+        "text": "Doanh thu thuần giảm vì số đơn giảm (lượng)",
+        "test": "trees[0]: nhánh Số đơn mỗi ngày"
+      },
+      {
+        "id": "H2",
+        "text": "Doanh thu thuần giảm vì giá trị mỗi đơn hoặc giá mỗi đơn vị giảm (giá)",
+        "test": "trees[0]: nhánh GMV trên mỗi đơn · trees[1]: nhánh GMV trên mỗi đơn vị bán"
+      },
+      {
+        "id": "H3",
+        "text": "Doanh thu thuần giảm vì hoàn trả tăng",
+        "test": "trees[0]: nhánh Tỷ trọng giữ lại sau hoàn · return_rate, rate_tests"
+      },
+      {
+        "id": "H4",
+        "text": "Kênh bị cắt chi phí marketing là kênh giảm doanh thu thuần",
+        "test": "explain.segment_pairs Traffic_Source: marketing_cost × net_revenue"
+      },
+      {
+        "id": "H5",
+        "text": "Giao hàng chậm đi cùng tỷ lệ hoàn cao hơn và điểm đánh giá thấp hơn",
+        "test": "explain.row_pairs Delivery_Days × Return_Flag, Delivery_Days × Review_Rating"
+      },
+      {
+        "id": "H6",
+        "text": "Mức giảm dồn vào một ngành hàng, vùng hoặc nhà cung cấp",
+        "test": "isolate is_is_not Category, Region, Supplier"
+      },
+      {
+        "id": "H7",
+        "text": "Biên lợi nhuận đổi vì chi phí marketing hoặc vận chuyển trên doanh thu thuần đổi (chi phí)",
+        "test": "overview marketing_ratio, shipping_ratio · segments margin"
+      }
+    ]
+  }
+}

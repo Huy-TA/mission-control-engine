@@ -1,0 +1,21 @@
+/* Chế độ có ảnh (bản 3.3). build_html.py chỉ nạp file này khi reports/visual.json có "style": "photos".
+   __WM__ được thay bằng ảnh chìm (data URI) lúc dựng. Màu lớp phủ là các tông xanh của :root (accent #013BAC). */
+.phx,.phx-wm{position:absolute;pointer-events:none;background-position:center;background-size:cover;background-repeat:no-repeat}
+.cover .phx{inset:0}
+.cover .phx::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(1,30,105,.95) 0%,rgba(1,45,150,.88) 40%,rgba(1,59,172,.42) 72%,rgba(1,59,172,.18) 100%)}
+.phx-wm{right:-70px;top:-90px;width:660px;height:460px;opacity:.26;background-image:__WM__;
+  -webkit-mask-image:radial-gradient(closest-side,#000 30%,transparent);mask-image:radial-gradient(closest-side,#000 30%,transparent)}
+.gov.ph-gov{background:linear-gradient(90deg,rgba(1,30,105,.95) 0%,rgba(1,42,140,.84) 55%,rgba(1,59,172,.42) 100%),var(--img) center/cover}
+.gov.ph-gov p{color:rgba(255,255,255,.88)}
+.gov.ph-gov b{color:#fff}
+.gov.ph-gov em{color:#99D5EE}
+.gov.ph-gov .gov-l{color:#99D5EE}
+.bottomline.ph-bl{background:linear-gradient(90deg,rgba(1,30,105,.96) 0%,rgba(1,42,140,.86) 50%,rgba(1,59,172,.3) 100%),var(--img) center 40%/cover}
+.fw-col.ph-col{position:relative;padding-top:112px!important}
+.fw-ph{position:absolute;left:12px;right:12px;top:12px;height:84px;border-radius:10px;overflow:hidden;
+  background-position:center;background-size:cover;background-repeat:no-repeat}
+.fw-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(1,40,130,.62),rgba(1,59,172,.12))}
+.fw-col.ph-col .fw-n{position:absolute;left:28px;top:44px;z-index:1;font-size:40px!important;font-weight:400;color:#fff;
+  text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.fw-col.ph-col .fw-bar{display:none}

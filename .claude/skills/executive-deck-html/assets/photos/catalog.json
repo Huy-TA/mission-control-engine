@@ -1,0 +1,59 @@
+{
+ "_note": "Bộ ảnh case TechWorld (bán lẻ điện tử online). Ảnh Unsplash (Unsplash License), đã kiểm EXIF máy ảnh.",
+ "set": "techworld",
+ "photos": {
+  "cover": "yf9hEzG8EKI",
+  "gov": "gthSas4oYC0",
+  "bottomline": "MGaFENpDCsw",
+  "method": [
+   "OFCuzLazN3I",
+   "U_tXLBUtdEc",
+   "WNzniTfWNCA"
+  ],
+  "watermark": "-n5F3fH0lIY"
+ },
+ "credits": {
+  "yf9hEzG8EKI": {
+   "author": "Jason Leung",
+   "camera": "Canon, EOS 5D Mark IV",
+   "page": "https://unsplash.com/photos/yf9hEzG8EKI",
+   "desc": "Laptops on a display table in an electronics store"
+  },
+  "gthSas4oYC0": {
+   "author": "Luke Heibert",
+   "camera": "Canon, EOS R",
+   "page": "https://unsplash.com/photos/gthSas4oYC0",
+   "desc": "Grid of open empty cardboard boxes"
+  },
+  "MGaFENpDCsw": {
+   "author": "Bench Accounting",
+   "camera": "SONY, ILCE-7S",
+   "page": "https://unsplash.com/photos/MGaFENpDCsw",
+   "desc": "Person packing a cardboard box at a work table"
+  },
+  "OFCuzLazN3I": {
+   "author": "GB The Green Brand",
+   "camera": "SONY, ILCE-7M3",
+   "page": "https://unsplash.com/photos/OFCuzLazN3I",
+   "desc": "Worker taping a shipping box at a packing table"
+  },
+  "U_tXLBUtdEc": {
+   "author": "Chang Duong",
+   "camera": "RICOH IMAGING COMPANY, LTD., RICOH GR IV",
+   "page": "https://unsplash.com/photos/U_tXLBUtdEc",
+   "desc": "Shopper from behind at a convenience-store chiller"
+  },
+  "WNzniTfWNCA": {
+   "author": "Enkhjin photography",
+   "camera": "SONY, ILCE-7RM3A",
+   "page": "https://unsplash.com/photos/WNzniTfWNCA",
+   "desc": "Overhead view of groceries on a checkout conveyor"
+  },
+  "-n5F3fH0lIY": {
+   "author": "Ryan Shumway",
+   "camera": "Canon, EOS 6D",
+   "page": "https://unsplash.com/photos/-n5F3fH0lIY",
+   "desc": "Curved white structural ribs"
+  }
+ }
+}

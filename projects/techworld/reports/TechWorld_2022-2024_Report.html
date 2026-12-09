@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TechWorld · Kết quả kinh doanh · Mô tả và Chẩn đoán</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<style>
+/* analysis-report-html v2 · shell của report descriptive + diagnostic.
+   build_report.py thay các placeholder (TITLE, H1, BODY...) bằng nội dung lấy từ analysis/*.json.
+   Một lề trái cho mọi khối: mọi section dùng cùng .wrap 1120px, chữ dài giới hạn 68ch.
+   Màu theme aida-aqua (deck B1 đến B3). Không sọc màu một cạnh hộp: nhấn = nền wash cả mặt hoặc viền 1px đủ 4 cạnh.
+   Chữ trong SVG chỉ dùng class c-*, không ghi mã màu trong SVG. */
+:root{
+  --paper:#FAF8F2; --paper-2:#F3F1EA; --surface:#FFFFFF;
+  --ink:#1D1C18; --muted:#5A574B; --faint:#676454; --hair:#E3DED0; --hair-2:#D5CFBF;
+  --bar:#D8D3C6;
+  --a1:#0E7490; --a1-text:#155E75; --a1-lit:#A9DCE6; --a1-wash:#E1F4F7;
+  --a2:#A86A12; --a2-text:#8A560C; --a2-wash:#F6ECDA;
+  --a3:#C0392B; --a3-text:#9F2A1F; --a3-wash:#FBEAE6;
+  --sans:'Be Vietnam Pro','Segoe UI',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+  --wrap:1120px; --gutter:clamp(16px, 4vw, 40px);
+  --shadow:0 1px 2px rgba(29,28,24,.04), 0 8px 24px rgba(29,28,24,.05);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--a1);outline-offset:3px;border-radius:3px}
+code{font:500 .85em/1 var(--mono);background:var(--paper-2);border:1px solid var(--hair);padding:.14em .4em;border-radius:4px;white-space:nowrap}
+strong{font-weight:600}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.label{margin:0;font:600 .6875rem/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--paper);min-height:100vh;min-height:100svh;display:flex}
+.hero > .wrap{flex:1;display:flex;flex-direction:column}
+.scroll-cue{display:flex;align-items:center;justify-content:center;gap:8px;padding-block:20px 26px;text-decoration:none;
+  font:600 .68rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.scroll-cue:hover{color:var(--a1-text)}
+.scroll-cue svg{width:16px;height:16px;animation:cue 2s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.hero::before{content:"";position:absolute;inset:-14%;z-index:-2;filter:blur(72px);
+  background:radial-gradient(circle at 22% 38%, rgba(34,211,238,.32) 0%, rgba(103,232,249,.12) 32%, transparent 56%),
+             radial-gradient(circle at 76% 52%, rgba(14,165,233,.24) 0%, rgba(125,211,252,.09) 34%, transparent 58%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;mix-blend-mode:multiply;
+  background:linear-gradient(135deg, rgba(255,255,255,.42) 0%, transparent 45%, rgba(6,182,212,.10) 100%)}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:22px 14px;border-bottom:1px solid color-mix(in srgb, var(--ink) 30%, transparent);
+  font:600 .7rem/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+.hero-top b{color:var(--ink);font-weight:600} .hero-top span{color:var(--a2)}
+.hero-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,480px);gap:64px;align-items:end;align-content:center;flex:1;padding-block:48px 24px}
+.eyebrow{margin:0 0 1rem;font:600 .72rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--a1-text)}
+.hero h1{margin:0;font:600 clamp(2.8rem, 1.6rem + 4vw, 5rem)/1.02 var(--sans);letter-spacing:-.03em;text-wrap:balance}
+.hero h1 .tl{color:var(--a2)}
+.verdict{margin:1.4rem 0 0;max-width:34rem;font-size:1.125rem;line-height:1.6;color:var(--a1-text)}
+.verdict b{font:600 1em/1 var(--mono);color:var(--a3)}
+.verdict b.up{color:var(--a1)}
+.toc{align-self:end}
+.toc .label{margin-bottom:10px}
+.toc ol{margin:0;padding:0;list-style:none;border-top:1px solid color-mix(in srgb, var(--ink) 18%, transparent)}
+.toc a{display:flex;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid color-mix(in srgb, var(--ink) 10%, transparent);text-decoration:none;color:var(--ink);font-size:.98rem;transition:color .15s}
+.toc a:hover{color:var(--a1-text)}
+.toc .n{font:600 .72rem/1 var(--mono);color:var(--faint);width:2.2em;flex:none}
+.toc .d{margin-left:auto;font-size:.82rem;color:var(--muted);text-align:right}
+.hk-d{font:600 .8rem/1 var(--mono)} .neg{color:var(--a3-text)} .pos{color:var(--a1-text)}
+
+/* ---------- thanh điều hướng ---------- */
+.topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--paper) 86%, transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.topnav .wrap{display:flex;align-items:center;gap:22px;height:56px;overflow-x:auto;scrollbar-width:none}
+.topnav .brand{font:600 .78rem/1 var(--sans);white-space:nowrap;color:var(--ink);padding-right:18px;border-right:1px solid var(--hair)}
+.topnav a{font:500 .84rem/1 var(--sans);text-decoration:none;color:var(--muted);white-space:nowrap;padding-block:20px 17px;border-bottom:2px solid transparent}
+.topnav a:hover{color:var(--ink)}
+.topnav a.on{color:var(--a1-text);border-bottom-color:var(--a1)}
+
+/* ---------- section ---------- */
+.sec{padding-block:72px;border-top:1px solid var(--hair);display:flex;flex-direction:column;gap:22px}
+.sec:first-child{border-top:0}
+.sec-head{display:flex;flex-direction:column;gap:10px;margin-bottom:6px}
+.sec-head .eyebrow{margin:0;color:var(--a2)}
+.sec h2{margin:0;font:600 clamp(1.55rem, 1.2rem + 1vw, 2rem)/1.22 var(--sans);letter-spacing:-.02em;max-width:30em;text-wrap:balance}
+.lead{margin:0;max-width:68ch;color:var(--muted);font-size:1.0625rem}
+.card{background:var(--surface);border:1px solid var(--hair);border-radius:12px;box-shadow:var(--shadow)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.grid2.even{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+
+/* tóm tắt */
+.answer{background:var(--a1-wash);border-color:color-mix(in srgb, var(--a1) 22%, transparent);box-shadow:none;padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.answer .label{color:var(--a1-text)}
+.answer-t{margin:0;font:600 1.3rem/1.45 var(--sans);letter-spacing:-.01em;max-width:44ch}
+.answer-s{margin:0;color:var(--muted);max-width:72ch}
+.find{padding:20px 22px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit}
+a.find:hover{border-color:var(--hair-2)}
+.find-ic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;margin-bottom:4px}
+.find-ic svg{width:18px;height:18px}
+.ic-a1{background:var(--a1-wash);color:var(--a1)} .ic-a3{background:var(--a3-wash);color:var(--a3)} .ic-mute{background:var(--paper-2);color:var(--muted)}
+.find-t{margin:0;font:600 1.02rem/1.45 var(--sans)}
+.find-s{margin:0;font-size:.9rem;color:var(--muted);line-height:1.55}
+.ctx dl{margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ctx dl > div{padding:18px 22px;border-left:1px solid var(--hair)}
+.ctx dl > div:first-child{border-left:0}
+.ctx dt{font:600 .6875rem/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
+.ctx dd{margin:0;font-size:.92rem;line-height:1.5}
+
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:1px;background:var(--hair);border:1px solid var(--hair);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.kpi{background:var(--surface);padding:16px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.kpi-d.neg,.kpi-d.pos{font-weight:600}
+.kpi-v{font:600 1.5rem/1.1 var(--sans);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpi-d{font:500 .78rem/1.35 var(--mono)}
+.kpi-s{font-size:.78rem;line-height:1.4;color:var(--muted)}
+.stat{padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.stat-v{font:600 1.55rem/1.1 var(--sans);letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--a1-text)}
+.stat-s{font-size:.85rem;color:var(--muted)}
+
+/* hình */
+.fig{margin:0;padding:20px 22px 18px;min-width:0}
+.fig-head{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1rem;flex-wrap:wrap}
+.fig-title{margin:0;font:600 .98rem/1.4 var(--sans)}
+.fig-meta{font:500 .66rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.fig figcaption{margin-top:12px;font-size:.84rem;line-height:1.55;color:var(--muted)}
+.chart{margin-top:12px;overflow-x:auto}
+.chart svg{display:block;width:100%;height:auto;min-width:420px}
+.chart-sub{margin-top:18px}
+.chart-sub + .chart{margin-top:6px}
+.tabs{display:flex;gap:22px;border-bottom:1px solid var(--hair);margin:-4px 0 16px;overflow-x:auto}
+.tab{font:500 .86rem/1 var(--sans);color:var(--faint);background:none;border:0;padding:6px 0 12px;cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);font-weight:600;border-bottom-color:var(--a1)}
+.c-base{stroke:var(--hair-2)} .c-zero{stroke:var(--hair-2);stroke-width:1.2} .c-link{stroke:var(--hair-2);stroke-dasharray:3 3}
+.c-bar{fill:var(--bar)} .c-ref{fill:var(--a1-lit)} .c-hi{fill:var(--a1)} .c-pos{fill:var(--a1-lit)} .c-neg{fill:var(--a3)}
+.c-band{fill:var(--a1-wash)} .c-mean{stroke:var(--a1);stroke-width:1.2;stroke-dasharray:4 3}
+.c-line{fill:none;stroke:var(--a1);stroke-width:1.8;stroke-linejoin:round}
+.c-dot{fill:var(--surface);stroke:var(--a1);stroke-width:1.6} .c-dot-out{fill:var(--a3);stroke:var(--a3);stroke-width:1.6}
+.c-tick{fill:var(--faint);font:500 11px var(--mono)} .c-band-t{fill:var(--a1-text);font:500 11px var(--mono)}
+.c-axis{fill:var(--ink);font:500 13px var(--sans)} .c-axis-hi{font-weight:600}
+.c-val{fill:var(--ink);font:600 11.5px var(--mono)} .c-val-hi{fill:var(--a1-text)} .c-val-neg{fill:var(--a3-text)}
+
+/* điểm chính */
+.points{padding:20px 22px;display:flex;flex-direction:column;gap:14px}
+.points ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column}
+.points li{display:flex;flex-direction:column;gap:3px;padding:12px 0;border-top:1px solid var(--hair)}
+.points li:first-child{border-top:0;padding-top:2px}
+.points.wide .pt-v{max-width:84ch}
+.pt-k{font:600 .9rem/1.4 var(--sans);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pt-v{font-size:.9rem;line-height:1.55;color:var(--muted)}
+.pt-foot{margin:0;padding:12px 14px;border-radius:8px;background:var(--paper-2);font-size:.86rem;line-height:1.55;color:var(--muted)}
+
+/* bảng */
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+th{font:600 .66rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);text-align:left;background:var(--paper-2);padding:12px 18px;border-bottom:1px solid var(--hair)}
+th:first-child{border-top-left-radius:12px} th:last-child{border-top-right-radius:12px}
+th:last-child{white-space:nowrap}
+td{padding:13px 18px;border-bottom:1px solid var(--hair);vertical-align:top;line-height:1.5}
+tr:last-child td{border-bottom:0}
+.fig .tbl{margin-top:12px;border:1px solid var(--hair);border-radius:10px}
+.fig .tbl th:first-child{border-top-left-radius:10px} .fig .tbl th:last-child{border-top-right-radius:10px}
+.num{font-family:var(--mono);text-align:right;white-space:nowrap} th.num{text-align:right}
+td.idx{color:var(--faint);text-align:left;width:64px}
+tr.hl td{background:var(--a1-wash)} tr.hl td:first-child{font-weight:600;color:var(--a1-text)}
+.nw{white-space:nowrap}
+.sub{display:block;margin-top:3px;font-size:.84rem;color:var(--muted)}
+.verd,.prio,.bias{display:inline-block;font:600 .64rem/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;padding:6px 9px;border-radius:5px;white-space:nowrap}
+.v-no{color:var(--muted);border:1px solid var(--hair-2)} .v-part{color:var(--a2-text);background:var(--a2-wash)} .v-yes{color:var(--surface);background:var(--a1)}
+.v-warn{color:var(--a3-text);background:var(--a3-wash)}
+.p-p1{color:var(--surface);background:var(--a1)} .p-p2{color:var(--a1-text);background:var(--a1-wash)} .p-p3{color:var(--muted);border:1px solid var(--hair-2)}
+.b-none{color:var(--muted);border:1px solid var(--hair-2)} .b-over{color:var(--a2-text);background:var(--a2-wash)} .b-under{color:var(--a3-text);background:var(--a3-wash)}
+.b-low{color:var(--a3-text);border:1px solid color-mix(in srgb, var(--a3) 40%, transparent)}
+
+/* ghi chú */
+.note{border-radius:12px;padding:18px 22px;display:flex;flex-direction:column;gap:6px;border:1px solid transparent}
+.note p{margin:0;max-width:80ch}
+.note-a1{background:var(--a1-wash);border-color:color-mix(in srgb, var(--a1) 18%, transparent)} .note-a1 .label{color:var(--a1-text)}
+.note-a3{background:var(--a3-wash);border-color:color-mix(in srgb, var(--a3) 18%, transparent)} .note-a3 .label{color:var(--a3-text)}
+.bottom{background:var(--a1-text);color:var(--surface);border-radius:12px;padding:20px 24px;display:flex;flex-direction:column;gap:6px}
+.bottom .label{color:var(--a1-lit)} .bottom p{margin:0;font-weight:500;max-width:80ch}
+.trace{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.86rem;color:var(--muted)}
+.empty{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* colophon */
+.colophon{background:var(--paper-2);border-top:1px solid var(--hair);padding-block:40px 48px;font-size:.85rem;color:var(--muted)}
+.colophon .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:24px}
+.colophon h3{margin:0;font:600 .95rem/1.4 var(--sans);color:var(--ink)}
+.colophon h3 small{display:block;font-weight:400;color:var(--muted);font-size:.82rem}
+.colophon dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.colophon dt{font:600 .64rem/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.colophon dd{margin:4px 0 0;color:var(--ink)}
+.colophon code{white-space:normal}
+
+@media (max-width:980px){
+  .hero-body,.grid2,.grid2.even{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid3,.ctx dl,.colophon dl,.colophon .wrap{grid-template-columns:minmax(0,1fr)}
+  .ctx dl > div{border-left:0;border-top:1px solid var(--hair)} .ctx dl > div:first-child{border-top:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} .scroll-cue svg{animation:none}}
+@media print{.topnav,.scroll-cue{display:none} .hero{min-height:auto} .tpanel[hidden]{display:block}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top"><div><b>kpi-driver-analysis</b> · <span>Analysis report</span></div><div>Q1-2024 · so với Q1-2023</div></div>
+    <div class="hero-body">
+      <div>
+        <p class="eyebrow">Kết quả kinh doanh · Mô tả và Chẩn đoán</p>
+        <h1>TechWorld<br><span class="tl">Q1−2024</span></h1>
+        <p class="verdict">Doanh thu thuần Q1−2024 đạt 257.670, giảm 16.050 (<b>−5,9%</b>) so với Q1−2023, cùng lúc với việc giảm chi phí marketing tại ba kênh Referral, Google Ads và Email vốn chiếm <b>52,8%</b> doanh thu kỳ gốc. Report trả lời giảm bao nhiêu, ở đâu và vì sao.</p>
+      </div>
+      <nav class="toc" aria-label="Mục lục"><p class="label">Mục lục</p><ol><li><a href="#tom-tat"><span class="n">01</span><span>Tóm tắt</span><span class="d">Trả lời và hai phát hiện</span></a></li><li><a href="#ket-qua"><span class="n">02</span><span>Kết quả Q1</span><span class="d">Descriptive</span></a></li><li><a href="#xac-nhan"><span class="n">03</span><span>Xác nhận</span><span class="d">Diagnostic</span></a></li><li><a href="#co-lap"><span class="n">04</span><span>Cô lập</span><span class="d">Descriptive</span></a></li><li><a href="#doanh-thu"><span class="n">05</span><span>Doanh thu</span><span class="d">Diagnostic</span></a></li><li><a href="#bien-loi-nhuan"><span class="n">06</span><span>Biên lợi nhuận</span><span class="d">Diagnostic</span></a></li><li><a href="#khuyen-nghi"><span class="n">07</span><span>Khuyến nghị</span><span class="d">Ba khuyến nghị</span></a></li><li><a href="#du-lieu"><span class="n">08</span><span>Dữ liệu</span><span class="d">Appendix</span></a></li></ol></nav>
+    </div>
+    <a class="scroll-cue" href="#tom-tat">Cuộn xuống<i data-i="down"></i></a>
+  </div>
+</header>
+<nav class="topnav" aria-label="Các phần"><div class="wrap"><span class="brand">TechWorld · Q1-2024</span><a href="#tom-tat">Tóm tắt</a><a href="#ket-qua">Kết quả Q1</a><a href="#xac-nhan">Xác nhận</a><a href="#co-lap">Cô lập</a><a href="#doanh-thu">Doanh thu</a><a href="#bien-loi-nhuan">Biên lợi nhuận</a><a href="#khuyen-nghi">Khuyến nghị</a><a href="#du-lieu">Dữ liệu</a></div></nav>
+<main class="wrap">
+<section class="sec" id="tom-tat">
+<header class="sec-head"><p class="eyebrow">Executive summary</p><h2>Q1-2024 là quý giảm đầu tiên sau bốn quý tăng trưởng</h2></header>
+<div class="answer card"><p class="label">Trả lời câu hỏi</p><p class="answer-t">Doanh thu thuần Q1−2024 đạt 257.670, giảm 16.050 (−5,9%) so với Q1−2023, cùng lúc với việc giảm chi phí marketing tại ba kênh Referral, Google Ads và Email vốn chiếm 52,8% doanh thu kỳ gốc.</p><p class="answer-s">Doanh thu thuần: thay đổi thực sự, số đơn giảm 13,5% là nhánh chính trong cây driver, tập trung ở ba kênh bị cắt chi phí marketing (r=0,91). Biên lợi nhuận: giảm 1,14 điểm nằm trong dải dao động thông thường, chưa xác nhận thay đổi thực sự.</p></div>
+<div class="grid2 even"><a class="card find" href="#doanh-thu"><span class="find-ic ic-a1"><i data-i="channels"></i></span><p class="label">Doanh thu</p><p class="find-t">Doanh thu thuần −16.050 (−5,9%)</p><p class="find-s">Số đơn giảm 13,5%, tập trung ở ba kênh bị cắt chi phí marketing</p></a><a class="card find" href="#bien-loi-nhuan"><span class="find-ic ic-a3"><i data-i="alert"></i></span><p class="label">Biên lợi nhuận</p><p class="find-t">Biên lợi nhuận −1,14 điểm (trong dải dao động)</p><p class="find-s">Thay đổi chưa vượt ngưỡng có ý nghĩa thống kê, chưa tìm nguyên nhân</p></a></div>
+<div class="card ctx"><dl><div><dt>Phạm vi</dt><dd>TechWorld e-commerce, 4.920 đơn 2022−2024, kỳ phân tích Q1−2024 (91 ngày, 414 dòng)</dd></div><div><dt>Kỳ so sánh</dt><dd>So cùng kỳ năm trước Q1−2023 (90 ngày, 444 dòng) vì dữ liệu trải 3 năm và có mùa vụ Tết tháng 1−2</dd></div><div><dt>Câu hỏi</dt><dd>Doanh thu thuần (Net Revenue) quý 1/2024 giảm bao nhiêu so với quý 1/2023, ở nhóm nào (Category, Region, Traffic_Source, Supplier), và vì sao: do lượng, do giá, do chi phí hay do hoàn trả</dd></div><div><dt>Quyết định đang chờ</dt><dd>Phân bổ lại ngân sách marketing và siết SLA giao vận cho năm tới</dd></div></dl></div>
+</section>
+<section class="sec" id="ket-qua">
+<header class="sec-head"><p class="eyebrow">Descriptive · Xu hướng</p><h2>Doanh thu thuần giảm 5,9%, số đơn giảm 12,5% so với cùng kỳ</h2><p class="lead">GMV trên mỗi đơn tăng 7,6%, nhưng không bù được mức giảm số đơn.</p></header>
+<div class="kpis" style="--n:5"><div class="kpi"><span class="label">Doanh thu thuần</span><span class="kpi-v">257.670</span><span class="kpi-d neg">−5,9%</span></div><div class="kpi"><span class="label">Biên lợi nhuận</span><span class="kpi-v">30,98%</span><span class="kpi-d neg">−1,14 điểm</span></div><div class="kpi"><span class="label">Số đơn</span><span class="kpi-v">371</span><span class="kpi-d neg">−12,5%</span></div><div class="kpi"><span class="label">GMV trên mỗi đơn</span><span class="kpi-v">694,5</span><span class="kpi-d pos">+7,6%</span></div><div class="kpi"><span class="label">Tỷ trọng doanh thu giữ lại sau hoàn (tỷ số)</span><span class="kpi-v">1,00</span><span class="kpi-d ">0,0%</span></div></div>
+<div class="grid2"><figure class="card fig tabfig" id="t-trend"><div class="tabs" role="tablist"><button class="tab" role="tab" aria-selected="true">Doanh thu mỗi ngày</button><button class="tab" role="tab" aria-selected="false" tabindex="-1">Biên lợi nhuận</button></div><div class="tpanel" role="tabpanel"><div class="fig-head"><p class="fig-title">Doanh thu thuần mỗi ngày, tháng 1 đến tháng 3</p><span class="fig-meta">2022 · 2023 · 2024</span></div><div class="chart"><svg viewBox="0 0 640 260" role="img"><line x1="16" x2="624" y1="226.0" y2="226.0" class="c-base"/><rect x="29.5" y="61.8" width="40.5" height="164.2" rx="3" class="c-bar"/><text x="49.8" y="53.8" text-anchor="middle" class="c-val">3.175</text><text x="49.8" y="248.0" text-anchor="middle" class="c-tick">T1/22</text><rect x="97.1" y="113.7" width="40.5" height="112.3" rx="3" class="c-bar"/><text x="117.3" y="105.7" text-anchor="middle" class="c-val">2.170</text><text x="117.3" y="248.0" text-anchor="middle" class="c-tick">T2/22</text><rect x="164.6" y="112.6" width="40.5" height="113.4" rx="3" class="c-bar"/><text x="184.9" y="104.6" text-anchor="middle" class="c-val">2.192</text><text x="184.9" y="248.0" text-anchor="middle" class="c-tick">T3/22</text><rect x="232.2" y="69.0" width="40.5" height="157.0" rx="3" class="c-bar"/><text x="252.4" y="61.0" text-anchor="middle" class="c-val">3.035</text><text x="252.4" y="248.0" text-anchor="middle" class="c-tick">T1/23</text><rect x="299.7" y="63.3" width="40.5" height="162.7" rx="3" class="c-bar"/><text x="320.0" y="55.3" text-anchor="middle" class="c-val">3.145</text><text x="320.0" y="248.0" text-anchor="middle" class="c-tick">T2/23</text><rect x="367.3" y="73.2" width="40.5" height="152.8" rx="3" class="c-bar"/><text x="387.6" y="65.2" text-anchor="middle" class="c-val">2.954</text><text x="387.6" y="248.0" text-anchor="middle" class="c-tick">T3/23</text><rect x="434.8" y="51.0" width="40.5" height="175.0" rx="3" class="c-bar"/><text x="455.1" y="43.0" text-anchor="middle" class="c-val">3.383</text><text x="455.1" y="248.0" text-anchor="middle" class="c-tick">T1/24</text><rect x="502.4" y="90.0" width="40.5" height="136.0" rx="3" class="c-neg"/><text x="522.7" y="82.0" text-anchor="middle" class="c-val c-val-neg">2.629</text><text x="522.7" y="248.0" text-anchor="middle" class="c-tick">T2/24</text><rect x="570.0" y="98.3" width="40.5" height="127.7" rx="3" class="c-neg"/><text x="590.2" y="90.3" text-anchor="middle" class="c-val c-val-neg">2.469</text><text x="590.2" y="248.0" text-anchor="middle" class="c-tick">T3/24</text></svg></div><figcaption>Tháng 1/2024 đạt 3.383 mỗi ngày, cao hơn cùng kỳ 11,5%. Tháng 2 và tháng 3/2024 cùng giảm 16,4% so với cùng kỳ.</figcaption></div><div class="tpanel" role="tabpanel" hidden><div class="fig-head"><p class="fig-title">Biên lợi nhuận Q1 theo năm</p><span class="fig-meta">%</span></div><div class="chart"><svg viewBox="0 0 640 240" role="img"><line x1="16" x2="624" y1="206.0" y2="206.0" class="c-base"/><rect x="56.5" y="48.9" width="121.6" height="157.1" rx="3" class="c-bar"/><text x="117.3" y="40.9" text-anchor="middle" class="c-val">32,74%</text><text x="117.3" y="228.0" text-anchor="middle" class="c-tick">Q1-2022</text><rect x="259.2" y="51.8" width="121.6" height="154.2" rx="3" class="c-ref"/><text x="320.0" y="43.8" text-anchor="middle" class="c-val">32,12%</text><text x="320.0" y="228.0" text-anchor="middle" class="c-tick">Q1-2023</text><rect x="461.9" y="57.3" width="121.6" height="148.7" rx="3" class="c-neg"/><text x="522.7" y="49.3" text-anchor="middle" class="c-val c-val-neg">30,98%</text><text x="522.7" y="228.0" text-anchor="middle" class="c-tick">Q1-2024</text></svg></div><figcaption>Biên lợi nhuận Q1 giảm hai năm liên tiếp, từ 32,74% xuống 30,98%.</figcaption></div></figure><aside class="card points"><p class="label">Điểm chính</p><ul><li><span class="pt-k">Thời điểm</span><span class="pt-v">Mức giảm bắt đầu từ tháng 2/2024. Tháng 1 vẫn tăng 11,5%.</span></li><li><span class="pt-k">Lượng và giá</span><span class="pt-v">Số đơn giảm 53, từ 424 xuống 371. GMV trên mỗi đơn tăng từ 645,6 lên 694,5.</span></li><li><span class="pt-k">Biên lợi nhuận</span><span class="pt-v">Ba kỳ Q1 liên tiếp giảm: 32,74%, 32,12%, 30,98%.</span></li></ul></aside></div>
+</section>
+<section class="sec" id="xac-nhan">
+<header class="sec-head"><p class="eyebrow">Diagnostic · Xác nhận</p><h2>Mức giảm là thật: tăng trưởng theo quý đổi từ +20,5% xuống −6,9%</h2><p class="lead">Trước khi tìm nguyên nhân, report kiểm ba yếu tố có thể làm sai lệch số liệu: số ngày, mùa vụ và biên độ dao động thông thường.</p></header>
+<div class="grid2"><figure class="card fig"><div class="fig-head"><p class="fig-title">Tăng trưởng doanh thu thuần mỗi ngày so với cùng kỳ, theo quý</p><span class="fig-meta">%</span></div><div class="chart"><svg viewBox="0 0 640 260" role="img"><line x1="16" x2="624" y1="178.3" y2="178.3" class="c-base"/><rect x="36.3" y="101.2" width="60.8" height="77.1" rx="3" class="c-bar"/><text x="66.7" y="93.2" text-anchor="middle" class="c-val">+20,5%</text><text x="66.7" y="248.0" text-anchor="middle" class="c-tick">2023Q1</text><rect x="137.6" y="48.7" width="60.8" height="129.6" rx="3" class="c-bar"/><text x="168.0" y="40.7" text-anchor="middle" class="c-val">+34,5%</text><text x="168.0" y="248.0" text-anchor="middle" class="c-tick">2023Q2</text><rect x="238.9" y="99.3" width="60.8" height="79.0" rx="3" class="c-bar"/><text x="269.3" y="91.3" text-anchor="middle" class="c-val">+21,0%</text><text x="269.3" y="248.0" text-anchor="middle" class="c-tick">2023Q3</text><rect x="340.3" y="58.7" width="60.8" height="119.6" rx="3" class="c-bar"/><text x="370.7" y="50.7" text-anchor="middle" class="c-val">+31,8%</text><text x="370.7" y="248.0" text-anchor="middle" class="c-tick">2023Q4</text><rect x="441.6" y="178.3" width="60.8" height="25.9" rx="3" class="c-neg"/><text x="472.0" y="220.2" text-anchor="middle" class="c-val c-val-neg">−6,9%</text><text x="472.0" y="248.0" text-anchor="middle" class="c-tick">2024Q1</text><rect x="542.9" y="178.3" width="60.8" height="17.1" rx="3" class="c-neg"/><text x="573.3" y="211.4" text-anchor="middle" class="c-val c-val-neg">−4,6%</text><text x="573.3" y="248.0" text-anchor="middle" class="c-tick">2024Q2</text></svg></div><figcaption>Bốn quý của 2023 tăng 20,5–34,5%. Q1-2024 và Q2-2024 đều giảm.</figcaption></figure><aside class="card points"><p class="label">Ba phép kiểm</p><ul><li><span class="pt-k">Số ngày</span><span class="pt-v">Q1-2024 có 91 ngày, Q1-2023 có 90 ngày. Chuẩn hóa theo ngày làm mức giảm lớn hơn: −6,9% thay vì −5,9%.</span></li><li><span class="pt-k">Mùa vụ</span><span class="pt-v">So với cùng tháng năm trước nên mùa vụ tự triệt tiêu. Tháng 3/2024 giảm 16,4%, bằng tháng 2, nên mức giảm không do mùa vụ.</span></li><li><span class="pt-k">Biên độ</span><span class="pt-v">Q2-2024 tiếp tục giảm 4,55%. Mức giảm là mức nền mới, không phải một quý bất thường.</span></li></ul></aside></div>
+</section>
+<section class="sec" id="co-lap">
+<header class="sec-head"><p class="eyebrow">Descriptive · Phân khúc</p><h2>Referral, Google Ads và Email giảm 53.720, gấp 3,3 lần mức giảm chung</h2><p class="lead">Mức giảm chung là 16.050. Ba kênh giảm nhiều hơn mức đó vì Organic, Direct và Facebook Ads cùng tăng.</p></header>
+<div class="grid2"><figure class="card fig tabfig" id="t-iso"><div class="tabs" role="tablist"><button class="tab" role="tab" aria-selected="true">Ngành hàng</button><button class="tab" role="tab" aria-selected="false" tabindex="-1">Vùng</button><button class="tab" role="tab" aria-selected="false" tabindex="-1">Kênh</button><button class="tab" role="tab" aria-selected="false" tabindex="-1">Nhà cung cấp</button></div><div class="tpanel" role="tabpanel"><div class="fig-head"><p class="fig-title">Doanh thu thuần thay đổi theo ngành hàng, Q1-2024 so với Q1-2023</p><span class="fig-meta">giảm nhiều nhất trước</span></div><div class="chart"><svg viewBox="0 0 640 158" role="img"><line x1="360.5" x2="360.5" y1="2" y2="154" class="c-zero"/><text x="0" y="22.0" class="c-axis">Electronics</text><rect x="178.8" y="9.0" width="181.7" height="18" rx="3" class="c-bar"/><text x="170.8" y="22.0" text-anchor="end" class="c-val">−15.800</text><text x="0" y="58.0" class="c-axis">Accessories</text><rect x="326.1" y="45.0" width="34.4" height="18" rx="3" class="c-bar"/><text x="318.1" y="58.0" text-anchor="end" class="c-val">−2.990</text><text x="0" y="94.0" class="c-axis">Audio</text><rect x="360.5" y="81.0" width="14.3" height="18" rx="3" class="c-pos"/><text x="382.8" y="94.0" text-anchor="start" class="c-val">+1.240</text><text x="0" y="130.0" class="c-axis">Wearables</text><rect x="360.5" y="117.0" width="17.3" height="18" rx="3" class="c-pos"/><text x="385.8" y="130.0" text-anchor="start" class="c-val">+1.500</text></svg></div><figcaption>Electronics giảm nhiều nhất: −15.800 (−6,6%).</figcaption></div><div class="tpanel" role="tabpanel" hidden><div class="fig-head"><p class="fig-title">Doanh thu thuần thay đổi theo vùng, Q1-2024 so với Q1-2023</p><span class="fig-meta">giảm nhiều nhất trước</span></div><div class="chart"><svg viewBox="0 0 640 158" role="img"><line x1="360.0" x2="360.0" y1="2" y2="154" class="c-zero"/><text x="0" y="22.0" class="c-axis c-axis-hi">North</text><rect x="177.9" y="9.0" width="182.1" height="18" rx="3" class="c-neg"/><text x="169.9" y="22.0" text-anchor="end" class="c-val c-val-neg">−25.050</text><text x="0" y="58.0" class="c-axis">West</text><rect x="360.0" y="45.0" width="4.2" height="18" rx="3" class="c-pos"/><text x="372.2" y="58.0" text-anchor="start" class="c-val">+580</text><text x="0" y="94.0" class="c-axis">East</text><rect x="360.0" y="81.0" width="27.2" height="18" rx="3" class="c-pos"/><text x="395.2" y="94.0" text-anchor="start" class="c-val">+3.740</text><text x="0" y="130.0" class="c-axis">South</text><rect x="360.0" y="117.0" width="34.0" height="18" rx="3" class="c-pos"/><text x="402.0" y="130.0" text-anchor="start" class="c-val">+4.680</text></svg></div><figcaption>North giảm nhiều nhất: −25.050 (−28,6%).</figcaption></div><div class="tpanel" role="tabpanel" hidden><div class="fig-head"><p class="fig-title">Doanh thu thuần thay đổi theo kênh, Q1-2024 so với Q1-2023</p><span class="fig-meta">giảm nhiều nhất trước</span></div><div class="chart"><svg viewBox="0 0 640 266" role="img"><line x1="364.0" x2="364.0" y1="2" y2="262" class="c-zero"/><text x="0" y="22.0" class="c-axis c-axis-hi">Referral</text><rect x="184.7" y="9.0" width="179.3" height="18" rx="3" class="c-neg"/><text x="176.7" y="22.0" text-anchor="end" class="c-val c-val-neg">−23.030</text><text x="0" y="58.0" class="c-axis c-axis-hi">Google Ads</text><rect x="213.7" y="45.0" width="150.3" height="18" rx="3" class="c-neg"/><text x="205.7" y="58.0" text-anchor="end" class="c-val c-val-neg">−19.310</text><text x="0" y="94.0" class="c-axis c-axis-hi">Email</text><rect x="275.4" y="81.0" width="88.6" height="18" rx="3" class="c-neg"/><text x="267.4" y="94.0" text-anchor="end" class="c-val c-val-neg">−11.380</text><text x="0" y="130.0" class="c-axis">Unknown</text><rect x="364.0" y="117.0" width="4.3" height="18" rx="3" class="c-pos"/><text x="376.3" y="130.0" text-anchor="start" class="c-val">+550</text><text x="0" y="166.0" class="c-axis">Facebook Ads</text><rect x="364.0" y="153.0" width="73.3" height="18" rx="3" class="c-pos"/><text x="445.3" y="166.0" text-anchor="start" class="c-val">+9.420</text><text x="0" y="202.0" class="c-axis">Direct</text><rect x="364.0" y="189.0" width="84.0" height="18" rx="3" class="c-pos"/><text x="456.0" y="202.0" text-anchor="start" class="c-val">+10.790</text><text x="0" y="238.0" class="c-axis">Organic</text><rect x="364.0" y="225.0" width="131.7" height="18" rx="3" class="c-pos"/><text x="503.7" y="238.0" text-anchor="start" class="c-val">+16.910</text></svg></div><figcaption>Referral giảm nhiều nhất: −23.030 (−52,5%).</figcaption></div><div class="tpanel" role="tabpanel" hidden><div class="fig-head"><p class="fig-title">Doanh thu thuần thay đổi theo nhà cung cấp, Q1-2024 so với Q1-2023</p><span class="fig-meta">giảm nhiều nhất trước</span></div><div class="chart"><svg viewBox="0 0 640 194" role="img"><line x1="360.0" x2="360.0" y1="2" y2="190" class="c-zero"/><text x="0" y="22.0" class="c-axis c-axis-hi">Supplier_B</text><rect x="177.9" y="9.0" width="182.1" height="18" rx="3" class="c-neg"/><text x="169.9" y="22.0" text-anchor="end" class="c-val c-val-neg">−12.000</text><text x="0" y="58.0" class="c-axis c-axis-hi">Supplier_C</text><rect x="185.4" y="45.0" width="174.6" height="18" rx="3" class="c-neg"/><text x="177.4" y="58.0" text-anchor="end" class="c-val c-val-neg">−11.510</text><text x="0" y="94.0" class="c-axis">Supplier_D</text><rect x="302.5" y="81.0" width="57.5" height="18" rx="3" class="c-bar"/><text x="294.5" y="94.0" text-anchor="end" class="c-val">−3.790</text><text x="0" y="130.0" class="c-axis">Supplier_A</text><rect x="360.0" y="117.0" width="73.0" height="18" rx="3" class="c-pos"/><text x="441.0" y="130.0" text-anchor="start" class="c-val">+4.810</text><text x="0" y="166.0" class="c-axis">Supplier_X</text><rect x="360.0" y="153.0" width="97.7" height="18" rx="3" class="c-pos"/><text x="465.7" y="166.0" text-anchor="start" class="c-val">+6.440</text></svg></div><figcaption>Supplier_B giảm nhiều nhất: −12.000 (−22,0%).</figcaption></div></figure><aside class="card points"><p class="label">Bốn ô giảm nhiều nhất, vùng × kênh</p><ul><li><span class="pt-k">East × Referral</span><span class="pt-v">−13.300</span></li><li><span class="pt-k">North × Google Ads</span><span class="pt-v">−11.960</span></li><li><span class="pt-k">North × Referral</span><span class="pt-v">−7.970</span></li><li><span class="pt-k">East × Email</span><span class="pt-v">−7.250</span></li></ul><p class="pt-foot">Theo một chiều, vùng North giảm 28,6%. Theo hai chiều, North giảm qua Google Ads và Referral, nên kênh là chiều dẫn dắt.</p></aside></div>
+</section>
+<section class="sec" id="doanh-thu">
+<header class="sec-head"><p class="eyebrow">Diagnostic · Giải thích doanh thu</p><h2>Doanh thu thuần giảm 16.050 (−5,9%), toàn bộ mức giảm đến từ ba kênh bị cắt chi phí marketing</h2><p class="lead">Doanh thu thuần Q1−2024 đạt 257.670, giảm 16.050 (−5,9%) so với 273.720 của Q1−2023, tương đương −6,9% theo ngày. Số đơn giảm từ 424 xuống 371 (−12,5%), số đơn mỗi ngày giảm 13,5%. Mức giảm tập trung ở ba kênh: Referral giảm 23.030 (−52,5%), Google Ads giảm 19.310 (−38,5%), Email giảm 11.380 (−22,5%). Ba kênh này chiếm phần lớn mức giảm vì các kênh còn lại tăng bù vào. Vùng North giảm 25.050 (−28,6%), đóng góp 156% tổng mức giảm. Các kênh Facebook Ads (+9.420), Direct (+10.790) và Organic (+16.910) tăng và bù một phần.</p></header>
+<div class="grid2"><figure class="card fig"><div class="fig-head"><p class="fig-title">Cây driver: đóng góp của từng nhánh vào mức giảm doanh thu thuần mỗi ngày</p><span class="fig-meta">đóng góp, % mức thay đổi</span></div><div class="chart"><svg viewBox="0 0 640 122" role="img"><line x1="427.0" x2="427.0" y1="2" y2="118" class="c-zero"/><text x="0" y="22.0" class="c-axis c-axis-hi">Số đơn mỗi ngày</text><rect x="427.0" y="9.0" width="135.9" height="18" rx="3" class="c-neg"/><text x="570.9" y="22.0" text-anchor="start" class="c-val c-val-neg">+202%</text><text x="0" y="58.0" class="c-axis">GMV trên mỗi đơn</text><rect x="358.3" y="45.0" width="68.7" height="18" rx="3" class="c-pos"/><text x="350.3" y="58.0" text-anchor="end" class="c-val">−102%</text><text x="0" y="94.0" class="c-axis">Tỷ trọng doanh thu giữ lại sau hoàn (tỷ số)</text><rect x="427.0" y="81.0" width="1.5" height="18" rx="3" class="c-pos"/><text x="435.0" y="94.0" text-anchor="start" class="c-val">0%</text></svg></div><figcaption>Gốc: Doanh thu thuần mỗi ngày −6,9%. Nhánh: Số đơn mỗi ngày −13,5%, GMV trên mỗi đơn +7,6% và Tỷ trọng doanh thu giữ lại sau hoàn (tỷ số) 0,0%. Đóng góp tính theo log của từng nhánh, cộng lại 100%.</figcaption></figure><aside class="card points"><p class="label">Giải thích</p><div><span class="verd v-yes">Rất có khả năng</span></div><ul><li><span class="pt-v">Cây driver cho thấy số đơn mỗi ngày đóng góp 202% mức giảm trong khi GMV trên mỗi đơn tăng 7,6% (bù −102%).</span></li><li><span class="pt-v">Thay đổi chi phí marketing theo kênh tương quan chặt với thay đổi doanh thu thuần (r=0,91 trên 5 kênh có chi phí).</span></li><li><span class="pt-v">Referral chi phí −38%, doanh thu −52,5%.</span></li><li><span class="pt-v">Google Ads chi phí −24%, doanh thu −38,5%.</span></li><li><span class="pt-v">Kênh tăng chi phí (Facebook Ads +5,6%) cùng lúc tăng doanh thu +21,5%.</span></li></ul></aside></div>
+<div class="grid3 trio"><div class="card stat"><span class="label">Tổng chi phí marketing</span><span class="stat-v">−15,2%</span><span class="stat-s">3.617 → 3.067</span></div><div class="card stat"><span class="label">Doanh thu thuần giảm ở ba kênh bị cắt</span><span class="stat-v">53.720 / 16.050</span><span class="stat-s">trên tổng doanh thu thuần giảm</span></div><div class="card stat"><span class="label">Chi phí mỗi doanh thu thuần, Referral</span><span class="stat-v">0,0 → 0,0</span><span class="stat-s">+30,6%</span></div></div><div class="card tbl"><table><thead><tr><th>Kênh</th><th class="num">Chi phí marketing</th><th class="num">Doanh thu thuần</th><th class="num">Chi phí mỗi doanh thu thuần</th></tr></thead><tbody><tr class="hl"><td>Referral</td><td class="num">710 → 440</td><td class="num">43.840 → 20.810</td><td class="num">0,0 → 0,0</td></tr><tr class="hl"><td>Google Ads</td><td class="num">1.500 → 1.140</td><td class="num">50.130 → 30.820</td><td class="num">0,0 → 0,0</td></tr><tr class="hl"><td>Email</td><td class="num">146 → 134</td><td class="num">50.580 → 39.200</td><td class="num">0,0 → 0,0</td></tr><tr><td>Facebook Ads</td><td class="num">1.080 → 1.140</td><td class="num">43.800 → 53.220</td><td class="num">0,0 → 0,0</td></tr><tr><td>Unknown</td><td class="num">181 → 213</td><td class="num">18.080 → 18.630</td><td class="num">0,0 → 0,0</td></tr><tr><td>Direct</td><td class="num">0 → 0</td><td class="num">41.190 → 51.980</td><td class="num">không có chi phí</td></tr><tr><td>Organic</td><td class="num">0 → 0</td><td class="num">26.100 → 43.010</td><td class="num">không có chi phí</td></tr></tbody></table></div>
+<div class="card tbl"><table><thead><tr><th>Giả thuyết</th><th>Bằng chứng</th><th>Kết luận</th></tr></thead><tbody><tr class="hl"><td>Doanh thu thuần giảm vì số đơn giảm (lượng)</td><td>Số đơn mỗi ngày giảm 13,5% (từ 4,711 xuống 4,077), đóng góp 202% mức giảm trong cây driver. Nhánh lượng là nguyên nhân chính.</td><td><span class="verd v-yes">Nguyên nhân chính</span></td></tr><tr><td>Doanh thu thuần giảm vì giá trị mỗi đơn hoặc giá mỗi đơn vị giảm (giá)</td><td>GMV trên mỗi đơn tăng từ 646 lên 695 (+7,6%), GMV trên mỗi đơn vị bán tăng từ 495 lên 519 (+5,0%). Yếu tố giá tăng và bù −102% mức giảm trong cây driver.</td><td><span class="verd v-no">Giá tăng, không giảm</span></td></tr><tr><td>Doanh thu thuần giảm vì hoàn trả tăng</td><td>Tỷ lệ hoàn đơn tăng từ 2,8% lên 3,5% (+0,67 điểm), nhưng kiểm định hai tỷ lệ không có ý nghĩa thống kê (p=0,587, 13 trên 371 đơn so với 12 trên 424 đơn).</td><td><span class="verd v-no">Không có ý nghĩa thống kê</span></td></tr><tr class="hl"><td>Kênh bị cắt chi phí marketing là kênh giảm doanh thu thuần</td><td>r=0,91 giữa thay đổi chi phí marketing và thay đổi doanh thu thuần theo kênh (5 kênh có chi phí). Referral và Google Ads là hai kênh bị cắt mạnh nhất và giảm doanh thu nhiều nhất.</td><td><span class="verd v-yes">Tương quan chặt r=0,91</span></td></tr><tr><td>Giao hàng chậm đi cùng tỷ lệ hoàn cao hơn và điểm đánh giá thấp hơn</td><td>Delivery_Days không tương quan với hoàn trả (r=−0,028). Delivery_Days tương quan với điểm đánh giá (r=−0,434): nhóm giao 7−14 ngày (31 đơn) có điểm 1,8 so với 4,4 ở nhóm giao dưới 3 ngày.</td><td><span class="verd v-part">Chỉ ảnh hưởng đánh giá</span></td></tr><tr class="hl"><td>Mức giảm dồn vào một ngành hàng, vùng hoặc nhà cung cấp</td><td>Traffic_Source là chiều dẫn dắt chính. Vùng North chiếm 156% mức giảm (giảm 25.050, −28,6%). Category Electronics chiếm 98% mức giảm nhưng vì đây là 87,6% doanh thu nên không phải điểm bất thường.</td><td><span class="verd v-yes">Tập trung ở kênh và vùng</span></td></tr></tbody></table></div>
+<div class="note note-a1"><p class="label">Hàm ý</p><p>Ba kênh Referral, Google Ads và Email cần được xem xét tăng ngân sách marketing trong kế hoạch năm tới. Vùng North cần điều tra riêng để xác định nguyên nhân giảm đơn ngoài marketing.</p></div>
+</section>
+<section class="sec" id="bien-loi-nhuan">
+<header class="sec-head"><p class="eyebrow">Diagnostic · Giải thích biên lợi nhuận</p><h2>Biên lợi nhuận giảm 1,14 điểm (32,12% xuống 30,98%) nằm trong dải dao động thông thường</h2><p class="lead">Biên lợi nhuận Q1−2024 đạt 30,98%, giảm 1,14 điểm so với 32,12% của Q1−2023. Tất cả 13 tuần trong kỳ hiện tại nằm trong dải cộng trừ 2 lần độ lệch chuẩn, không có chuỗi 8 tuần liên tục cùng phía đường trung bình.</p></header>
+<div class="grid2"><figure class="card fig"><div class="fig-head"><p class="fig-title">Biên lợi nhuận Q1 qua các năm (Q1−2022: 32,74%, Q1−2023: 32,12%, Q1−2024: 30,98%)</p><span class="fig-meta">cùng kỳ các năm</span></div><div class="chart"><svg viewBox="0 0 640 230" role="img"><line x1="16" x2="624" y1="196.0" y2="196.0" class="c-base"/><rect x="56.5" y="47.8" width="121.6" height="148.2" rx="3" class="c-bar"/><text x="117.3" y="39.8" text-anchor="middle" class="c-val">32,74%</text><text x="117.3" y="218.0" text-anchor="middle" class="c-tick">Q1-2022</text><rect x="259.2" y="50.6" width="121.6" height="145.4" rx="3" class="c-ref"/><text x="320.0" y="42.6" text-anchor="middle" class="c-val">32,12%</text><text x="320.0" y="218.0" text-anchor="middle" class="c-tick">Q1-2023</text><rect x="461.9" y="55.7" width="121.6" height="140.3" rx="3" class="c-neg"/><text x="522.7" y="47.7" text-anchor="middle" class="c-val c-val-neg">30,98%</text><text x="522.7" y="218.0" text-anchor="middle" class="c-tick">Q1-2024</text></svg></div><figcaption>Q1-2022 đạt 32,74%, Q1-2023 đạt 32,12%, Q1-2024 đạt 30,98%.</figcaption></figure><aside class="card points"><p class="label">Giả thuyết chi phí H7</p><ul><li><span class="pt-k">Chi phí marketing / doanh thu</span><span class="pt-v">Tỷ lệ giảm từ 1,32% xuống 1,19% (−0,13 điểm). Chi phí giảm cùng chiều doanh thu, không giải thích được mức thay đổi biên lợi nhuận.</span></li><li><span class="pt-k">Chi phí vận chuyển / doanh thu</span><span class="pt-v">Tỷ lệ giảm từ 1,25% xuống 1,19% (−0,06 điểm). Cùng chiều giảm, không giải thích được mức thay đổi biên.</span></li></ul></aside></div>
+<div class="card tbl"><table><thead><tr><th>Giả thuyết</th><th>Bằng chứng</th><th>Kết luận</th></tr></thead><tbody><tr><td>Biên lợi nhuận đổi vì chi phí marketing hoặc vận chuyển trên doanh thu thuần đổi (chi phí)</td><td>Biên lợi nhuận chưa xác nhận thay đổi thực sự (within_noise). Chi phí marketing / doanh thu giảm 0,13 điểm (1,32% xuống 1,19%), chi phí vận chuyển / doanh thu giảm 0,06 điểm (1,25% xuống 1,19%), cả hai theo hướng thuận lợi.</td><td><span class="verd v-no">Biên chưa thay đổi thực sự</span></td></tr></tbody></table></div>
+<div class="note note-a3"><p class="label">Giới hạn của kết luận</p><p>Biên lợi nhuận chưa cần can thiệp ngay. Nếu xu hướng giảm tiếp tục sang Q1−2025, cần phân tích sâu về cơ cấu chi phí và tác động của 123 dòng Unit_Price bất thường.</p></div>
+</section>
+<section class="sec" id="khuyen-nghi">
+<header class="sec-head"><p class="eyebrow">Hành động</p><h2>Ba khuyến nghị, ưu tiên tăng ngân sách marketing cho kênh Referral và</h2></header>
+<div class="card tbl"><table><thead><tr><th class="num">#</th><th>Khuyến nghị và bằng chứng</th><th>Ưu tiên</th></tr></thead><tbody><tr><td class="num idx">01</td><td><strong>Tăng ngân sách marketing cho kênh Referral và Google Ads trong kế hoạch năm tới</strong><span class="sub">Referral chi phí giảm 38%, doanh thu giảm 52,5%. Google Ads chi phí giảm 24%, doanh thu giảm 38,5%. r=0,91 giữa thay đổi chi phí và thay đổi doanh thu theo kênh</span><span class="sub">Phụ trách: Marketing · Theo dõi: Doanh thu thuần theo kênh, chi phí marketing theo kênh</span></td><td><span class="prio p-p1">P1</span></td></tr><tr><td class="num idx">02</td><td><strong>Điều tra nguyên nhân giảm đơn tại vùng North</strong><span class="sub">North giảm 25.050 (−28,6%), đóng góp 156% tổng mức giảm doanh thu thuần Q1−2024</span><span class="sub">Phụ trách: Sales · Theo dõi: Số đơn theo vùng, tỷ lệ chuyển đổi theo kênh tại North</span></td><td><span class="prio p-p2">P2</span></td></tr><tr><td class="num idx">03</td><td><strong>Giảm tỷ lệ đơn giao trên 7 ngày để cải thiện điểm đánh giá</strong><span class="sub">Nhóm Delivery_Days 7−14 ngày có điểm đánh giá bình quân 1,8, so với 4,4 ở nhóm giao dưới 3 ngày (r=−0,434 trên 750 đơn có đánh giá)</span><span class="sub">Phụ trách: Operations · Theo dõi: Avg Delivery Days, Avg Review Rating</span></td><td><span class="prio p-p3">P3</span></td></tr></tbody></table></div>
+<div class="bottom"><p class="label">Kết luận</p><p>Rất có khả năng việc giảm chi phí marketing ở kênh Referral và Google Ads là nguyên nhân chính dẫn đến giảm 16.050 (−5,9%) doanh thu thuần Q1−2024 (r=0,91). Cần dữ liệu thêm về lý do vùng North giảm đơn và về cơ cấu đơn giao trên 7 ngày để hoàn thiện bức tranh.</p></div>
+</section>
+<section class="sec" id="du-lieu">
+<header class="sec-head"><p class="eyebrow">Appendix</p><h2>Hai giới hạn dữ liệu và chiều lệch của từng giới hạn</h2></header>
+<div class="card tbl"><table><thead><tr><th class="num">Mã</th><th>Giới hạn</th><th>Chiều lệch</th></tr></thead><tbody><tr><td class="num idx">N-01</td><td><strong>123 dòng RULE: Unit_Price &gt; Sales</strong><span class="sub">Dòng này được tính riêng. Bỏ ra: biên lợi nhuận Q1−2024 tăng lên 33,1% và mức thay đổi thu hẹp còn −0,16 điểm. Doanh thu thuần không đổi khi bỏ nhóm này.</span></td><td><span class="bias b-low">Độ tin cậy thấp</span></td></tr><tr><td class="num idx">N-02</td><td><strong>6 ngày thiếu dữ liệu trong Q1−2024</strong><span class="sub">Q1−2024 có 85/91 ngày có dữ liệu. Doanh thu thuần theo ngày được tính trên 91 ngày (đã chuẩn hóa theo kỳ).</span></td><td><span class="bias b-under">Ước tính thấp</span></td></tr></tbody></table></div>
+<p class="trace"><span class="label">Trace</span><code>data/cleaned/cleaned_techworld_ecommerce_dirty.csv</code> → <code>analysis/descriptive.json</code> + <code>analysis/diagnostic.json</code> → report</p>
+</section>
+</main>
+<footer class="colophon"><div class="wrap">
+  <h3>analysis-report-html<small>Report descriptive và diagnostic</small></h3>
+  <dl><div><dt>Skill</dt><dd><code>kpi-driver-analysis</code> → <code>analysis-report-html</code></dd></div><div><dt>Dữ liệu</dt><dd>4.920 dòng sau làm sạch, 414 dòng Q1-2024</dd></div><div><dt>Nguồn số</dt><dd><code>analysis/descriptive.json</code>, <code>analysis/diagnostic.json</code>, <code>analysis/findings.json</code></dd></div></dl>
+</div></footer>
+<script>
+(function(){
+var S = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">';
+var ICON = {
+  down: S + '<path d="m6 9 6 6 6-6"/></svg>',
+  'trend-down': S + '<path d="M16 17h6v-6"/><path d="m22 17-8.5-8.5-5 5L2 7"/></svg>',
+  'trend-up': S + '<path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg>',
+  alert: S + '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>',
+  channels: S + '<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg>',
+  activity: S + '<path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>'
+};
+[].forEach.call(document.querySelectorAll('i[data-i]'), function(i){ i.outerHTML = ICON[i.dataset.i] || ''; });
+[].forEach.call(document.querySelectorAll('.tabfig'), function(f){
+  var tabs = [].slice.call(f.querySelectorAll('.tab')), panels = [].slice.call(f.querySelectorAll('.tpanel'));
+  function sel(i){ tabs.forEach(function(t, k){ t.setAttribute('aria-selected', k === i ? 'true' : 'false'); t.tabIndex = k === i ? 0 : -1; });
+                   panels.forEach(function(p, k){ p.hidden = k !== i; }); }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ sel(i); });
+    t.addEventListener('keydown', function(ev){ var d = ev.key === 'ArrowRight' ? 1 : ev.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
+      ev.preventDefault(); var n = (i + d + tabs.length) % tabs.length; tabs[n].focus(); sel(n); });
+  });
+});
+if ('IntersectionObserver' in window){
+  var links = [].slice.call(document.querySelectorAll('.topnav a'));
+  var spy = new IntersectionObserver(function(es){ es.forEach(function(en){ if (!en.isIntersecting) return;
+    links.forEach(function(l){ l.classList.toggle('on', l.getAttribute('href') === '#' + en.target.id); }); }); }, {rootMargin:'-35% 0px -60% 0px'});
+  [].forEach.call(document.querySelectorAll('.sec'), function(s){ spy.observe(s); });
+}
+})();
+</script>
+</body>
+</html>

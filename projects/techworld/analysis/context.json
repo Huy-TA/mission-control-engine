@@ -1,0 +1,152 @@
+{
+  "skill_version": "1.0.0",
+  "generated": "2026-12-07T15:46:53",
+  "source": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
+  "fingerprint": "7baccb86005773ef",
+  "rows": 4920,
+  "columns": 20,
+  "roles": {
+    "Order_ID": {
+      "type": "numeric",
+      "role": "identifier",
+      "missing_pct": 0.0
+    },
+    "Order_Date": {
+      "type": "datetime",
+      "role": "timestamp",
+      "missing_pct": 0.0
+    },
+    "Customer_ID": {
+      "type": "text",
+      "role": "identifier",
+      "missing_pct": 0.0
+    },
+    "Region": {
+      "type": "categorical",
+      "role": "dimension",
+      "missing_pct": 0.0
+    },
+    "Category": {
+      "type": "categorical",
+      "role": "dimension",
+      "missing_pct": 0.0
+    },
+    "Product_Name": {
+      "type": "categorical",
+      "role": "dimension",
+      "missing_pct": 0.0
+    },
+    "Quantity": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 0.0
+    },
+    "Unit_Price": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 0.0
+    },
+    "Sales": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 0.0
+    },
+    "Net_Profit": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 0.0
+    },
+    "Marketing_Cost": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 0.0
+    },
+    "Shipping_Cost": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 0.0
+    },
+    "Delivery_Days": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 0.0
+    },
+    "Traffic_Source": {
+      "type": "categorical",
+      "role": "dimension",
+      "missing_pct": 0.0
+    },
+    "Supplier": {
+      "type": "categorical",
+      "role": "dimension",
+      "missing_pct": 0.0
+    },
+    "Order_Status": {
+      "type": "categorical",
+      "role": "dimension",
+      "missing_pct": 0.0
+    },
+    "Return_Flag": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 0.0
+    },
+    "Review_Rating": {
+      "type": "numeric",
+      "role": "measure",
+      "missing_pct": 12.02
+    },
+    "Review_Text": {
+      "type": "categorical",
+      "role": "dimension",
+      "missing_pct": 9.96
+    }
+  },
+  "date_columns": {
+    "Order_Date": {
+      "min": "2022-01-01",
+      "max": "2024-12-06",
+      "distinct_days": 913
+    }
+  },
+  "flags": {
+    "rows_with_flag": 297,
+    "codes": {
+      "OUTLIER:Net_Profit": 164,
+      "RULE:unit_price_within_line": 123,
+      "SENTINEL:Net_Profit": 60,
+      "SENTINEL:Quantity": 2
+    }
+  },
+  "imputed_columns": {},
+  "quarantined_rows": 80,
+  "validation": "PASS",
+  "skipped_actions": [],
+  "acknowledged": [],
+  "memory_rules": true,
+  "numeric_text": {
+    "Unit_Price": {
+      "converted": 196,
+      "unparsed": 0,
+      "examples": [
+        "$300",
+        "$900",
+        "$700",
+        "$400",
+        "$30"
+      ]
+    },
+    "Sales": {
+      "converted": 34,
+      "unparsed": 0,
+      "examples": [
+        "1,000",
+        "1,500",
+        "7,500",
+        "1,600",
+        "2,000"
+      ]
+    }
+  },
+  "missing": []
+}
