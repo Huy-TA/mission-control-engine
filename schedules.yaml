@@ -7,7 +7,7 @@ schedules:
   name: TechWorld · refresh theo quý
   project: techworld
   cron: 30 7 * * 3
-  enabled: false
+  enabled: true
   email_to: ''
   tu_duyet: false
-  since: '2026-12-09T16:13:58+07:00'
+  since: '2026-12-09T16:16:45+07:00'
