@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T15:46:06",
+  "generated_at": "2026-12-09T09:37:47",
   "skill_version": "3.1.0",
   "gate": "PASS",
   "checks": [
     {
       "check": "row_reconciliation",
       "result": "PASS",
-      "detail": "cleaned 4920 + quarantined 80 = 5000; original 5000"
+      "detail": "cleaned 5370 + quarantined 84 = 5454; original 5454"
     },
     {
       "check": "untouched_columns_unchanged",

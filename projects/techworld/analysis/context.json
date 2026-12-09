@@ -1,9 +1,9 @@
 {
   "skill_version": "1.0.0",
-  "generated": "2026-12-07T15:46:53",
+  "generated": "2026-12-09T09:38:06",
   "source": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
-  "fingerprint": "7baccb86005773ef",
-  "rows": 4920,
+  "fingerprint": "baabec84958dd7a5",
+  "rows": 5370,
   "columns": 20,
   "roles": {
     "Order_ID": {
@@ -94,39 +94,39 @@
     "Review_Rating": {
       "type": "numeric",
       "role": "measure",
-      "missing_pct": 12.02
+      "missing_pct": 11.88
     },
     "Review_Text": {
       "type": "categorical",
       "role": "dimension",
-      "missing_pct": 9.96
+      "missing_pct": 10.03
     }
   },
   "date_columns": {
     "Order_Date": {
       "min": "2022-01-01",
       "max": "2024-12-06",
-      "distinct_days": 913
+      "distinct_days": 994
     }
   },
   "flags": {
-    "rows_with_flag": 297,
+    "rows_with_flag": 324,
     "codes": {
-      "OUTLIER:Net_Profit": 164,
-      "RULE:unit_price_within_line": 123,
-      "SENTINEL:Net_Profit": 60,
+      "OUTLIER:Net_Profit": 182,
+      "RULE:unit_price_within_line": 137,
+      "SENTINEL:Net_Profit": 61,
       "SENTINEL:Quantity": 2
     }
   },
   "imputed_columns": {},
-  "quarantined_rows": 80,
+  "quarantined_rows": 84,
   "validation": "PASS",
   "skipped_actions": [],
   "acknowledged": [],
   "memory_rules": true,
   "numeric_text": {
     "Unit_Price": {
-      "converted": 196,
+      "converted": 216,
       "unparsed": 0,
       "examples": [
         "$300",
@@ -137,7 +137,7 @@
       ]
     },
     "Sales": {
-      "converted": 34,
+      "converted": 40,
       "unparsed": 0,
       "examples": [
         "1,000",

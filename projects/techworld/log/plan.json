@@ -1,18 +1,18 @@
 {
   "plan_version": "2.0",
-  "plan_id": "plan_20261207_154350",
+  "plan_id": "plan_20261209_093742",
   "skill_version": "3.1.0",
-  "created_at": "2026-12-07T15:43:50",
+  "created_at": "2026-12-09T09:37:42",
   "policy": "conservative",
-  "project": "C:\\Users\\TRUONG ANH HUY\\Desktop\\03_Agentic AI & Learning\\Maz Agentic AI\\AI4DA\\AIDA-B10\\My workspace\\projects\\techworld",
+  "project": "/home/user/mission-control-engine/projects/techworld",
   "source": {
-    "path": "C:\\Users\\TRUONG ANH HUY\\Desktop\\03_Agentic AI & Learning\\Maz Agentic AI\\AI4DA\\AIDA-B10\\My workspace\\projects\\techworld\\data\\raw\\techworld_ecommerce_dirty.csv",
+    "path": "/home/user/mission-control-engine/projects/techworld/data/raw/techworld_ecommerce_dirty.csv",
     "name": "techworld_ecommerce_dirty.csv",
     "format": ".csv",
     "sheet": null,
     "fingerprint": {
-      "sha256": "8d979456760817512e7bec0b2e27b0463911d434f8c953b8f725d068590c9bfe",
-      "rows": 5000,
+      "sha256": "e6fff489be42981e4f19bb41fbdf782d50f107fdfd419cc1af0c4b618f68fb91",
+      "rows": 5454,
       "columns": [
         "Order_ID",
         "Order_Date",
@@ -65,25 +65,25 @@
     "freshness": null,
     "reconcile": null
   },
-  "as_of_used": "2026-12-07",
+  "as_of_used": "2026-12-09",
   "notes": [
     {
       "dimension": "Timeliness",
       "column": null,
       "severity": "info",
-      "message": "as_of not declared; dates compared with today (2026-12-07)"
+      "message": "as_of not declared; dates compared with today (2026-12-09)"
     },
     {
       "dimension": "Completeness",
       "column": "Review_Rating",
       "severity": "info",
-      "message": "'Review_Rating': optional column, 590 empty (expected)"
+      "message": "'Review_Rating': optional column, 637 empty (expected)"
     },
     {
       "dimension": "Completeness",
       "column": "Review_Text",
       "severity": "info",
-      "message": "'Review_Text': optional column, 492 empty (expected)"
+      "message": "'Review_Text': optional column, 541 empty (expected)"
     }
   ],
   "actions": [
@@ -91,10 +91,10 @@
       "action_id": "VAL-001",
       "dimension": "Validity",
       "phase": "Normalize",
-      "issue": "75 values in 'Customer_ID' have leading/trailing whitespace",
+      "issue": "77 values in 'Customer_ID' have leading/trailing whitespace",
       "severity": "info",
       "evidence": {
-        "rows_affected": 75,
+        "rows_affected": 77,
         "examples": []
       },
       "operation": "strip_whitespace",
@@ -111,10 +111,10 @@
       "action_id": "VAL-002",
       "dimension": "Validity",
       "phase": "Normalize",
-      "issue": "147 values in 'Region' have leading/trailing whitespace",
+      "issue": "165 values in 'Region' have leading/trailing whitespace",
       "severity": "info",
       "evidence": {
-        "rows_affected": 147,
+        "rows_affected": 165,
         "examples": []
       },
       "operation": "strip_whitespace",
@@ -131,15 +131,15 @@
       "action_id": "CNS-001",
       "dimension": "Consistency",
       "phase": "Normalize",
-      "issue": "'Region': 200 value(s) in 4 spelling(s) map to the declared spelling",
+      "issue": "'Region': 218 value(s) in 4 spelling(s) map to the declared spelling",
       "severity": "info",
       "evidence": {
-        "rows_affected": 200,
+        "rows_affected": 218,
         "examples": [
-          "east → East (53)",
-          "west → West (52)",
-          "south → South (48)",
-          "north → North (47)"
+          "east → East (57)",
+          "west → West (55)",
+          "south → South (53)",
+          "north → North (53)"
         ]
       },
       "operation": "map_values",
@@ -163,13 +163,13 @@
       "action_id": "CNS-002",
       "dimension": "Consistency",
       "phase": "Normalize",
-      "issue": "'Traffic_Source': 49 value(s) in 2 spelling(s) map to the declared spelling",
+      "issue": "'Traffic_Source': 54 value(s) in 2 spelling(s) map to the declared spelling",
       "severity": "info",
       "evidence": {
-        "rows_affected": 49,
+        "rows_affected": 54,
         "examples": [
-          "facebook ads → Facebook Ads (29)",
-          "google ads → Google Ads (20)"
+          "facebook ads → Facebook Ads (32)",
+          "google ads → Google Ads (22)"
         ]
       },
       "operation": "map_values",
@@ -191,12 +191,12 @@
       "action_id": "CNS-003",
       "dimension": "Consistency",
       "phase": "Normalize",
-      "issue": "'Order_Status': 144 value(s) in 1 spelling(s) map to the declared spelling",
+      "issue": "'Order_Status': 154 value(s) in 1 spelling(s) map to the declared spelling",
       "severity": "info",
       "evidence": {
-        "rows_affected": 144,
+        "rows_affected": 154,
         "examples": [
-          "completed → Completed (144)"
+          "completed → Completed (154)"
         ]
       },
       "operation": "map_values",
@@ -217,10 +217,10 @@
       "action_id": "UNQ-001",
       "dimension": "Uniqueness",
       "phase": "Uniqueness",
-      "issue": "80 duplicate rows",
+      "issue": "84 duplicate rows",
       "severity": "warning",
       "evidence": {
-        "rows_affected": 80,
+        "rows_affected": 84,
         "examples": [
           "374",
           "851",
@@ -264,10 +264,10 @@
       "action_id": "VAL-004",
       "dimension": "Validity",
       "phase": "Validity",
-      "issue": "'Net_Profit' repeats the value 0 60 times -- possible sentinel for 'unknown'",
+      "issue": "'Net_Profit' repeats the value 0 61 times -- possible sentinel for 'unknown'",
       "severity": "warning",
       "evidence": {
-        "rows_affected": 60,
+        "rows_affected": 61,
         "examples": []
       },
       "operation": "nullify_value",
@@ -313,10 +313,10 @@
       "action_id": "CNS-004",
       "dimension": "Consistency",
       "phase": "Consistency",
-      "issue": "Date column 'Order_Date' mixes 4096 ISO and 824 DD/MM/YYYY values",
+      "issue": "Date column 'Order_Date' mixes 4476 ISO and 894 DD/MM/YYYY values",
       "severity": "warning",
       "evidence": {
-        "rows_affected": 824,
+        "rows_affected": 894,
         "examples": [
           "2022-09-17",
           "2022-03-18",
@@ -325,8 +325,8 @@
           "2024-05-25"
         ],
         "formats": {
-          "iso": 4096,
-          "separated": 824
+          "iso": 4476,
+          "separated": 894
         }
       },
       "operation": "standardize_dates",
@@ -344,10 +344,10 @@
       "action_id": "CNS-005",
       "dimension": "Consistency",
       "phase": "Consistency",
-      "issue": "Row rule 'unit_price_within_line' violated by 123 rows (Unit_Price <= Sales); 230 row(s) skipped as unevaluable",
+      "issue": "Row rule 'unit_price_within_line' violated by 137 rows (Unit_Price <= Sales); 256 row(s) skipped as unevaluable",
       "severity": "warning",
       "evidence": {
-        "rows_affected": 123,
+        "rows_affected": 137,
         "examples": [
           "10",
           "27",
@@ -373,10 +373,10 @@
       "action_id": "ACC-001",
       "dimension": "Accuracy",
       "phase": "Accuracy",
-      "issue": "'Net_Profit': 164 value(s) outside [-451.4, 721.4] by modified_z_score (skew=1.659)",
+      "issue": "'Net_Profit': 182 value(s) outside [-451.4, 721.4] by modified_z_score (skew=1.673)",
       "severity": "warning",
       "evidence": {
-        "rows_affected": 164,
+        "rows_affected": 182,
         "examples": [
           "748.0",
           "-2273.0",
@@ -388,7 +388,7 @@
       "operation": "flag_outliers",
       "params": {
         "column": "Net_Profit",
-        "method": "modified_z_score (skew=1.659)",
+        "method": "modified_z_score (skew=1.673)",
         "lower": -451.360266864344,
         "upper": 721.360266864344,
         "exclude_tags": {},

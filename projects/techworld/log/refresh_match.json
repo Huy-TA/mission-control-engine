@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-09T09:37:42+00:00",
+  "baseline_run": "20261207-1543-techworld",
+  "on_new": "stop",
+  "new": [],
+  "known": [
+    "VAL-001",
+    "VAL-002",
+    "CNS-001",
+    "CNS-002",
+    "CNS-003",
+    "UNQ-001",
+    "VAL-003",
+    "VAL-004",
+    "VAL-005",
+    "CNS-004",
+    "CNS-005",
+    "ACC-001"
+  ],
+  "warnings": [],
+  "gone": []
+}

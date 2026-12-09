@@ -1,24 +1,7 @@
 {
   "version": "1",
-  "status": "approved",
-  "question": "Doanh thu thuần (Net Revenue) quý 1/2024 giảm bao nhiêu so với quý 1/2023, ở nhóm nào (Category, Region, Traffic_Source, Supplier), và vì sao: do lượng, do giá, do chi phí hay do hoàn trả",
+  "question": "Doanh thu thuần Q3-2024 so với Q3-2023: đổi bao nhiêu, ở đâu, vì sao?",
   "decision": "Phân bổ lại ngân sách marketing và siết SLA giao vận cho năm tới",
-  "source": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
-  "fingerprint": "7baccb86005773ef",
-  "date_column": "Order_Date",
-  "periods": {
-    "current": {
-      "label": "Q1-2024",
-      "start": "2024-01-01",
-      "end": "2024-03-31"
-    },
-    "baseline": {
-      "label": "Q1-2023",
-      "start": "2023-01-01",
-      "end": "2023-03-31"
-    },
-    "comparison": "yoy"
-  },
   "flag_policy": [
     {
       "code": "OUTLIER",
@@ -343,5 +326,23 @@
       "text": "Biên lợi nhuận đổi vì chi phí marketing hoặc vận chuyển trên doanh thu thuần đổi (chi phí)",
       "test": "overview marketing_ratio, shipping_ratio · segments margin"
     }
-  ]
+  ],
+  "source": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
+  "fingerprint": "baabec84958dd7a5",
+  "date_column": "Order_Date",
+  "periods": {
+    "current": {
+      "label": "Q3-2024",
+      "start": "2024-07-01",
+      "end": "2024-09-30"
+    },
+    "baseline": {
+      "label": "Q3-2023",
+      "start": "2023-07-01",
+      "end": "2023-09-30"
+    },
+    "comparison": "yoy"
+  },
+  "refresh_of": "20261207-1543-techworld",
+  "status": "approved"
 }

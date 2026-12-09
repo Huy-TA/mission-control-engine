@@ -29,8 +29,8 @@ Stakeholder: ban điều hành — cần kết luận trước, chi tiết sau.
 
 ## Data sources
 
-`data/raw/techworld_ecommerce_dirty.csv` — 5.000 dòng × 19 cột, đơn hàng, **2022-01-01 → 2024-12-06**.
-Bản sạch: `data/cleaned/cleaned_techworld_ecommerce_dirty.csv` — 4.920 dòng × 20 cột (thêm `Data_Flag`); 80 dòng trùng ở `data/quarantine/`.
+`data/raw/techworld_ecommerce_dirty.csv` — 5.454 dòng × 19 cột, đơn hàng (đã nối thêm file inbox 2024-07→09), **2022-01-01 → 2024-12-06**.
+Bản sạch: `data/cleaned/cleaned_techworld_ecommerce_dirty.csv` — 5.370 dòng × 20 cột (thêm `Data_Flag`); 84 dòng trùng ở `data/quarantine/`.
 
 | Cột | Vai trò | Ghi chú |
 | --- | --- | --- |
@@ -103,6 +103,9 @@ Báo cáo doanh thu mà không nói rõ → mặc định là **Net Revenue**.
 - **[2026-12-07]** Làm sạch techworld_ecommerce_dirty.csv: duyệt 12/12 action (gồm làm trống `Quantity = -1` và `Net_Profit = 0`); cách ly 80 dòng trùng, 297 dòng mang `Data_Flag`.
 - **[2026-12-07]** Dựng deck `reports/TechWorld_Q1_2024_deck.html` (18 slide) từ storyline đã duyệt.
 - **[2026-12-07]** Dựng deck `reports/TechWorld_Q1_2024_deck.pptx` (18 slide) từ storyline đã duyệt.
+- **[2026-12-09]** Refresh techworld_ecommerce_dirty.csv: 12/12 action khớp bản chuẩn 20261207-1543-techworld, tự áp; 84 dòng trùng cách ly.
+- **[2026-12-09]** Dựng deck `reports/TechWorld_Q3_2024_deck.html` (18 slide) từ storyline đã duyệt.
+- **[2026-12-09]** Dựng deck `reports/TechWorld_Q3_2024_deck.pptx` (18 slide) từ storyline đã duyệt.
 
 ## Deck
 

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-07T15:46:06",
+  "generated_at": "2026-12-09T09:37:47",
   "skill_version": "3.1.0",
-  "plan_id": "plan_20261207_154350",
-  "plan_path": "C:\\Users\\TRUONG ANH HUY\\Desktop\\03_Agentic AI & Learning\\Maz Agentic AI\\AI4DA\\AIDA-B10\\My workspace\\projects\\techworld\\log\\plan.json",
-  "project": "C:\\Users\\TRUONG ANH HUY\\Desktop\\03_Agentic AI & Learning\\Maz Agentic AI\\AI4DA\\AIDA-B10\\My workspace\\projects\\techworld",
+  "plan_id": "plan_20261209_093742",
+  "plan_path": "/home/user/mission-control-engine/projects/techworld/log/plan.json",
+  "project": "/home/user/mission-control-engine/projects/techworld",
   "source": {
-    "path": "C:\\Users\\TRUONG ANH HUY\\Desktop\\03_Agentic AI & Learning\\Maz Agentic AI\\AI4DA\\AIDA-B10\\My workspace\\projects\\techworld\\data\\raw\\techworld_ecommerce_dirty.csv",
+    "path": "/home/user/mission-control-engine/projects/techworld/data/raw/techworld_ecommerce_dirty.csv",
     "name": "techworld_ecommerce_dirty.csv",
     "format": ".csv",
     "sheet": null,
     "fingerprint": {
-      "sha256": "8d979456760817512e7bec0b2e27b0463911d434f8c953b8f725d068590c9bfe",
-      "rows": 5000,
+      "sha256": "e6fff489be42981e4f19bb41fbdf782d50f107fdfd419cc1af0c4b618f68fb91",
+      "rows": 5454,
       "columns": [
         "Order_ID",
         "Order_Date",
@@ -35,9 +35,9 @@
       ]
     }
   },
-  "backup": "C:\\Users\\TRUONG ANH HUY\\Desktop\\03_Agentic AI & Learning\\Maz Agentic AI\\AI4DA\\AIDA-B10\\My workspace\\projects\\techworld\\data\\backup\\techworld_ecommerce_dirty_20261207_154605.csv",
+  "backup": "/home/user/mission-control-engine/projects/techworld/data/backup/techworld_ecommerce_dirty_20261209_093747.csv",
   "outputs": {
-    "backup": "data/backup/techworld_ecommerce_dirty_20261207_154605.csv",
+    "backup": "data/backup/techworld_ecommerce_dirty_20261209_093747.csv",
     "cleaned": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
     "quarantine": "data/quarantine/quarantine_techworld_ecommerce_dirty.csv",
     "action_manifest": "log/action_manifest.json",
@@ -45,17 +45,17 @@
     "cleaning_log": "log/cleaning_log.md"
   },
   "summary": {
-    "rows_in": 5000,
-    "rows_out": 4920,
-    "rows_quarantined": 80,
+    "rows_in": 5454,
+    "rows_out": 5370,
+    "rows_quarantined": 84,
     "quarantined_by_action": {
-      "UNQ-001": 80
+      "UNQ-001": 84
     },
-    "rows_with_data_flag": 297,
+    "rows_with_data_flag": 324,
     "data_flag_counts": {
-      "OUTLIER:Net_Profit": 164,
-      "RULE:unit_price_within_line": 123,
-      "SENTINEL:Net_Profit": 60,
+      "OUTLIER:Net_Profit": 182,
+      "RULE:unit_price_within_line": 137,
+      "SENTINEL:Net_Profit": 61,
       "SENTINEL:Quantity": 2
     },
     "columns_changed": [
@@ -82,17 +82,17 @@
       },
       "dimension": "Validity",
       "kind": "fix",
-      "issue": "75 values in 'Customer_ID' have leading/trailing whitespace",
-      "rows_before": 5000,
-      "rows_after": 5000,
+      "issue": "77 values in 'Customer_ID' have leading/trailing whitespace",
+      "rows_before": 5454,
+      "rows_after": 5454,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
-        "rows_changed": 75,
+        "rows_changed": 77,
         "rows_flagged": 0,
         "rows_quarantined": 0
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "VAL-002",
@@ -102,17 +102,17 @@
       },
       "dimension": "Validity",
       "kind": "fix",
-      "issue": "147 values in 'Region' have leading/trailing whitespace",
-      "rows_before": 5000,
-      "rows_after": 5000,
+      "issue": "165 values in 'Region' have leading/trailing whitespace",
+      "rows_before": 5454,
+      "rows_after": 5454,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
-        "rows_changed": 147,
+        "rows_changed": 165,
         "rows_flagged": 0,
         "rows_quarantined": 0
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "CNS-001",
@@ -129,13 +129,13 @@
       },
       "dimension": "Consistency",
       "kind": "fix",
-      "issue": "'Region': 200 value(s) in 4 spelling(s) map to the declared spelling",
-      "rows_before": 5000,
-      "rows_after": 5000,
+      "issue": "'Region': 218 value(s) in 4 spelling(s) map to the declared spelling",
+      "rows_before": 5454,
+      "rows_after": 5454,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
-        "rows_changed": 200,
+        "rows_changed": 218,
         "rows_flagged": 0,
         "rows_quarantined": 0,
         "mapping": {
@@ -145,7 +145,7 @@
           "north": "North"
         }
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "CNS-002",
@@ -160,13 +160,13 @@
       },
       "dimension": "Consistency",
       "kind": "fix",
-      "issue": "'Traffic_Source': 49 value(s) in 2 spelling(s) map to the declared spelling",
-      "rows_before": 5000,
-      "rows_after": 5000,
+      "issue": "'Traffic_Source': 54 value(s) in 2 spelling(s) map to the declared spelling",
+      "rows_before": 5454,
+      "rows_after": 5454,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
-        "rows_changed": 49,
+        "rows_changed": 54,
         "rows_flagged": 0,
         "rows_quarantined": 0,
         "mapping": {
@@ -174,7 +174,7 @@
           "google ads": "Google Ads"
         }
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "CNS-003",
@@ -188,20 +188,20 @@
       },
       "dimension": "Consistency",
       "kind": "fix",
-      "issue": "'Order_Status': 144 value(s) in 1 spelling(s) map to the declared spelling",
-      "rows_before": 5000,
-      "rows_after": 5000,
+      "issue": "'Order_Status': 154 value(s) in 1 spelling(s) map to the declared spelling",
+      "rows_before": 5454,
+      "rows_after": 5454,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
-        "rows_changed": 144,
+        "rows_changed": 154,
         "rows_flagged": 0,
         "rows_quarantined": 0,
         "mapping": {
           "completed": "Completed"
         }
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "UNQ-001",
@@ -212,18 +212,18 @@
       },
       "dimension": "Uniqueness",
       "kind": "fix",
-      "issue": "80 duplicate rows",
-      "rows_before": 5000,
-      "rows_after": 4920,
+      "issue": "84 duplicate rows",
+      "rows_before": 5454,
+      "rows_after": 5370,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
         "rows_changed": 0,
         "rows_flagged": 0,
-        "rows_quarantined": 80,
+        "rows_quarantined": 84,
         "compare": "normalized"
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "VAL-003",
@@ -236,8 +236,8 @@
       "dimension": "Validity",
       "kind": "ask",
       "issue": "'Quantity' repeats the value -1 2 times -- possible sentinel for 'unknown'",
-      "rows_before": 4920,
-      "rows_after": 4920,
+      "rows_before": 5370,
+      "rows_after": 5370,
       "columns_added": [
         "Data_Flag"
       ],
@@ -248,7 +248,7 @@
         "rows_quarantined": 0,
         "flag": "SENTINEL:Quantity"
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "VAL-004",
@@ -260,18 +260,18 @@
       },
       "dimension": "Validity",
       "kind": "ask",
-      "issue": "'Net_Profit' repeats the value 0 60 times -- possible sentinel for 'unknown'",
-      "rows_before": 4920,
-      "rows_after": 4920,
+      "issue": "'Net_Profit' repeats the value 0 61 times -- possible sentinel for 'unknown'",
+      "rows_before": 5370,
+      "rows_after": 5370,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
-        "rows_changed": 60,
-        "rows_flagged": 60,
+        "rows_changed": 61,
+        "rows_flagged": 61,
         "rows_quarantined": 0,
         "flag": "SENTINEL:Net_Profit"
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "VAL-005",
@@ -286,8 +286,8 @@
       "dimension": "Validity",
       "kind": "flag",
       "issue": "2 values in 'Quantity' are outside the declared range [1, inf]",
-      "rows_before": 4920,
-      "rows_after": 4920,
+      "rows_before": 5370,
+      "rows_after": 5370,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
@@ -296,7 +296,7 @@
         "rows_quarantined": 0,
         "flag": "OUT_OF_RANGE:Quantity"
       },
-      "executed_at": "2026-12-07T15:46:05"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "CNS-004",
@@ -307,19 +307,19 @@
       },
       "dimension": "Consistency",
       "kind": "fix",
-      "issue": "Date column 'Order_Date' mixes 4096 ISO and 824 DD/MM/YYYY values",
-      "rows_before": 4920,
-      "rows_after": 4920,
+      "issue": "Date column 'Order_Date' mixes 4476 ISO and 894 DD/MM/YYYY values",
+      "rows_before": 5370,
+      "rows_after": 5370,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
-        "rows_changed": 824,
+        "rows_changed": 894,
         "rows_flagged": 0,
         "rows_quarantined": 0,
         "unparsed_kept": 0,
         "order": "dayfirst"
       },
-      "executed_at": "2026-12-07T15:46:06"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "CNS-005",
@@ -332,25 +332,25 @@
       },
       "dimension": "Consistency",
       "kind": "flag",
-      "issue": "Row rule 'unit_price_within_line' violated by 123 rows (Unit_Price <= Sales); 230 row(s) skipped as unevaluable",
-      "rows_before": 4920,
-      "rows_after": 4920,
+      "issue": "Row rule 'unit_price_within_line' violated by 137 rows (Unit_Price <= Sales); 256 row(s) skipped as unevaluable",
+      "rows_before": 5370,
+      "rows_after": 5370,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
         "rows_changed": 0,
-        "rows_flagged": 123,
+        "rows_flagged": 137,
         "rows_quarantined": 0,
         "flag": "RULE:unit_price_within_line"
       },
-      "executed_at": "2026-12-07T15:46:06"
+      "executed_at": "2026-12-09T09:37:47"
     },
     {
       "action_id": "ACC-001",
       "operation": "flag_outliers",
       "params": {
         "column": "Net_Profit",
-        "method": "modified_z_score (skew=1.659)",
+        "method": "modified_z_score (skew=1.673)",
         "lower": -451.360266864344,
         "upper": 721.360266864344,
         "exclude_tags": {},
@@ -360,31 +360,31 @@
       },
       "dimension": "Accuracy",
       "kind": "flag",
-      "issue": "'Net_Profit': 164 value(s) outside [-451.4, 721.4] by modified_z_score (skew=1.659)",
-      "rows_before": 4920,
-      "rows_after": 4920,
+      "issue": "'Net_Profit': 182 value(s) outside [-451.4, 721.4] by modified_z_score (skew=1.673)",
+      "rows_before": 5370,
+      "rows_after": 5370,
       "columns_added": [],
       "columns_removed": [],
       "effect": {
         "rows_changed": 0,
-        "rows_flagged": 164,
+        "rows_flagged": 182,
         "rows_quarantined": 0,
         "flag": "OUTLIER:Net_Profit",
         "values_modified": 0
       },
-      "executed_at": "2026-12-07T15:46:06"
+      "executed_at": "2026-12-09T09:37:47"
     }
   ],
   "skipped": [],
   "validation": {
-    "generated_at": "2026-12-07T15:46:06",
+    "generated_at": "2026-12-09T09:37:47",
     "skill_version": "3.1.0",
     "gate": "PASS",
     "checks": [
       {
         "check": "row_reconciliation",
         "result": "PASS",
-        "detail": "cleaned 4920 + quarantined 80 = 5000; original 5000"
+        "detail": "cleaned 5370 + quarantined 84 = 5454; original 5454"
       },
       {
         "check": "untouched_columns_unchanged",

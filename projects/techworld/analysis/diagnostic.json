@@ -1,61 +1,61 @@
 {
   "skill_version": "1.0.0",
-  "generated": "2026-12-07T16:06:09",
+  "generated": "2026-12-09T09:38:19",
   "meta": {
     "source": "data/cleaned/cleaned_techworld_ecommerce_dirty.csv",
-    "fingerprint": "7baccb86005773ef",
+    "fingerprint": "baabec84958dd7a5",
     "periods": {
       "current": {
-        "label": "Q1-2024",
-        "start": "2024-01-01",
-        "end": "2024-03-31"
+        "label": "Q3-2024",
+        "start": "2024-07-01",
+        "end": "2024-09-30"
       },
       "baseline": {
-        "label": "Q1-2023",
-        "start": "2023-01-01",
-        "end": "2023-03-31"
+        "label": "Q3-2023",
+        "start": "2023-07-01",
+        "end": "2023-09-30"
       },
       "comparison": "yoy"
     },
     "days": {
-      "current": 91,
-      "baseline": 90
+      "current": 92,
+      "baseline": 92
     },
     "rows": {
-      "current": 414,
-      "baseline": 444,
-      "used_total": 4920
+      "current": 471,
+      "baseline": 519,
+      "used_total": 5370
     },
     "flags": {
-      "rows_in": 4920,
+      "rows_in": 5370,
       "excluded": 0,
-      "separate": 123,
-      "rows_used": 4920,
+      "separate": 137,
+      "rows_used": 5370,
       "default_action": "include",
       "rules": [
         {
           "code": "OUTLIER",
           "action": "include",
-          "rows": 164,
+          "rows": 182,
           "reason": "Net_Profit cực đoan là đơn thật; MEMORY.md ghi Net_Profit âm hợp lệ ở đơn bán lỗ hoặc khuyến mãi sâu"
         },
         {
           "code": "RULE",
           "action": "separate",
-          "rows": 123,
+          "rows": 137,
           "reason": "123 dòng Unit_Price lớn hơn Sales, chưa biết cột nào sai: vẫn tính, và kiểm kết luận có đổi khi bỏ các dòng này ra"
         },
         {
           "code": "SENTINEL",
           "action": "include",
-          "rows": 62,
+          "rows": 63,
           "reason": "Quantity = -1 và Net_Profit = 0 đã được làm trống ở bước làm sạch, ô trống tự rơi khỏi phép tính của cột đó"
         }
       ],
       "bad_dates": 0,
       "numeric_text": {
         "Unit_Price": {
-          "converted": 196,
+          "converted": 216,
           "unparsed": 0,
           "examples": [
             "$300",
@@ -66,7 +66,7 @@
           ]
         },
         "Sales": {
-          "converted": 34,
+          "converted": 40,
           "unparsed": 0,
           "examples": [
             "1,000",
@@ -173,29 +173,29 @@
   "confirm": {
     "net_revenue": {
       "data_check": {
-        "days_with_data_current": 85,
-        "days_current": 91,
+        "days_with_data_current": 92,
+        "days_current": 92,
         "days_with_data_baseline": 90,
-        "days_baseline": 90,
-        "missing_days_current": 6,
-        "missing_days_baseline": 0,
+        "days_baseline": 92,
+        "missing_days_current": 0,
+        "missing_days_baseline": 2,
         "excluded_rows": 0,
-        "separate_rows": 123
+        "separate_rows": 137
       },
       "calendar": {
-        "days_current": 91,
-        "days_baseline": 90,
+        "days_current": 92,
+        "days_baseline": 92,
         "raw": {
-          "current": 257670.0,
-          "baseline": 273720.0,
-          "delta": -16050.0,
-          "delta_pct": -5.863656
+          "current": 307000.0,
+          "baseline": 301300.0,
+          "delta": 5700.0,
+          "delta_pct": 1.891802
         },
         "per_day": {
-          "current": 2831.538462,
-          "baseline": 3041.333333,
-          "delta": -209.794872,
-          "delta_pct": -6.898122
+          "current": 3336.956522,
+          "baseline": 3275.0,
+          "delta": 61.956522,
+          "delta_pct": 1.891802
         }
       },
       "control": {
@@ -203,125 +203,125 @@
         "baseline_weeks": 26,
         "points": [
           {
-            "week": "2024-01-01",
+            "week": "2024-07-01",
             "days": 7,
-            "rows": 26,
-            "value": 2388.571429,
-            "z": -0.920981,
+            "rows": 43,
+            "value": 4232.857143,
+            "z": 0.650581,
             "zone": "trong dải"
           },
           {
-            "week": "2024-01-08",
+            "week": "2024-07-08",
             "days": 7,
-            "rows": 69,
-            "value": 6361.428571,
-            "z": 1.116171,
+            "rows": 37,
+            "value": 4175.714286,
+            "z": 0.619613,
             "zone": "trong dải"
           },
           {
-            "week": "2024-01-15",
+            "week": "2024-07-15",
             "days": 7,
-            "rows": 19,
-            "value": 2184.285714,
-            "z": -1.025732,
+            "rows": 30,
+            "value": 2372.857143,
+            "z": -0.357404,
             "zone": "trong dải"
           },
           {
-            "week": "2024-01-22",
+            "week": "2024-07-22",
             "days": 7,
-            "rows": 33,
-            "value": 2662.857143,
-            "z": -0.780336,
+            "rows": 25,
+            "value": 1902.857143,
+            "z": -0.61211,
             "zone": "trong dải"
           },
           {
-            "week": "2024-01-29",
-            "days": 7,
-            "rows": 23,
-            "value": 2338.571429,
-            "z": -0.946619,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-02-05",
-            "days": 7,
-            "rows": 64,
-            "value": 5522.857143,
-            "z": 0.686179,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-02-12",
-            "days": 7,
-            "rows": 22,
-            "value": 1527.142857,
-            "z": -1.362694,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-02-19",
-            "days": 7,
-            "rows": 14,
-            "value": 1180.0,
-            "z": -1.540697,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-02-26",
-            "days": 7,
-            "rows": 15,
-            "value": 2621.428571,
-            "z": -0.80158,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-03-04",
-            "days": 7,
-            "rows": 54,
-            "value": 5047.142857,
-            "z": 0.442248,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-03-11",
+            "week": "2024-07-29",
             "days": 7,
             "rows": 36,
-            "value": 2191.428571,
-            "z": -1.02207,
+            "value": 2918.571429,
+            "z": -0.061667,
             "zone": "trong dải"
           },
           {
-            "week": "2024-03-18",
+            "week": "2024-08-05",
             "days": 7,
-            "rows": 22,
-            "value": 1745.714286,
-            "z": -1.250617,
+            "rows": 39,
+            "value": 3767.142857,
+            "z": 0.398197,
             "zone": "trong dải"
           },
           {
-            "week": "2024-03-25",
+            "week": "2024-08-12",
             "days": 7,
-            "rows": 17,
-            "value": 1038.571429,
-            "z": -1.613217,
+            "rows": 40,
+            "value": 3775.714286,
+            "z": 0.402843,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-08-19",
+            "days": 7,
+            "rows": 36,
+            "value": 3850.0,
+            "z": 0.4431,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-08-26",
+            "days": 7,
+            "rows": 33,
+            "value": 2931.428571,
+            "z": -0.054699,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-09-02",
+            "days": 7,
+            "rows": 42,
+            "value": 3930.0,
+            "z": 0.486454,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-09-09",
+            "days": 7,
+            "rows": 43,
+            "value": 3495.714286,
+            "z": 0.251103,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-09-16",
+            "days": 7,
+            "rows": 29,
+            "value": 3685.714286,
+            "z": 0.354069,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-09-23",
+            "days": 7,
+            "rows": 34,
+            "value": 2518.571429,
+            "z": -0.278437,
             "zone": "trong dải"
           }
         ],
-        "mean": 4184.67033,
-        "sd": 1950.201729,
-        "lower2": 284.266871,
-        "upper2": 8085.073788,
-        "lower3": -1665.934858,
-        "upper3": 10035.275518,
+        "mean": 3032.362637,
+        "sd": 1845.266108,
+        "lower2": -658.16958,
+        "upper2": 6722.894854,
+        "lower3": -2503.435688,
+        "upper3": 8568.160963,
         "window": {
-          "start": "2023-07-03",
-          "end": "2023-12-25"
+          "start": "2024-01-01",
+          "end": "2024-06-24"
         },
         "first_break": null,
         "points_outside_2sd": 0,
         "longest_run_same_side": 3,
-        "mean_current": 2831.538462,
-        "shift_in_sd": -0.693842,
+        "mean_current": 3350.549451,
+        "shift_in_sd": 0.172434,
         "rule1_beyond_3sd": false,
         "rule2_two_of_three_beyond_2sd": false,
         "rule4_run_of_8_same_side": false
@@ -331,46 +331,22 @@
         "baseline_months": 12,
         "points": [
           {
-            "month": "2024-01",
-            "growth": 11.467744,
-            "z": -0.973026
+            "month": "2024-07",
+            "growth": -31.088158,
+            "z": -2.032846
           },
           {
-            "month": "2024-02",
-            "growth": -16.40662,
-            "z": -2.568958
+            "month": "2024-08",
+            "growth": 19.208133,
+            "z": 0.441486
           },
           {
-            "month": "2024-03",
-            "growth": -16.404543,
-            "z": -2.568839
+            "month": "2024-09",
+            "growth": 43.328123,
+            "z": 1.628072
           }
         ],
         "baseline_points": [
-          {
-            "month": "2023-01",
-            "growth": -4.389798
-          },
-          {
-            "month": "2023-02",
-            "growth": 44.923482
-          },
-          {
-            "month": "2023-03",
-            "growth": 34.746137
-          },
-          {
-            "month": "2023-04",
-            "growth": 59.86713
-          },
-          {
-            "month": "2023-05",
-            "growth": 30.195427
-          },
-          {
-            "month": "2023-06",
-            "growth": 18.569236
-          },
           {
             "month": "2023-07",
             "growth": 22.520274
@@ -394,55 +370,75 @@
           {
             "month": "2023-12",
             "growth": 21.632089
+          },
+          {
+            "month": "2024-01",
+            "growth": 11.467744
+          },
+          {
+            "month": "2024-02",
+            "growth": -16.40662
+          },
+          {
+            "month": "2024-03",
+            "growth": -16.404543
+          },
+          {
+            "month": "2024-04",
+            "growth": -6.195693
+          },
+          {
+            "month": "2024-05",
+            "growth": -9.791033
+          },
+          {
+            "month": "2024-06",
+            "growth": 2.499004
           }
         ],
         "skipped_months": [
-          "2024-07",
-          "2024-08",
-          "2024-09",
           "2024-10",
           "2024-11",
           "2024-12"
         ],
         "breaks": [
-          "2024-02",
-          "2024-03"
+          "2024-07"
         ],
-        "mean": 28.462513,
-        "sd": 17.46589,
-        "lower2": -6.469267,
-        "upper2": 63.394293,
+        "mean": 10.23395,
+        "sd": 20.327223,
+        "lower2": -30.420495,
+        "upper2": 50.888395,
         "window": {
-          "start": "2023-01",
-          "end": "2023-12"
+          "start": "2023-07",
+          "end": "2024-06"
         }
       },
       "verdict": "real",
       "reasons": [
-        "Tăng trưởng so với cùng kỳ của 2/3 tháng trong kỳ nằm ngoài dải ±2σ của 12 tháng trước đó (bình quân +28,5%).",
+        "Tăng trưởng so với cùng kỳ của 1/3 tháng trong kỳ nằm ngoài dải ±2σ của 12 tháng trước đó (bình quân +10,2%).",
         "Theo tuần, mức thay đổi chưa vượt dải dao động vì dữ liệu tuần dao động lớn."
       ]
     },
     "margin": {
       "data_check": {
-        "days_with_data_current": 85,
-        "days_current": 91,
+        "days_with_data_current": 92,
+        "days_current": 92,
         "days_with_data_baseline": 90,
-        "days_baseline": 90,
-        "missing_days_current": 6,
-        "missing_days_baseline": 0,
+        "days_baseline": 92,
+        "missing_days_current": 0,
+        "missing_days_baseline": 2,
         "excluded_rows": 0,
-        "separate_rows": 123
+        "separate_rows": 137
       },
       "calendar": {
-        "days_current": 91,
-        "days_baseline": 90,
+        "days_current": 92,
+        "days_baseline": 92,
         "raw": {
-          "current": 30.979936,
-          "baseline": 32.121292,
-          "delta": -1.141356,
-          "delta_pct": -3.55327,
-          "delta_pts": -1.141356
+          "current": 30.603974,
+          "baseline": 31.815798,
+          "delta": -1.211824,
+          "delta_pct": -3.808876,
+          "delta_pts": -1.211824
         }
       },
       "control": {
@@ -450,125 +446,125 @@
         "baseline_weeks": 26,
         "points": [
           {
-            "week": "2024-01-01",
+            "week": "2024-07-01",
             "days": 7,
-            "rows": 26,
-            "value": 29.565789,
-            "z": -0.856233,
+            "rows": 43,
+            "value": 32.550793,
+            "z": 0.683459,
             "zone": "trong dải"
           },
           {
-            "week": "2024-01-08",
+            "week": "2024-07-08",
             "days": 7,
-            "rows": 69,
-            "value": 31.17898,
-            "z": -0.143056,
+            "rows": 37,
+            "value": 29.798153,
+            "z": -0.041458,
             "zone": "trong dải"
           },
           {
-            "week": "2024-01-15",
+            "week": "2024-07-15",
             "days": 7,
-            "rows": 19,
-            "value": 32.105952,
-            "z": 0.26675,
+            "rows": 30,
+            "value": 31.7941,
+            "z": 0.484182,
             "zone": "trong dải"
           },
           {
-            "week": "2024-01-22",
+            "week": "2024-07-22",
             "days": 7,
-            "rows": 33,
-            "value": 28.224249,
-            "z": -1.449317,
+            "rows": 25,
+            "value": 32.123123,
+            "z": 0.570831,
             "zone": "trong dải"
           },
           {
-            "week": "2024-01-29",
-            "days": 7,
-            "rows": 23,
-            "value": 32.51069,
-            "z": 0.445682,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-02-05",
-            "days": 7,
-            "rows": 64,
-            "value": 31.057424,
-            "z": -0.196795,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-02-12",
-            "days": 7,
-            "rows": 22,
-            "value": 34.836296,
-            "z": 1.473812,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-02-19",
-            "days": 7,
-            "rows": 14,
-            "value": 33.123487,
-            "z": 0.716594,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-02-26",
-            "days": 7,
-            "rows": 15,
-            "value": 32.446866,
-            "z": 0.417466,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-03-04",
-            "days": 7,
-            "rows": 54,
-            "value": 30.661761,
-            "z": -0.371714,
-            "zone": "trong dải"
-          },
-          {
-            "week": "2024-03-11",
+            "week": "2024-07-29",
             "days": 7,
             "rows": 36,
-            "value": 27.900913,
-            "z": -1.592261,
+            "value": 29.659325,
+            "z": -0.078018,
             "zone": "trong dải"
           },
           {
-            "week": "2024-03-18",
+            "week": "2024-08-05",
             "days": 7,
-            "rows": 22,
-            "value": 32.577741,
-            "z": 0.475325,
+            "rows": 39,
+            "value": 32.938946,
+            "z": 0.78568,
             "zone": "trong dải"
           },
           {
-            "week": "2024-03-25",
+            "week": "2024-08-12",
             "days": 7,
-            "rows": 17,
-            "value": 27.400275,
-            "z": -1.813589,
+            "rows": 40,
+            "value": 29.952327,
+            "z": -0.000855,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-08-19",
+            "days": 7,
+            "rows": 36,
+            "value": 30.873469,
+            "z": 0.241731,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-08-26",
+            "days": 7,
+            "rows": 33,
+            "value": 32.880117,
+            "z": 0.770188,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-09-02",
+            "days": 7,
+            "rows": 42,
+            "value": 25.129044,
+            "z": -1.271082,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-09-09",
+            "days": 7,
+            "rows": 43,
+            "value": 31.946874,
+            "z": 0.524415,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-09-16",
+            "days": 7,
+            "rows": 29,
+            "value": 32.503876,
+            "z": 0.671103,
+            "zone": "trong dải"
+          },
+          {
+            "week": "2024-09-23",
+            "days": 7,
+            "rows": 34,
+            "value": 25.419172,
+            "z": -1.194676,
             "zone": "trong dải"
           }
         ],
-        "mean": 31.502569,
-        "sd": 2.261975,
-        "lower2": 26.978618,
-        "upper2": 36.02652,
-        "lower3": 24.716642,
-        "upper3": 38.288495,
+        "mean": 29.955574,
+        "sd": 3.797182,
+        "lower2": 22.36121,
+        "upper2": 37.549939,
+        "lower3": 18.564027,
+        "upper3": 41.347121,
         "window": {
-          "start": "2023-07-03",
-          "end": "2023-12-25"
+          "start": "2024-01-01",
+          "end": "2024-06-24"
         },
         "first_break": null,
         "points_outside_2sd": 0,
-        "longest_run_same_side": 3,
-        "mean_current": 31.045417,
-        "shift_in_sd": -0.202103,
+        "longest_run_same_side": 2,
+        "mean_current": 30.582255,
+        "shift_in_sd": 0.165038,
         "rule1_beyond_3sd": false,
         "rule2_two_of_three_beyond_2sd": false,
         "rule4_run_of_8_same_side": false
@@ -578,46 +574,22 @@
         "baseline_months": 12,
         "points": [
           {
-            "month": "2024-01",
-            "growth": -2.232403,
-            "z": -1.439651
+            "month": "2024-07",
+            "growth": 0.940339,
+            "z": 1.099198
           },
           {
-            "month": "2024-02",
-            "growth": 0.718726,
-            "z": 1.124161
+            "month": "2024-08",
+            "growth": -2.149485,
+            "z": -1.169451
           },
           {
-            "month": "2024-03",
-            "growth": -1.735474,
-            "z": -1.007941
+            "month": "2024-09",
+            "growth": -3.068435,
+            "z": -1.844174
           }
         ],
         "baseline_points": [
-          {
-            "month": "2023-01",
-            "growth": 0.208934
-          },
-          {
-            "month": "2023-02",
-            "growth": -1.017078
-          },
-          {
-            "month": "2023-03",
-            "growth": -1.100287
-          },
-          {
-            "month": "2023-04",
-            "growth": -2.498835
-          },
-          {
-            "month": "2023-05",
-            "growth": -1.837038
-          },
-          {
-            "month": "2023-06",
-            "growth": 1.300915
-          },
           {
             "month": "2023-07",
             "growth": 0.534505
@@ -641,24 +613,45 @@
           {
             "month": "2023-12",
             "growth": -1.34803
+          },
+          {
+            "month": "2024-01",
+            "growth": -2.232403
+          },
+          {
+            "month": "2024-02",
+            "growth": 0.718726
+          },
+          {
+            "month": "2024-03",
+            "growth": -1.735474
+          },
+          {
+            "month": "2024-04",
+            "growth": 1.091799
+          },
+          {
+            "month": "2024-05",
+            "growth": 0.477126
+          },
+          {
+            "month": "2024-06",
+            "growth": -3.040795
           }
         ],
         "skipped_months": [
-          "2024-07",
-          "2024-08",
-          "2024-09",
           "2024-10",
           "2024-11",
           "2024-12"
         ],
         "breaks": [],
-        "mean": -0.575263,
-        "sd": 1.15107,
-        "lower2": -2.877403,
-        "upper2": 1.726878,
+        "mean": -0.556732,
+        "sd": 1.361967,
+        "lower2": -3.280665,
+        "upper2": 2.167201,
         "window": {
-          "start": "2023-01",
-          "end": "2023-12"
+          "start": "2023-07",
+          "end": "2024-06"
         }
       },
       "verdict": "within_noise",
@@ -672,162 +665,171 @@
       "net_revenue": {
         "is_is_not": {
           "Category": {
-            "is": [],
-            "is_not": [
-              "Audio",
+            "is": [
+              "Electronics",
               "Wearables"
             ],
-            "concentration_pct": 0,
-            "is_base_share_pct": 0,
-            "concentration_ratio": null,
+            "is_not": [
+              "Accessories",
+              "Audio"
+            ],
+            "concentration_pct": 224.561403,
+            "is_base_share_pct": 90.872884,
+            "concentration_ratio": 2.47116,
             "own_change_ratio": {
-              "Electronics": 1.12414,
-              "Accessories": 5.04872,
-              "Audio": -1.972688,
-              "Wearables": -1.937978
+              "Electronics": 2.175378,
+              "Wearables": 8.04386,
+              "Accessories": -7.453468,
+              "Audio": -18.689166
             }
           },
           "Region": {
             "is": [
+              "West",
               "North"
             ],
             "is_not": [
-              "West",
               "East",
               "South"
             ],
-            "concentration_pct": 156.074766,
-            "is_base_share_pct": 31.96332,
-            "concentration_ratio": 4.882934,
+            "concentration_pct": 407.719298,
+            "is_base_share_pct": 47.696648,
+            "concentration_ratio": 8.548175,
             "own_change_ratio": {
-              "North": 4.882934,
-              "West": -0.149916,
-              "East": -0.996294,
-              "South": -1.419415
+              "West": 8.517888,
+              "North": 8.586467,
+              "East": -4.315501,
+              "South": -7.337129
             }
           },
           "Traffic_Source": {
             "is": [
-              "Referral",
-              "Google Ads",
-              "Email"
+              "Direct",
+              "Organic",
+              "Unknown"
             ],
             "is_not": [
-              "Unknown",
-              "Facebook Ads",
-              "Direct",
-              "Organic"
+              "Email",
+              "Referral",
+              "Google Ads"
             ],
-            "concentration_pct": 334.70405,
-            "is_base_share_pct": 52.80944,
-            "concentration_ratio": 6.337959,
+            "concentration_pct": 570.175439,
+            "is_base_share_pct": 31.008962,
+            "concentration_ratio": 18.38744,
             "own_change_ratio": {
-              "Referral": 8.958904,
-              "Google Ads": 6.569254,
-              "Email": 3.837028,
-              "Unknown": -0.518795,
-              "Facebook Ads": -3.667822,
-              "Direct": -4.467465,
-              "Organic": -11.049296
+              "Direct": 19.905254,
+              "Organic": 21.587722,
+              "Unknown": 7.855401,
+              "Facebook Ads": 1.705488,
+              "Email": -2.041328,
+              "Referral": -6.115033,
+              "Google Ads": -17.555579
             }
           },
           "Supplier": {
             "is": [
-              "Supplier_B",
-              "Supplier_C"
+              "Supplier_X",
+              "Supplier_D"
             ],
             "is_not": [
               "Supplier_A",
-              "Supplier_X"
+              "Supplier_B",
+              "Supplier_C"
             ],
-            "concentration_pct": 146.479751,
-            "is_base_share_pct": 42.759023,
-            "concentration_ratio": 3.425704,
+            "concentration_pct": 769.649122,
+            "is_base_share_pct": 33.19615,
+            "concentration_ratio": 23.184891,
             "own_change_ratio": {
-              "Supplier_B": 3.755744,
-              "Supplier_C": 3.138192,
-              "Supplier_D": 1.452482,
-              "Supplier_A": -1.420692,
-              "Supplier_X": -2.017434
+              "Supplier_X": 28.417643,
+              "Supplier_D": 17.491138,
+              "Supplier_A": -1.075714,
+              "Supplier_B": -12.754259,
+              "Supplier_C": -14.225487
             }
           }
         },
-        "lead_dimension": "Traffic_Source",
+        "lead_dimension": "Supplier",
         "first_break_week": null,
         "significance": null
       },
       "margin": {
         "is_is_not": {
           "Category": {
-            "is": [],
-            "is_not": [
-              "Accessories",
-              "Wearables"
+            "is": [
+              "Accessories"
             ],
-            "concentration_pct": 0,
-            "is_base_share_pct": 0,
-            "concentration_ratio": null,
+            "is_not": [
+              "Audio"
+            ],
+            "concentration_pct": 33.296546,
+            "is_base_share_pct": 4.095586,
+            "concentration_ratio": 8.129861,
             "own_change_ratio": {
-              "Electronics": 1.297406,
-              "Accessories": 0.44672,
-              "Audio": 1.024714,
-              "Wearables": -2.92072
+              "Audio": -1.294502,
+              "Accessories": 3.185434,
+              "Electronics": 0.871396,
+              "Wearables": 0.687195
             }
           },
           "Region": {
-            "is": [],
+            "is": [
+              "South"
+            ],
             "is_not": [
               "North"
             ],
-            "concentration_pct": 0,
-            "is_base_share_pct": 0,
-            "concentration_ratio": null,
+            "concentration_pct": 175.221515,
+            "is_base_share_pct": 27.139064,
+            "concentration_ratio": 6.456432,
             "own_change_ratio": {
-              "North": -2.815808,
-              "East": 3.943287,
-              "West": 1.336303,
-              "South": 2.177865
+              "South": 2.707466,
+              "East": 0.936649,
+              "West": 0.884235,
+              "North": -0.838329
             }
           },
           "Traffic_Source": {
             "is": [
-              "Google Ads"
+              "Email"
             ],
             "is_not": [
-              "Unknown",
+              "Google Ads",
               "Facebook Ads",
+              "Unknown",
               "Organic"
             ],
-            "concentration_pct": 217.090128,
-            "is_base_share_pct": 18.314336,
-            "concentration_ratio": 11.853563,
+            "concentration_pct": 121.493573,
+            "is_base_share_pct": 14.696316,
+            "concentration_ratio": 8.266941,
             "own_change_ratio": {
-              "Referral": 1.203565,
-              "Google Ads": 3.468111,
-              "Email": 0.570619,
-              "Unknown": -1.107637,
-              "Direct": 3.483361,
-              "Facebook Ads": -0.51331,
-              "Organic": 0.033355
+              "Google Ads": -1.322436,
+              "Email": 7.086632,
+              "Referral": 1.331846,
+              "Facebook Ads": 0.021893,
+              "Unknown": -2.95953,
+              "Direct": 2.451547,
+              "Organic": -0.426959
             }
           },
           "Supplier": {
             "is": [
-              "Supplier_D"
+              "Supplier_A"
             ],
             "is_not": [
+              "Supplier_C",
               "Supplier_B",
+              "Supplier_D",
               "Supplier_X"
             ],
-            "concentration_pct": 78.812176,
-            "is_base_share_pct": 16.257489,
-            "concentration_ratio": 4.847746,
+            "concentration_pct": 130.372964,
+            "is_base_share_pct": 18.755393,
+            "concentration_ratio": 6.951225,
             "own_change_ratio": {
-              "Supplier_C": 1.237658,
-              "Supplier_D": 4.186705,
-              "Supplier_B": -0.792796,
-              "Supplier_A": 1.283569,
-              "Supplier_X": 0.134974
+              "Supplier_C": 0.345754,
+              "Supplier_B": -0.067462,
+              "Supplier_A": 6.107742,
+              "Supplier_D": -0.615272,
+              "Supplier_X": -1.2777
             }
           }
         },
@@ -841,33 +843,33 @@
         "metric": "net_revenue_per_day",
         "label": "Doanh thu thuần mỗi ngày",
         "unit": "currency",
-        "current": 2831.538462,
-        "baseline": 3041.333333,
-        "delta": -209.794872,
-        "delta_pct": -6.898122,
+        "current": 3336.956522,
+        "baseline": 3275.0,
+        "delta": 61.956522,
+        "delta_pct": 1.891802,
         "op": "product",
         "children": [
           {
             "metric": "orders_per_day",
             "label": "Số đơn mỗi ngày",
             "unit": "count",
-            "current": 4.076923,
-            "baseline": 4.711111,
-            "delta": -0.634188,
-            "delta_pct": -13.461538,
-            "contribution_share": 202.2799,
-            "log_ratio": -0.144581
+            "current": 5.119565,
+            "baseline": 5.23913,
+            "delta": -0.119565,
+            "delta_pct": -2.282158,
+            "contribution_share": -123.182587,
+            "log_ratio": -0.023086
           },
           {
             "metric": "gross_aov",
             "label": "GMV trên mỗi đơn",
             "unit": "currency",
-            "current": 694.528302,
-            "baseline": 645.566038,
-            "delta": 48.962264,
-            "delta_pct": 7.584393,
-            "contribution_share": -102.2799,
-            "log_ratio": 0.073105
+            "current": 651.804671,
+            "baseline": 625.103734,
+            "delta": 26.700936,
+            "delta_pct": 4.271441,
+            "contribution_share": 223.182587,
+            "log_ratio": 0.041827
           },
           {
             "metric": "keep_ratio",
@@ -877,7 +879,7 @@
             "baseline": 1.0,
             "delta": 0.0,
             "delta_pct": 0.0,
-            "contribution_share": -0.0,
+            "contribution_share": 0.0,
             "log_ratio": 0.0
           }
         ],
@@ -887,33 +889,33 @@
         "metric": "gmv_per_day",
         "label": "GMV mỗi ngày",
         "unit": "currency",
-        "current": 2831.538462,
-        "baseline": 3041.333333,
-        "delta": -209.794872,
-        "delta_pct": -6.898122,
+        "current": 3336.956522,
+        "baseline": 3275.0,
+        "delta": 61.956522,
+        "delta_pct": 1.891802,
         "op": "product",
         "children": [
           {
             "metric": "quantity_per_day",
             "label": "Số lượng bán mỗi ngày",
             "unit": "count",
-            "current": 5.450549,
-            "baseline": 6.144444,
-            "delta": -0.693895,
-            "delta_pct": -11.293047,
-            "contribution_share": 167.653762,
-            "log_ratio": -0.119832
+            "current": 6.26087,
+            "baseline": 7.021739,
+            "delta": -0.76087,
+            "delta_pct": -10.835913,
+            "contribution_share": -611.973738,
+            "log_ratio": -0.114692
           },
           {
             "metric": "price_per_unit",
             "label": "GMV trên mỗi đơn vị bán",
             "unit": "currency",
-            "current": 519.495968,
-            "baseline": 494.972875,
-            "delta": 24.523093,
-            "delta_pct": 4.954432,
-            "contribution_share": -67.653762,
-            "log_ratio": 0.048356
+            "current": 532.986111,
+            "baseline": 466.408669,
+            "delta": 66.577442,
+            "delta_pct": 14.274486,
+            "contribution_share": 711.973738,
+            "log_ratio": 0.133433
           }
         ],
         "identity_ok": true
@@ -926,28 +928,28 @@
       {
         "x": "Delivery_Days",
         "y": "Return_Flag",
-        "n": 858,
-        "pearson": -0.028474,
-        "spearman": -0.014771,
+        "n": 990,
+        "pearson": -0.013486,
+        "spearman": -0.013911,
         "bins": [
           {
             "bin": "0-3",
-            "n": 400,
-            "y_mean": 3.5
+            "n": 462,
+            "y_mean": 3.030303
           },
           {
             "bin": "3-7",
-            "n": 417,
-            "y_mean": 2.63789
+            "n": 474,
+            "y_mean": 2.742616
           },
           {
             "bin": "7-14",
-            "n": 38,
-            "y_mean": 0.0
+            "n": 50,
+            "y_mean": 2.0
           },
           {
             "bin": "14-60",
-            "n": 3,
+            "n": 4,
             "y_mean": 0.0
           }
         ],
@@ -956,29 +958,29 @@
       {
         "x": "Delivery_Days",
         "y": "Review_Rating",
-        "n": 750,
-        "pearson": -0.433859,
-        "spearman": -0.138073,
+        "n": 888,
+        "pearson": -0.510605,
+        "spearman": -0.238612,
         "bins": [
           {
             "bin": "0-3",
-            "n": 353,
-            "y_mean": 4.410765
+            "n": 414,
+            "y_mean": 4.475845
           },
           {
             "bin": "3-7",
-            "n": 363,
-            "y_mean": 4.38292
+            "n": 426,
+            "y_mean": 4.359155
           },
           {
             "bin": "7-14",
-            "n": 31,
-            "y_mean": 1.774194
+            "n": 47,
+            "y_mean": 1.765957
           },
           {
             "bin": "14-60",
-            "n": 3,
-            "y_mean": 1.333333
+            "n": 1,
+            "y_mean": 1.0
           }
         ],
         "y_binary_as_pct": false
@@ -993,74 +995,74 @@
         "y_label": "Doanh thu thuần",
         "rows": [
           {
-            "segment": "Referral",
-            "x_current": 440.0,
-            "x_baseline": 710.0,
-            "y_current": 20810.0,
-            "y_baseline": 43840.0,
-            "x_delta_pct": -38.028169,
-            "y_delta_pct": -52.531934,
-            "y_delta": -23030.0,
-            "x_per_y_current": 0.021144,
-            "x_per_y_baseline": 0.016195
-          },
-          {
             "segment": "Google Ads",
-            "x_current": 1140.0,
-            "x_baseline": 1500.0,
-            "y_current": 30820.0,
-            "y_baseline": 50130.0,
-            "x_delta_pct": -24.0,
-            "y_delta_pct": -38.519848,
-            "y_delta": -19310.0,
-            "x_per_y_current": 0.036989,
-            "x_per_y_baseline": 0.029922
+            "x_current": 1320.0,
+            "x_baseline": 1800.0,
+            "y_current": 42090.0,
+            "y_baseline": 63020.0,
+            "x_delta_pct": -26.666667,
+            "y_delta_pct": -33.211679,
+            "y_delta": -20930.0,
+            "x_per_y_current": 0.031361,
+            "x_per_y_baseline": 0.028562
           },
           {
-            "segment": "Email",
-            "x_current": 134.0,
-            "x_baseline": 146.0,
-            "y_current": 39200.0,
-            "y_baseline": 50580.0,
-            "x_delta_pct": -8.219178,
-            "y_delta_pct": -22.499011,
-            "y_delta": -11380.0,
-            "x_per_y_current": 0.003418,
-            "x_per_y_baseline": 0.002887
+            "segment": "Referral",
+            "x_current": 660.0,
+            "x_baseline": 830.0,
+            "y_current": 44260.0,
+            "y_baseline": 50050.0,
+            "x_delta_pct": -20.481928,
+            "y_delta_pct": -11.568432,
+            "y_delta": -5790.0,
+            "x_per_y_current": 0.014912,
+            "x_per_y_baseline": 0.016583
           },
           {
             "segment": "Facebook Ads",
-            "x_current": 1140.0,
-            "x_baseline": 1080.0,
-            "y_current": 53220.0,
-            "y_baseline": 43800.0,
-            "x_delta_pct": 5.555556,
-            "y_delta_pct": 21.506849,
-            "y_delta": 9420.0,
-            "x_per_y_current": 0.021421,
-            "x_per_y_baseline": 0.024658
+            "x_current": 1065.0,
+            "x_baseline": 1290.0,
+            "y_current": 52150.0,
+            "y_baseline": 50520.0,
+            "x_delta_pct": -17.44186,
+            "y_delta_pct": 3.226445,
+            "y_delta": 1630.0,
+            "x_per_y_current": 0.020422,
+            "x_per_y_baseline": 0.025534
+          },
+          {
+            "segment": "Email",
+            "x_current": 162.0,
+            "x_baseline": 166.0,
+            "y_current": 42570.0,
+            "y_baseline": 44280.0,
+            "x_delta_pct": -2.409639,
+            "y_delta_pct": -3.861789,
+            "y_delta": -1710.0,
+            "x_per_y_current": 0.003805,
+            "x_per_y_baseline": 0.003749
           },
           {
             "segment": "Unknown",
-            "x_current": 213.0,
-            "x_baseline": 181.0,
-            "y_current": 18630.0,
-            "y_baseline": 18080.0,
-            "x_delta_pct": 17.679558,
-            "y_delta_pct": 3.042035,
-            "y_delta": 550.0,
-            "x_per_y_current": 0.011433,
-            "x_per_y_baseline": 0.010011
+            "x_current": 189.0,
+            "x_baseline": 155.0,
+            "y_current": 19400.0,
+            "y_baseline": 16890.0,
+            "x_delta_pct": 21.935484,
+            "y_delta_pct": 14.860864,
+            "y_delta": 2510.0,
+            "x_per_y_current": 0.009742,
+            "x_per_y_baseline": 0.009177
           },
           {
             "segment": "Direct",
             "x_current": 0.0,
             "x_baseline": 0.0,
-            "y_current": 51980.0,
-            "y_baseline": 41190.0,
+            "y_current": 54870.0,
+            "y_baseline": 39860.0,
             "x_delta_pct": null,
-            "y_delta_pct": 26.195679,
-            "y_delta": 10790.0,
+            "y_delta_pct": 37.656799,
+            "y_delta": 15010.0,
             "x_per_y_current": 0.0,
             "x_per_y_baseline": 0.0
           },
@@ -1068,27 +1070,27 @@
             "segment": "Organic",
             "x_current": 0.0,
             "x_baseline": 0.0,
-            "y_current": 43010.0,
-            "y_baseline": 26100.0,
+            "y_current": 51660.0,
+            "y_baseline": 36680.0,
             "x_delta_pct": null,
-            "y_delta_pct": 64.789272,
-            "y_delta": 16910.0,
+            "y_delta_pct": 40.839695,
+            "y_delta": 14980.0,
             "x_per_y_current": 0.0,
             "x_per_y_baseline": 0.0
           }
         ],
-        "r_of_changes": 0.908011,
+        "r_of_changes": 0.803469,
         "n_segments": 5
       }
     ],
     "rate_tests": {
       "return_rate": {
-        "successes_current": 13.0,
-        "n_current": 371.0,
-        "successes_baseline": 12.0,
-        "n_baseline": 424.0,
-        "z": 0.54313,
-        "p_value": 0.58704,
+        "successes_current": 17.0,
+        "n_current": 471.0,
+        "successes_baseline": 11.0,
+        "n_baseline": 482.0,
+        "z": 1.213003,
+        "p_value": 0.225129,
         "significant_5pct": false
       }
     },

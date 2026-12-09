@@ -79,3 +79,7 @@ Order_ID,Order_Date,Customer_ID,Region,Category,Product_Name,Quantity,Unit_Price
 59956,2023-11-24,CUST_1660,East,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,4,Unknown,Supplier_A,Completed,0,4.0,Five stars!,UNQ-001,duplicate row (normalized comparison)
 57494,26/10/2023,CUST_0387,West,Electronics,Smartphone Alpha,2,700,1400,480.0,20,6.2,4,Google Ads,Supplier_B,Completed,0,4.0,Good value for money.,UNQ-001,duplicate row (normalized comparison)
 53019,2023-06-09,CUST_1011,South,Audio,Wireless Headphones,1,200,200,65.0,15,6.0,4,Facebook Ads,Supplier_D,Completed,0,,"Love it, works perfectly.",UNQ-001,duplicate row (normalized comparison)
+66117,2024-07-26,CUST_1300,South,Wearables,SmartWatch V2,1,300,300,120.0,0,5.2,5,Unknown,Supplier_D,Completed,0,5.0,"Great product, fast shipping!",UNQ-001,duplicate row (normalized comparison)
+66192,2024-08-11,CUST_0164,South,Electronics,Smartphone Alpha,1,700,700,230.0,20,5.6,4,Google Ads,Supplier_A,Completed,0,5.0,"Great product, fast shipping!",UNQ-001,duplicate row (normalized comparison)
+66035,2024-07-07,CUST_1136,North,Electronics,Tablet Pro,1,800,800,248.0,2,6.0,3,Email,Supplier_A,Completed,0,5.0,Good value for money.,UNQ-001,duplicate row (normalized comparison)
+66365,12/09/2024,CUST_0130,South,Electronics,Smartphone Z,1,900,900,298.0,2,5.6,7,Email,Supplier_A,Completed,0,5.0,Good value for money.,UNQ-001,duplicate row (normalized comparison)

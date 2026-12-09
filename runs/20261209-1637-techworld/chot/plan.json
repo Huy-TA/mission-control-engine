@@ -1,0 +1,406 @@
+{
+  "plan_version": "2.0",
+  "plan_id": "plan_20261209_093742",
+  "skill_version": "3.1.0",
+  "created_at": "2026-12-09T09:37:42",
+  "policy": "conservative",
+  "project": "/home/user/mission-control-engine/projects/techworld",
+  "source": {
+    "path": "/home/user/mission-control-engine/projects/techworld/data/raw/techworld_ecommerce_dirty.csv",
+    "name": "techworld_ecommerce_dirty.csv",
+    "format": ".csv",
+    "sheet": null,
+    "fingerprint": {
+      "sha256": "e6fff489be42981e4f19bb41fbdf782d50f107fdfd419cc1af0c4b618f68fb91",
+      "rows": 5454,
+      "columns": [
+        "Order_ID",
+        "Order_Date",
+        "Customer_ID",
+        "Region",
+        "Category",
+        "Product_Name",
+        "Quantity",
+        "Unit_Price",
+        "Sales",
+        "Net_Profit",
+        "Marketing_Cost",
+        "Shipping_Cost",
+        "Delivery_Days",
+        "Traffic_Source",
+        "Supplier",
+        "Order_Status",
+        "Return_Flag",
+        "Review_Rating",
+        "Review_Text"
+      ]
+    }
+  },
+  "rules_summary": {
+    "source": "projects/techworld/MEMORY.md",
+    "primary_key": null,
+    "as_of": null,
+    "staleness_days": null,
+    "column_rules": [
+      "Customer_ID",
+      "Delivery_Days",
+      "Marketing_Cost",
+      "Order_Date",
+      "Order_ID",
+      "Order_Status",
+      "Quantity",
+      "Region",
+      "Review_Rating",
+      "Review_Text",
+      "Sales",
+      "Shipping_Cost",
+      "Traffic_Source",
+      "Unit_Price"
+    ],
+    "row_rules": [
+      "profit_not_above_sales",
+      "unit_price_within_line"
+    ],
+    "tag_rules": [],
+    "freshness": null,
+    "reconcile": null
+  },
+  "as_of_used": "2026-12-09",
+  "notes": [
+    {
+      "dimension": "Timeliness",
+      "column": null,
+      "severity": "info",
+      "message": "as_of not declared; dates compared with today (2026-12-09)"
+    },
+    {
+      "dimension": "Completeness",
+      "column": "Review_Rating",
+      "severity": "info",
+      "message": "'Review_Rating': optional column, 637 empty (expected)"
+    },
+    {
+      "dimension": "Completeness",
+      "column": "Review_Text",
+      "severity": "info",
+      "message": "'Review_Text': optional column, 541 empty (expected)"
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "VAL-001",
+      "dimension": "Validity",
+      "phase": "Normalize",
+      "issue": "77 values in 'Customer_ID' have leading/trailing whitespace",
+      "severity": "info",
+      "evidence": {
+        "rows_affected": 77,
+        "examples": []
+      },
+      "operation": "strip_whitespace",
+      "params": {
+        "column": "Customer_ID"
+      },
+      "kind": "fix",
+      "risk": "low",
+      "reversible": true,
+      "rationale": "Khoảng trắng đầu/cuối không nhìn thấy nhưng tách một giá trị thành hai. Phải chạy trước khử trùng.",
+      "status": "approved"
+    },
+    {
+      "action_id": "VAL-002",
+      "dimension": "Validity",
+      "phase": "Normalize",
+      "issue": "165 values in 'Region' have leading/trailing whitespace",
+      "severity": "info",
+      "evidence": {
+        "rows_affected": 165,
+        "examples": []
+      },
+      "operation": "strip_whitespace",
+      "params": {
+        "column": "Region"
+      },
+      "kind": "fix",
+      "risk": "low",
+      "reversible": true,
+      "rationale": "Khoảng trắng đầu/cuối không nhìn thấy nhưng tách một giá trị thành hai. Phải chạy trước khử trùng.",
+      "status": "approved"
+    },
+    {
+      "action_id": "CNS-001",
+      "dimension": "Consistency",
+      "phase": "Normalize",
+      "issue": "'Region': 218 value(s) in 4 spelling(s) map to the declared spelling",
+      "severity": "info",
+      "evidence": {
+        "rows_affected": 218,
+        "examples": [
+          "east → East (57)",
+          "west → West (55)",
+          "south → South (53)",
+          "north → North (53)"
+        ]
+      },
+      "operation": "map_values",
+      "params": {
+        "column": "Region",
+        "mapping": {
+          "east": "East",
+          "west": "West",
+          "south": "South",
+          "north": "North"
+        },
+        "source": "declared"
+      },
+      "kind": "fix",
+      "risk": "low",
+      "reversible": false,
+      "rationale": "Chính tả đích lấy từ `allowed_values`/`value_map` đã khai, không đoán theo số đông. Chạy trước khử trùng: hai dòng chỉ khác `HCM`/`TP.HCM` là trùng sau khi gộp.",
+      "status": "approved"
+    },
+    {
+      "action_id": "CNS-002",
+      "dimension": "Consistency",
+      "phase": "Normalize",
+      "issue": "'Traffic_Source': 54 value(s) in 2 spelling(s) map to the declared spelling",
+      "severity": "info",
+      "evidence": {
+        "rows_affected": 54,
+        "examples": [
+          "facebook ads → Facebook Ads (32)",
+          "google ads → Google Ads (22)"
+        ]
+      },
+      "operation": "map_values",
+      "params": {
+        "column": "Traffic_Source",
+        "mapping": {
+          "facebook ads": "Facebook Ads",
+          "google ads": "Google Ads"
+        },
+        "source": "declared"
+      },
+      "kind": "fix",
+      "risk": "low",
+      "reversible": false,
+      "rationale": "Chính tả đích lấy từ `allowed_values`/`value_map` đã khai, không đoán theo số đông. Chạy trước khử trùng: hai dòng chỉ khác `HCM`/`TP.HCM` là trùng sau khi gộp.",
+      "status": "approved"
+    },
+    {
+      "action_id": "CNS-003",
+      "dimension": "Consistency",
+      "phase": "Normalize",
+      "issue": "'Order_Status': 154 value(s) in 1 spelling(s) map to the declared spelling",
+      "severity": "info",
+      "evidence": {
+        "rows_affected": 154,
+        "examples": [
+          "completed → Completed (154)"
+        ]
+      },
+      "operation": "map_values",
+      "params": {
+        "column": "Order_Status",
+        "mapping": {
+          "completed": "Completed"
+        },
+        "source": "declared"
+      },
+      "kind": "fix",
+      "risk": "low",
+      "reversible": false,
+      "rationale": "Chính tả đích lấy từ `allowed_values`/`value_map` đã khai, không đoán theo số đông. Chạy trước khử trùng: hai dòng chỉ khác `HCM`/`TP.HCM` là trùng sau khi gộp.",
+      "status": "approved"
+    },
+    {
+      "action_id": "UNQ-001",
+      "dimension": "Uniqueness",
+      "phase": "Uniqueness",
+      "issue": "84 duplicate rows",
+      "severity": "warning",
+      "evidence": {
+        "rows_affected": 84,
+        "examples": [
+          "374",
+          "851",
+          "875"
+        ]
+      },
+      "operation": "quarantine_exact_duplicates",
+      "params": {
+        "keep": "first",
+        "compare": "normalized"
+      },
+      "kind": "fix",
+      "risk": "medium",
+      "reversible": true,
+      "rationale": "Dòng giống hệt nhau thường là xuất file hai lần. Bỏ chúng làm đổi mọi số đếm và tỷ lệ, nên dòng thừa được cách ly chứ không xoá.",
+      "status": "approved"
+    },
+    {
+      "action_id": "VAL-003",
+      "dimension": "Validity",
+      "phase": "Validity",
+      "issue": "'Quantity' repeats the value -1 2 times -- possible sentinel for 'unknown'",
+      "severity": "warning",
+      "evidence": {
+        "rows_affected": 2,
+        "examples": []
+      },
+      "operation": "nullify_value",
+      "params": {
+        "column": "Quantity",
+        "value": -1,
+        "declared": false
+      },
+      "kind": "ask",
+      "risk": "high",
+      "reversible": false,
+      "rationale": "Số tròn lặp lại nhiều lần thường là mã 'không rõ', nhưng -1 cũng có thể là số đo thật. Xác nhận trước khi làm trống; nếu đúng là mã, khai vào `sentinels` trong MEMORY.md.",
+      "status": "approved"
+    },
+    {
+      "action_id": "VAL-004",
+      "dimension": "Validity",
+      "phase": "Validity",
+      "issue": "'Net_Profit' repeats the value 0 61 times -- possible sentinel for 'unknown'",
+      "severity": "warning",
+      "evidence": {
+        "rows_affected": 61,
+        "examples": []
+      },
+      "operation": "nullify_value",
+      "params": {
+        "column": "Net_Profit",
+        "value": 0,
+        "declared": false
+      },
+      "kind": "ask",
+      "risk": "high",
+      "reversible": false,
+      "rationale": "Số tròn lặp lại nhiều lần thường là mã 'không rõ', nhưng 0 cũng có thể là số đo thật. Xác nhận trước khi làm trống; nếu đúng là mã, khai vào `sentinels` trong MEMORY.md.",
+      "status": "approved"
+    },
+    {
+      "action_id": "VAL-005",
+      "dimension": "Validity",
+      "phase": "Validity",
+      "issue": "2 values in 'Quantity' are outside the declared range [1, inf]",
+      "severity": "warning",
+      "evidence": {
+        "rows_affected": 2,
+        "examples": [
+          "-1",
+          "-1"
+        ]
+      },
+      "operation": "flag_rows",
+      "params": {
+        "predicate": "out_of_range",
+        "column": "Quantity",
+        "min": 1,
+        "max": null,
+        "exclude_values": []
+      },
+      "kind": "flag",
+      "risk": "low",
+      "reversible": true,
+      "rationale": "Ngoài khoảng đã khai là vi phạm luật (Validity), không phải ngoại lai thống kê. Chỉ gắn cờ `OUT_OF_RANGE:Quantity` — luật do người khai và người khai cũng có thể sai.",
+      "status": "approved"
+    },
+    {
+      "action_id": "CNS-004",
+      "dimension": "Consistency",
+      "phase": "Consistency",
+      "issue": "Date column 'Order_Date' mixes 4476 ISO and 894 DD/MM/YYYY values",
+      "severity": "warning",
+      "evidence": {
+        "rows_affected": 894,
+        "examples": [
+          "2022-09-17",
+          "2022-03-18",
+          "2023-06-29",
+          "2023-11-30",
+          "2024-05-25"
+        ],
+        "formats": {
+          "iso": 4476,
+          "separated": 894
+        }
+      },
+      "operation": "standardize_dates",
+      "params": {
+        "column": "Order_Date",
+        "order": "dayfirst"
+      },
+      "kind": "fix",
+      "risk": "medium",
+      "reversible": false,
+      "rationale": "Đưa về YYYY-MM-DD để bước sau đọc không nhầm. Thứ tự ngày/tháng lấy từ MEMORY.md (dayfirst), không đoán. Giá trị không đọc được giữ nguyên chuỗi gốc.",
+      "status": "approved"
+    },
+    {
+      "action_id": "CNS-005",
+      "dimension": "Consistency",
+      "phase": "Consistency",
+      "issue": "Row rule 'unit_price_within_line' violated by 137 rows (Unit_Price <= Sales); 256 row(s) skipped as unevaluable",
+      "severity": "warning",
+      "evidence": {
+        "rows_affected": 137,
+        "examples": [
+          "10",
+          "27",
+          "56",
+          "113",
+          "124"
+        ]
+      },
+      "operation": "flag_rows",
+      "params": {
+        "predicate": "rule_violation",
+        "rule": "unit_price_within_line",
+        "condition": "Unit_Price <= Sales",
+        "date_orders": {}
+      },
+      "kind": "flag",
+      "risk": "low",
+      "reversible": true,
+      "rationale": "Mâu thuẫn giữa các cột nghĩa là một trong hai giá trị sai, nhưng dữ liệu không nói được cái nào. Chỉ gắn cờ `RULE:unit_price_within_line`.",
+      "status": "approved"
+    },
+    {
+      "action_id": "ACC-001",
+      "dimension": "Accuracy",
+      "phase": "Accuracy",
+      "issue": "'Net_Profit': 182 value(s) outside [-451.4, 721.4] by modified_z_score (skew=1.673)",
+      "severity": "warning",
+      "evidence": {
+        "rows_affected": 182,
+        "examples": [
+          "748.0",
+          "-2273.0",
+          "-2017.0",
+          "2500.0",
+          "-540.0"
+        ]
+      },
+      "operation": "flag_outliers",
+      "params": {
+        "column": "Net_Profit",
+        "method": "modified_z_score (skew=1.673)",
+        "lower": -451.360266864344,
+        "upper": 721.360266864344,
+        "exclude_tags": {},
+        "date_orders": {
+          "Order_Date": "dayfirst"
+        }
+      },
+      "kind": "flag",
+      "risk": "low",
+      "reversible": true,
+      "rationale": "Ngoại lai chỉ được gắn cờ `OUTLIER:Net_Profit`, không sửa, không bỏ. Giá trị cực đoan thường là bản ghi quan trọng nhất, không phải lỗi.",
+      "status": "approved"
+    }
+  ]
+}
